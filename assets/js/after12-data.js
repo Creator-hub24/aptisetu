@@ -30,7 +30,7 @@
 
     { n: "B.Com / B.Com (Hons)", c: CATS[3], s: ["C"], d: "3 years (4 with honours)", y: 3, e: "CUET (UG) or merit", o: "Accounts, banking, taxation, finance; base for CA, CS, CMA and MBA", x: "Many universities also accept other streams", u: "cuet" },
     { n: "BBA / BMS / BBM", c: CATS[3], s: ALL, d: "3 years", y: 3, e: "CUET (UG), NPAT (NMIMS), SET (Symbiosis) and other university tests", o: "Management trainee, sales and marketing, operations; MBA", u: "cuet" },
-    { n: "Integrated MBA (IPM)", c: CATS[3], s: ALL, d: "5 years", y: 5, e: "IPMAT (IIM Indore, IIM Rohtak) and JIPMAT (IIM Bodh Gaya, IIM Jammu)", o: "BBA and MBA in one programme; management careers", x: "Aptitude-based entrance with Quant and verbal sections" },
+    { n: "Integrated MBA (IPM)", c: CATS[3], s: ALL, d: "5 years", y: 5, e: "IPMAT (IIM Indore, also accepted by IIM Ranchi, Shillong and Amritsar), IPM Aptitude Test (IIM Rohtak) and JIPMAT (IIM Bodh Gaya, IIM Jammu)", o: "BBA and MBA in one programme; management careers", x: "Aptitude-based entrance with Quant and verbal sections" },
     { n: "Chartered Accountant (CA)", c: CATS[3], s: ALL, d: "4.5 to 5 years", y: 5, e: "ICAI exams: Foundation, Intermediate, practical training, Final", o: "Audit, tax and finance roles; CFO; own practice", x: "Open to every stream" },
     { n: "Company Secretary (CS)", c: CATS[3], s: ALL, d: "3.5 to 4 years", y: 4, e: "ICSI: CSEET, Executive, Professional", o: "Compliance, corporate law and governance roles" },
     { n: "Cost & Management Accountant (CMA)", c: CATS[3], s: ALL, d: "About 4 years", y: 4, e: "ICMAI: Foundation, Intermediate, Final, with practical training", o: "Costing, management accounting, finance and PSU roles" },
@@ -56,7 +56,7 @@
 
     { n: "NDA / NA (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "3 years at NDA, then service academy", y: 3, e: "UPSC NDA/NA exam, then SSB interview and medical", o: "Commissioned officer in the Army, Navy or Air Force", x: "Army wing: any stream. Navy and Air Force wings: Physics, Chemistry and Maths. Age limits apply." },
     { n: "Technical Entry (Army TES, Navy B.Tech Cadet)", c: CATS[8], s: ["M"], d: "4-year degree plus training", y: 4, e: "JEE Main score, then SSB and medical", o: "Technical officer in the Army or Navy" },
-    { n: "Agniveer (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "4-year engagement", y: 4, e: "Online exam, physical tests and medical", o: "Soldier, sailor or airman; some are retained after 4 years under the scheme", x: "Class 10 or 12 depending on role; subject rules differ (Navy SSR needs Maths and Physics)" },
+    { n: "Agniveer (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "4 years, plus a 2-year extension for willing Agniveers", y: 4, e: "Online exam, physical tests and medical", o: "Soldier, sailor or airman; 25% get regular enrolment on merit, the rest can serve 2 more years and then be enrolled as regular soldiers, subject to willingness and selection criteria", x: "Class 10 or 12 depending on role; subject rules differ (Navy SSR needs Maths and Physics)" },
     { n: "SSC CHSL and other Class 12-level government jobs", c: CATS[8], s: ALL, d: "Exam-based job, no course", y: null, e: "SSC CHSL tiers, railway (RRB) and state-police exams", o: "Clerk, assistant, data-entry and postal roles; study further while working", u: "chsl" },
 
     { n: "ITEP (4-year integrated B.Ed)", c: CATS[9], s: ALL, d: "4 years", y: 4, e: "NCET (conducted by NTA)", o: "School teacher; later CTET and state TETs" },
