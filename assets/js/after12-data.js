@@ -56,7 +56,7 @@
 
     { n: "NDA / NA (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "3 years at NDA, then service academy", y: 3, e: "UPSC NDA/NA exam, then SSB interview and medical", o: "Commissioned officer in the Army, Navy or Air Force", x: "Army wing: any stream. Navy and Air Force wings: Physics, Chemistry and Maths. Age limits apply." },
     { n: "Technical Entry (Army TES, Navy B.Tech Cadet)", c: CATS[8], s: ["M"], d: "4-year degree plus training", y: 4, e: "JEE Main score, then SSB and medical", o: "Technical officer in the Army or Navy" },
-    { n: "Agniveer (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "4-year engagement", y: 4, e: "Online exam, physical tests and medical", o: "Soldier, sailor or airman; some are retained after 4 years under the scheme", x: "Class 10 or 12 depending on role; subject rules differ (Navy SSR needs Maths and Physics)" },
+    { n: "Agniveer (Army, Navy, Air Force)", c: CATS[8], s: ALL, d: "4 years, plus a 2-year extension for willing Agniveers", y: 4, e: "Online exam, physical tests and medical", o: "Soldier, sailor or airman; 25% get regular enrolment on merit, the rest can serve 2 more years and then be enrolled as regular soldiers, subject to willingness and selection criteria", x: "Class 10 or 12 depending on role; subject rules differ (Navy SSR needs Maths and Physics)" },
     { n: "SSC CHSL and other Class 12-level government jobs", c: CATS[8], s: ALL, d: "Exam-based job, no course", y: null, e: "SSC CHSL tiers, railway (RRB) and state-police exams", o: "Clerk, assistant, data-entry and postal roles; study further while working", u: "chsl" },
 
     { n: "ITEP (4-year integrated B.Ed)", c: CATS[9], s: ALL, d: "4 years", y: 4, e: "NCET (conducted by NTA)", o: "School teacher; later CTET and state TETs" },
