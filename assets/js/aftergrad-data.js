@@ -37,7 +37,7 @@
     { n: "CFA / FRM", c: CATS[4], s: ALL, d: "1.5 to 3 years", y: 2, e: "CFA Institute exams (three levels) or GARP FRM exams (two parts)", o: "Investment analysis, portfolio management, risk management" },
     { n: "M.Com", c: CATS[4], s: ["C"], d: "2 years", y: 2, e: "CUET PG or university merit", o: "Accounts, finance and teaching; NET for lectureship" },
 
-    { n: "LLB (3-year law degree)", c: CATS[5], s: ALL, d: "3 years", y: 3, e: "CUET PG (Delhi University and others), state law CETs, LSAT-India, university tests", o: "Advocate, judiciary, corporate and legal advisory roles" },
+    { n: "LLB (3-year law degree)", c: CATS[5], s: ALL, d: "3 years", y: 3, e: "CUET PG (Delhi University and others), state law CETs, university tests", o: "Advocate, judiciary, corporate and legal advisory roles" },
     { n: "LLM", c: CATS[5], s: ["L"], d: "1 to 2 years", y: 1, e: "CLAT PG (NLUs), university tests", o: "Teaching, specialist practice; CLAT PG scores are also used by some PSUs to hire legal officers" },
     { n: "Judicial services (Civil Judge)", c: CATS[5], s: ["L"], d: "Exam-based job, no course", y: null, e: "State judicial services exam: prelims, mains and interview", o: "Civil judge, then higher judiciary", x: "Some states now require a few years of practice first; check the notice" },
 
