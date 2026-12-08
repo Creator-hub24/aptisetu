@@ -15,14 +15,14 @@
     { n: "MBBS", c: CATS[1], s: ["B"], d: "5.5 years incl. 1-year internship", y: 5.5, e: "NEET (UG), then MCC or state counselling", o: "Doctor; specialist after NEET PG; public health and research" },
     { n: "BDS (Dentistry)", c: CATS[1], s: ["B"], d: "5 years incl. internship", y: 5, e: "NEET (UG), then counselling", o: "Dentist; dental surgeon after MDS" },
     { n: "BAMS / BHMS / BUMS (AYUSH)", c: CATS[1], s: ["B"], d: "5.5 years incl. internship", y: 5.5, e: "NEET (UG), then AYUSH counselling", o: "Ayurveda, homoeopathy or Unani doctor; clinics, hospitals and government AYUSH posts" },
-    { n: "B.V.Sc & A.H. (Veterinary)", c: CATS[1], s: ["B"], d: "5 years incl. internship", y: 5, e: "NEET (UG), then counselling", o: "Veterinary doctor; livestock and dairy sector; research" },
+    { n: "B.V.Sc & A.H. (Veterinary)", c: CATS[1], s: ["B"], d: "5.5 years incl. 1-year internship", y: 5.5, e: "NEET (UG), then counselling", o: "Veterinary doctor; livestock and dairy sector; research" },
     { n: "B.Sc Nursing", c: CATS[1], s: ["B"], d: "4 years", y: 4, e: "State or institute entrance, or merit; rules differ by state", o: "Staff nurse, nurse educator; many work abroad after licensing" },
-    { n: "BPT (Physiotherapy)", c: CATS[1], s: ["B"], d: "4.5 years incl. internship", y: 4.5, e: "State or university entrance, or merit", o: "Physiotherapist in hospitals, sports and rehab centres" },
+    { n: "BPT (Physiotherapy)", c: CATS[1], s: ["B"], d: "5 years incl. 1-year internship", y: 5, e: "NEET (UG) from academic year 2027-28; for 2026-27, Class 12 PCB merit", o: "Physiotherapist in hospitals, sports and rehab centres" },
     { n: "B.Pharm", c: CATS[1], s: ["B", "M"], d: "4 years", y: 4, e: "State CETs or merit", o: "Pharmacist, pharma industry, drug regulation; M.Pharm via GPAT" },
-    { n: "Allied health (lab technology, radiology, optometry, OT)", c: CATS[1], s: ["B"], d: "3 to 4 years", y: 3, e: "Merit or state and institute entrance", o: "Lab technologist, radiographer, optometrist, hospital technician" },
+    { n: "Allied health (lab technology, radiology, optometry, OT)", c: CATS[1], s: ["B"], d: "3 to 5 years", y: 3, e: "Merit or state and institute entrance", o: "Lab technologist, radiographer, optometrist, hospital technician" },
 
     { n: "BS-MS (IISER, NISER, IISc)", c: CATS[2], s: ["M", "B"], d: "4 to 5 years", y: 5, e: "IAT for IISERs; NEST for NISER; IISc via JEE Advanced or IAT", o: "Research scientist, professor, PhD in India or abroad", x: "IISc B.Sc (Research) is 4 years; IISER and NISER programmes are 5 years" },
-    { n: "B.Stat / B.Math (ISI) and CMI", c: CATS[2], s: ["M"], d: "3 years", y: 3, e: "ISI Admission Test; CMI Entrance Exam", o: "Statistics, data science, research, finance; M.Stat and PhD", x: "Maths-heavy and highly competitive" },
+    { n: "B.Stat / B.Math (ISI) and CMI", c: CATS[2], s: ["M"], d: "3 years (ISI); CMI 4 years (exit after 3 with B.Sc)", y: 3, e: "ISI Admission Test; CMI Entrance Exam", o: "Statistics, data science, research, finance; M.Stat and PhD", x: "Maths-heavy and highly competitive" },
     { n: "B.Sc Mathematics / Statistics", c: CATS[2], s: ["M", "C"], d: "3 years", y: 3, e: "CUET (UG) or merit", o: "Statistician, data analyst, teacher; M.Sc, ISI or CMI, actuarial and finance roles", x: "Maths in Class 12", u: "cuet" },
     { n: "B.Sc (Physics, Chemistry, Biology and others)", c: CATS[2], s: ["M", "B"], d: "3 years (4 with honours)", y: 3, e: "CUET (UG) or merit", o: "M.Sc, PhD, lab and research jobs, teaching, civil services", x: "Subjects must match your Class 12 subjects at most colleges", u: "cuet" },
     { n: "B.Sc Biotechnology / Microbiology / Life Sciences", c: CATS[2], s: ["B"], d: "3 years", y: 3, e: "CUET (UG), university tests or merit", o: "Biotech, pharma and research labs; M.Sc, PhD", x: "A few colleges also accept PCM", u: "cuet" },
@@ -38,7 +38,7 @@
     { n: "Actuarial Science", c: CATS[3], s: ["M", "C"], d: "3 to 5 years", y: 4, e: "ACET entrance, then Institute of Actuaries of India exams", o: "Actuary in insurance, pensions and risk", x: "Strong Maths needed; exam-heavy" },
     { n: "BA / B.Sc Economics (Hons)", c: CATS[3], s: ALL, d: "3 to 4 years", y: 3, e: "CUET (UG) or merit", o: "Economist, analyst, banking, consulting; MA Economics, MBA, UPSC", x: "Maths in Class 12 helps and some colleges need it", u: "cuet" },
 
-    { n: "5-year integrated law (BA LLB, BBA LLB, B.Com LLB)", c: CATS[4], s: ALL, d: "5 years", y: 5, e: "CLAT (NLUs), AILET (NLU Delhi), LSAT-India, state law CETs", o: "Advocate, corporate counsel, judicial services, legal advisor" },
+    { n: "5-year integrated law (BA LLB, BBA LLB, B.Com LLB)", c: CATS[4], s: ALL, d: "5 years", y: 5, e: "CLAT (NLUs), AILET (NLU Delhi), LNAT-UK (Jindal Global Law School), state law CETs", o: "Advocate, corporate counsel, judicial services, legal advisor" },
 
     { n: "BA (Hons) in History, Political Science, Sociology, English, Geography and more", c: CATS[5], s: ALL, d: "3 years (4 with honours)", y: 3, e: "CUET (UG) or merit", o: "Civil services, teaching, research, journalism; MA, NET, PhD", x: "Subject requirements vary by college", u: "cuet" },
     { n: "BA / B.Sc Psychology", c: CATS[5], s: ALL, d: "3 years", y: 3, e: "CUET (UG) or merit", o: "Counsellor, HR, research; clinical psychologist after postgraduate study and a licence", u: "cuet" },
