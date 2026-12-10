@@ -13,7 +13,7 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "advertisers are responsible for the decline of foreign reporting, having moved their money to search engines",
+    "advertisers are responsible for the decline of foreign reporting, having moved their money to search engines and feeds",
     "subscriptions are the best solution to the problems of local journalism, as national titles have shown",
     "unbundling removed a hidden cross-subsidy, leaving reporting that matters to small, concerned audiences unfunded",
     "digital media have made all news coverage more trivial, since every article is now judged by its clicks"
@@ -32,7 +32,7 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "click counts are frequently inaccurate and overstate how many people actually read an article to the end",
+    "click counts are frequently inaccurate and greatly overstate how many people actually read an article to the end",
     "the value of some reporting lies in its effects through a small readership, not in the readership's size",
     "local readers do not use the internet, so online reports on their councils go largely unread",
     "editors should ignore audience data entirely and publish whatever they consider important"
@@ -52,7 +52,7 @@
    "type": "mcq",
    "options": [
     "A single library membership fee pays for the whole collection, including specialised reference works few members consult.",
-    "A streaming service charges subscribers a separate fee for each film they choose to watch, and nothing for the rest.",
+    "A streaming service charges subscribers a separate fee for each film they choose to watch, and nothing for the rest of the catalogue.",
     "A software firm offers a free version of its product, supported by advertising shown to everyone who uses it.",
     "A charity asks each of its donors to fund a specific project of their own choosing rather than its general work."
    ],
@@ -72,7 +72,7 @@
    "options": [
     "local readers are unwilling to pay for any news at all, however closely it concerns them",
     "a small population may not supply enough paying subscribers, especially when summaries are free elsewhere",
-    "national titles with large and affluent audiences prevent local outlets from offering subscriptions",
+    "national titles with large and affluent audiences prevent local outlets from offering subscriptions of their own",
     "advertisers refuse to support papers that also charge their readers for subscriptions"
    ],
    "answer": 1
@@ -92,7 +92,7 @@
     "Wheat, in a literal sense, domesticated human beings, using them to spread across vast areas of the earth.",
     "Domestication was a deliberate human project that succeeded completely in bending nature to human purposes.",
     "Domestication was reciprocal: humans were reshaped by the species they cultivated, largely without intending it.",
-    "Early farmers were healthier and taller than the foragers who preceded them, thanks to a steady food supply."
+    "Early farmers were healthier and taller than the foragers who preceded them, thanks to a steadier supply of food."
    ],
    "answer": 2
   },
@@ -187,7 +187,7 @@
     "The effect depends on aspects of performance and listening that the score does not record.",
     "Such moments never recur in other pieces, so analysis has no pattern to work with.",
     "Listeners cannot perceive differences in timing as small as a fraction of a second.",
-    "Analysts dislike discussing individual performances and confine themselves to scores."
+    "Analysts dislike discussing individual performances and confine themselves to printed scores."
    ],
    "answer": 0
   },
@@ -222,7 +222,7 @@
    "set": "s2-rc3",
    "type": "mcq",
    "options": [
-    "shows that the teacher does not really understand the music being taught",
+    "shows that the teacher does not really understand the music that is being taught",
     "is worthless because it is incomplete and stops short of a real reason",
     "should be replaced by demonstration alone, which the student can imitate",
     "can still be valuable if it helps the student apply the reasoning elsewhere"
@@ -242,7 +242,7 @@
    "type": "mcq",
    "options": [
     "quantification gives a defensible basis for decisions where trust in personal judgement is weak",
-    "officials lack the experience needed to make such decisions on the basis of their own judgement",
+    "officials lack the experience needed to make such decisions soundly on the basis of their own judgement",
     "the public prefers numbers to words and distrusts any decision that is explained in prose",
     "numbers are always more accurate than human judgement, as officials have long recognised"
    ],

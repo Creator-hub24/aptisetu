@@ -172,7 +172,7 @@
    "type": "mcq",
    "options": [
     "By blocking sunlight and releasing water vapour that carries heat away.",
-    "By drawing cool air up from the underground pipes beneath their roots.",
+    "By drawing cool air up from the underground pipes that run beneath their roots.",
     "By absorbing the noise and dust produced by passing traffic.",
     "By preventing people from walking on the hot pavements below them."
    ],
@@ -207,7 +207,7 @@
    "set": "ez-rc2",
    "type": "mcq",
    "options": [
-    "Because residents generally prefer streets without trees, so planting is wasted.",
+    "Because residents generally prefer streets without trees, so most planting is wasted.",
     "Because most benefit comes from trees that reach maturity, and many saplings die.",
     "Because young trees provide more shade and absorb more water than old ones.",
     "Because planting trees is too expensive for most cities to keep up for long."
@@ -368,7 +368,7 @@
    "options": [
     "Librarians act as translators between visitors who speak different languages.",
     "Libraries link one town's book collection to another's through shared lending.",
-    "Libraries are usually built near rivers, so a bridge is often needed to reach them.",
+    "Libraries are usually built near rivers, so a bridge is often needed for visitors to reach them.",
     "It connects people lacking internet access or skills to services that have moved online."
    ],
    "answer": 3
@@ -525,7 +525,7 @@
    "set": "ez-rc4",
    "type": "mcq",
    "options": [
-    "Clearing mangroves affects only the land where the trees grew and nowhere else.",
+    "Clearing mangroves affects only the land where the trees once grew and nowhere else.",
     "Destroying a mangrove forest can harm people who live and work some distance away.",
     "Replanting seedlings anywhere on the shore always succeeds within a few years.",
     "Mangroves store most of their carbon in their leaves rather than in the mud."

@@ -93,7 +93,7 @@ def build(B):
       "granting its consistency while doubting it fits our moral experience",
       "'This view has the merit of consistency, but it struggles to explain experiences that seem central to moral life.' The author grants a strength (so not contempt), raises a serious objection (so not endorsement), and clearly evaluates it (so not neutral).", set_id=sid)
     M(RC,"Hard","Which of the following can best be inferred about the author's own position?",
-      ["The author thinks moral luck should be eliminated from our practices of praise and blame",
+      ["The author thinks moral luck should be eliminated entirely from our practices of praise and blame",
        "The author leans towards accepting moral luck, though this makes morality less tidy and fair",
        "The author believes the first driver is, on reflection, more blameworthy than the second",
        "The author regards the second driver's regret as irrational, since the outcome was luck"],
@@ -111,7 +111,7 @@ def build(B):
     M(RC,"Hard","Which of the following statements about statistical significance is consistent with the passage?",
       ["A significant result means there is at most a five per cent chance that the finding itself is false",
        "Whether a significant result reflects a real effect depends partly on prior plausibility and statistical power",
-       "Significance thresholds played no real role in the replication crisis, which was driven by fraud instead",
+       "Significance thresholds played no real role in the replication crisis, which was driven mainly by fraud instead",
        "Testing many long-shot hypotheses in small samples makes false alarms among significant results rarer"],
       "Whether a significant result reflects a real effect depends partly on prior plausibility and statistical power",
       "Paragraph 3 says this almost word for word. Option 1 is the misreading the passage warns against. Option 3 contradicts 'The statistical threshold itself has come in for criticism' and the role of nudging results 'across the conventional threshold'. Option 4 is the reverse of the final sentence of paragraph 3.", set_id=sid)

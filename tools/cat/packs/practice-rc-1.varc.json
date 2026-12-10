@@ -13,7 +13,7 @@
    "set": "pr1-rc1",
    "type": "mcq",
    "options": [
-    "Pre-registration guarantees that research findings are true, which is why so many journals now encourage researchers to adopt it.",
+    "Pre-registration guarantees that research findings are true, which is why so many journals now encourage all researchers to adopt it.",
     "Most published psychology experiments are false, since fewer than half of a hundred studies could be repeated.",
     "Failed replications exposed weak practices and spurred reforms, though no single one is decisive, and correction needs incentives.",
     "Replications are usually flawed, because no experiment is repeated exactly, and so they should not be trusted."
@@ -34,7 +34,7 @@
    "options": [
     "the conditions are named only after a failure and yield no new testable predictions",
     "the conditions concern the mood of participants or the time of day of testing",
-    "the replication was conducted in a different country with different participants",
+    "the replication was conducted in a different country with a different pool of participants",
     "the original experiment used a large sample drawn from many laboratories"
    ],
    "answer": 0
@@ -110,7 +110,7 @@
    "options": [
     "Reinsurance does not cover large disasters, so insurers must bear those losses alone.",
     "Losses from such events hit many policies in the pool at once rather than independently.",
-    "Large disasters are unpredictable, so no record of past claims can help to price them.",
+    "Large disasters are unpredictable, so no record of past claims can help insurers to price them.",
     "Homeowners in disaster-prone areas do not buy insurance, so the pool is too small."
    ],
    "answer": 1
@@ -127,7 +127,7 @@
    "set": "pr1-rc2",
    "type": "mcq",
    "options": [
-    "Prohibiting all new construction near coasts and in other areas exposed to wildfire.",
+    "Prohibiting all new construction near coasts and in any other area exposed to wildfire or floods.",
     "Requiring private insurers to remain in every market, however exposed it becomes.",
     "Giving targeted help to low-income households while letting premiums reflect actual risk.",
     "Subsidising premiums in high-risk areas to keep them low for all residents alike."
@@ -149,7 +149,7 @@
     "explain how insurers calculate premiums from their records of past claims",
     "introduce the idea that suppressing premiums can weaken incentives to reduce exposure",
     "show that homeowners ignore the price of insurance when deciding where to live",
-    "argue that premiums should always be as high as possible, so as to deter building"
+    "argue that premiums should always be as high as possible, so as to deter any new building"
    ],
    "answer": 1
   },
@@ -204,7 +204,7 @@
    "type": "mcq",
    "options": [
     "show that literary criticism has made no progress since the canon was first formed",
-    "argue that the canon should be abolished because it rests on later writers' success",
+    "argue that the canon should be abolished because it rests on the success of later writers",
     "endorse historical reading over present-minded reading as the more accurate method",
     "set out opposing risks that the balanced position in the final paragraph tries to avoid"
    ],
@@ -279,7 +279,7 @@
    "set": "pr1-rc4",
    "type": "mcq",
    "options": [
-    "Mice that are deprived of sleep for several days show accumulation of certain proteins in the brain.",
+    "Mice that are deprived of sleep for several days show an accumulation of certain proteins in the brain.",
     "Some species with very low brain metabolism nonetheless sleep as much as species with high metabolism.",
     "The anaesthetics used in some experiments alter many brain processes, including fluid flow.",
     "Fluid flow in the brain varies with body position, whether the animal is asleep or awake."

@@ -15,7 +15,7 @@
    "options": [
     "marginal groups were more often involved in legal disputes than other groups, as court records show",
     "the selective way archives were formed can distort conclusions even when each document is read critically",
-    "historians should abandon official records in favour of oral traditions, songs and archaeological sources",
+    "historians should abandon official records altogether in favour of oral traditions, songs and archaeological sources",
     "historical documents frequently contain deliberate falsehoods that even careful historians fail to detect"
    ],
    "answer": 1
@@ -70,7 +70,7 @@
    "set": "s1-rc1",
    "type": "mcq",
    "options": [
-    "neutral, since the author merely describes the two responses without evaluating either of them at all",
+    "neutral, since the author merely describes the two responses without evaluating either of them in any way",
     "dismissive, because both introduce biases worse than those of the official archives",
     "enthusiastic, because together they solve the problem of the archive's silences at last",
     "qualified appreciation, valuing both while noting that neither can fully overcome the archive's limits"
@@ -203,7 +203,7 @@
    "set": "s1-rc3",
    "type": "mcq",
    "options": [
-    "Most people say in surveys that they would much rather have honest friends than tactful ones, even when honesty sometimes hurts them.",
+    "Most people say in surveys that they would much rather have honest friends than tactful ones, even when that honesty sometimes hurts them.",
     "In a study, people given polite praise often believed their work had truly been well received, and were surprised by later criticism.",
     "Tactful answers are much more common among close friends and relatives than among strangers or new colleagues.",
     "Polite conventions differ between cultures, so that what counts as tactful in one may seem evasive in another."
@@ -299,7 +299,7 @@
    "type": "mcq",
    "options": [
     "Soil carbon practices have real benefits, but their uncertain carbon gains should not count as avoided emissions.",
-    "Practices that increase soil carbon should be abandoned, since their effect on the climate cannot be measured.",
+    "Practices that increase soil carbon should be abandoned, since their effect on the climate can never be measured.",
     "Soil carbon credits are fraudulent and should be banned, because farmers are paid for gains that never occur.",
     "Better models calibrated on more field trials will soon make soil carbon credits fully reliable offsets."
    ],

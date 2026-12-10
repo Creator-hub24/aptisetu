@@ -154,7 +154,7 @@
      "set": "cv-luck",
      "type": "mcq",
      "options": [
-      "The author thinks moral luck should be eliminated from our practices of praise and blame",
+      "The author thinks moral luck should be eliminated entirely from our practices of praise and blame",
       "The author leans towards accepting moral luck, though this makes morality less tidy and fair",
       "The author believes the first driver is, on reflection, more blameworthy than the second",
       "The author regards the second driver's regret as irrational, since the outcome was luck"
@@ -196,7 +196,7 @@
      "options": [
       "A significant result means there is at most a five per cent chance that the finding itself is false",
       "Whether a significant result reflects a real effect depends partly on prior plausibility and statistical power",
-      "Significance thresholds played no real role in the replication crisis, which was driven by fraud instead",
+      "Significance thresholds played no real role in the replication crisis, which was driven mainly by fraud instead",
       "Testing many long-shot hypotheses in small samples makes false alarms among significant results rarer"
      ],
      "answer": 1,
@@ -752,7 +752,7 @@
       "it proves that the artist added glazes late in the painting's completion",
       "restorers usually ignore such layers because analysis cannot detect them",
       "technical analysis can identify what it is made of but not why it was applied",
-      "it is always a later varnish and can therefore be safely removed by restorers"
+      "it is always a later varnish and can therefore be safely removed by careful restorers"
      ],
      "answer": 2,
      "pack": "mock-1",
@@ -770,7 +770,7 @@
      "type": "mcq",
      "options": [
       "patina may itself distort the work, so keeping it is also a consequential choice",
-      "patina makes old ceilings too dark for modern visitors to appreciate the figures",
+      "patina makes old ceilings too dark for modern visitors to appreciate the painted figures",
       "patina is impossible to measure, so no restorer can say how much of it exists",
       "patina has no historical value, since it records only soot and candle smoke"
      ],
@@ -1083,7 +1083,7 @@
      "options": [
       "wholly supportive of their methods and of the pressure they put on curators",
       "indifferent to the outcome, interested only in describing the legal position",
-      "dismissive, regarding their demands for the return of objects as unjustified",
+      "dismissive, regarding their demands for the return of objects as wholly unjustified",
       "sympathetic to their goal but critical of how they frame and target the issue"
      ],
      "answer": 3,
@@ -1183,7 +1183,7 @@
      "options": [
       "the real difficulty lies in carrying over associations and texture, not in rendering 'untranslatable' concepts",
       "translators should avoid words with strong associations, choosing plain equivalents so that sense is kept",
-      "lists of untranslatable words are deliberately misleading, designed to exaggerate differences between cultures",
+      "lists of untranslatable words are deliberately misleading, designed to exaggerate the differences between cultures",
       "untranslatable words prove that speakers of different languages think differently about the world"
      ],
      "answer": 0,
@@ -1223,7 +1223,7 @@
      "options": [
       "bureaucratic language is harder to translate than poetry, which travels well",
       "problems of tone and association affect even common words, not only exotic ones",
-      "some languages have no word for home and must borrow one from their neighbours",
+      "some languages have no word for home and so must borrow one from their neighbours",
       "tender words cannot be translated accurately into languages that lack them"
      ],
      "answer": 1,
@@ -1634,7 +1634,7 @@
      "type": "mcq",
      "options": [
       "should be abolished in the digital age, since permanent records make them pointless",
-      "exist mainly because evidence becomes unreliable over time, as memories fade and witnesses die",
+      "exist mainly because evidence becomes unreliable over time, as memories fade and old witnesses die",
       "are unique to modern legal systems, having arisen only with the bankruptcy laws",
       "serve a forward-looking purpose, letting people rely on settled matters and rebuild their lives"
      ],
@@ -1654,7 +1654,7 @@
      "type": "mcq",
      "options": [
       "prove that the decay of evidence is entirely irrelevant to the law's rules",
-      "argue that limitation periods should be lengthened for document-based claims",
+      "argue that limitation periods should be lengthened for claims that rest on documents",
       "show that evidence decay cannot be the whole rationale for limitation periods",
       "criticise legal systems for applying limitation rules inconsistently"
      ],
@@ -1716,7 +1716,7 @@
       "such services are planned by reference to mapped streets and registered addresses",
       "authorities lack the funds to extend water, drainage or schools to any new area",
       "residents refuse to cooperate with the surveys that authorities try to carry out",
-      "informal settlements are always located on dangerous land that cannot be serviced"
+      "informal settlements are always located on dangerous land that cannot be safely serviced"
      ],
      "answer": 0,
      "pack": "mock-3",
@@ -2006,7 +2006,7 @@
      "type": "mcq",
      "options": [
       "recipes should be protected by copyright, since chefs otherwise have no remedy against copying",
-      "economic theory accurately predicts behaviour in kitchens, where copying is rare and invention slow",
+      "economic theory accurately predicts behaviour in kitchens, where copying is rare and invention is slow",
       "chain restaurants are the main threat to culinary creativity and should be restrained by law",
       "creativity in cuisine persists without legal protection, sustained partly by norms of limited reach"
      ],
@@ -2128,7 +2128,7 @@
       "the ratio of insects to plants measured in tropical forest canopies",
       "the number of taxonomists working on large or attractive animals",
       "the threshold of genetic difference chosen to separate microbial species",
-      "the rate at which undescribed species go extinct in deep-sea sediments"
+      "the rate at which still undescribed species go extinct in deep-sea sediments"
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -2459,7 +2459,7 @@
      "options": [
       "aviation's success rests on features other fields lack, so they should borrow its principle, not its procedures",
       "aviation's approach to failure is overrated, since its record owes more to luck than to learning",
-      "hospitals should adopt aviation's reporting systems unchanged, as anaesthesia did with such marked success",
+      "hospitals should adopt aviation's reporting systems unchanged, just as anaesthesia did with such marked success early on",
       "pilots are more careful than doctors because they personally share the risks of every error"
      ],
      "answer": 0,
@@ -2517,7 +2517,7 @@
      "set": "m5-rc2",
      "type": "mcq",
      "options": [
-      "dishonest, deliberately hiding facts that would weaken their case",
+      "dishonest, deliberately hiding facts that would weaken the case they make",
       "inclined to overlook the conditions that make aviation's approach work",
       "uninterested in safety and more concerned with cutting costs",
       "experts in aviation history who assume others know its details"
@@ -2600,7 +2600,7 @@
       "Rural birds sing better than urban birds, whose songs have been degraded by traffic noise.",
       "Urban birds have successfully adapted to noise, shifting pitch and timing at no real cost.",
       "Urban song reflects a compromise among competing pressures, which a single explanation can obscure.",
-      "The masking explanation is completely wrong, since higher notes do not carry as far as low ones."
+      "The masking explanation is completely wrong, since higher notes do not carry as far as lower ones do."
      ],
      "answer": 2,
      "pack": "mock-5",
@@ -2679,7 +2679,7 @@
      "options": [
       "argue that advertisements should be banned from screens where users accept terms",
       "show that users never read the terms of service they accept dozens of times a week",
-      "prove that digital agreements are legally invalid, because a click is not a signature in law",
+      "prove that digital agreements are legally invalid, because a click is not a valid signature in law",
       "illustrate how digital consent has no marker separating a consequential act from a trivial one"
      ],
      "answer": 3,
@@ -2955,7 +2955,7 @@
      "set": "b16-rc2",
      "type": "mcq",
      "options": [
-      "traders are gamblers who usually lose money on bales whose contents prove worthless",
+      "traders are gamblers who usually lose money on bales whose contents prove to be worthless",
       "the trade should be regulated like gambling, since buyers are risking money unseen",
       "customers in the markets cannot know the quality of the garments they buy",
       "success in the trade depends on skill in managing uncertainty, not merely on chance"
@@ -3019,7 +3019,7 @@
      "type": "mcq",
      "options": [
       "Fire is always beneficial to ecosystems, so every park should burn its land as often as it possibly can.",
-      "Early travellers were poor observers of nature who regularly mistook managed forests for open grassland.",
+      "Early travellers were poor observers of nature who regularly mistook managed forests for natural open grassland.",
       "Some landscapes valued as natural were kept that way by human practices, so removing people changed them.",
       "Forests are less valuable than grasslands, so parks should prevent trees from spreading."
      ],
@@ -3249,7 +3249,7 @@
      "set": "b16-rc6",
      "type": "mcq",
      "options": [
-      "octopuses can regrow lost limbs, and a severed arm keeps working while a new one forms",
+      "octopuses can regrow lost limbs, and a severed arm keeps working normally while a new one forms",
       "octopuses feel pain in their arms even after the arms are separated from the body",
       "much of the octopus's nervous control is spread through its arms rather than centralised",
       "the octopus's central brain is larger and more complex than scientists once thought"
@@ -3314,7 +3314,7 @@
      "options": [
       "it is more intelligent than mammals despite having evolved from a worm-like ancestor",
       "its mind may be rich yet unlike ours, which questions our habit of extending concern by resemblance",
-      "science has now proved beyond doubt that it is sentient, so our treatment of it must change at once",
+      "science has now proved beyond any doubt that it is sentient, so our treatment of it must change at once",
       "its evolutionary history is unknown, so we cannot tell how its intelligence arose"
      ],
      "answer": 1,
@@ -4276,7 +4276,7 @@
      "type": "mcq",
      "options": [
       "By blocking sunlight and releasing water vapour that carries heat away.",
-      "By drawing cool air up from the underground pipes beneath their roots.",
+      "By drawing cool air up from the underground pipes that run beneath their roots.",
       "By absorbing the noise and dust produced by passing traffic.",
       "By preventing people from walking on the hot pavements below them."
      ],
@@ -4317,7 +4317,7 @@
      "set": "ez-rc2",
      "type": "mcq",
      "options": [
-      "Because residents generally prefer streets without trees, so planting is wasted.",
+      "Because residents generally prefer streets without trees, so most planting is wasted.",
       "Because most benefit comes from trees that reach maturity, and many saplings die.",
       "Because young trees provide more shade and absorb more water than old ones.",
       "Because planting trees is too expensive for most cities to keep up for long."
@@ -4508,7 +4508,7 @@
      "options": [
       "Librarians act as translators between visitors who speak different languages.",
       "Libraries link one town's book collection to another's through shared lending.",
-      "Libraries are usually built near rivers, so a bridge is often needed to reach them.",
+      "Libraries are usually built near rivers, so a bridge is often needed for visitors to reach them.",
       "It connects people lacking internet access or skills to services that have moved online."
      ],
      "answer": 3,
@@ -4695,7 +4695,7 @@
      "set": "ez-rc4",
      "type": "mcq",
      "options": [
-      "Clearing mangroves affects only the land where the trees grew and nowhere else.",
+      "Clearing mangroves affects only the land where the trees once grew and nowhere else.",
       "Destroying a mangrove forest can harm people who live and work some distance away.",
       "Replanting seedlings anywhere on the shore always succeeds within a few years.",
       "Mangroves store most of their carbon in their leaves rather than in the mud."
@@ -5031,7 +5031,7 @@
      "set": "pr1-rc1",
      "type": "mcq",
      "options": [
-      "Pre-registration guarantees that research findings are true, which is why so many journals now encourage researchers to adopt it.",
+      "Pre-registration guarantees that research findings are true, which is why so many journals now encourage all researchers to adopt it.",
       "Most published psychology experiments are false, since fewer than half of a hundred studies could be repeated.",
       "Failed replications exposed weak practices and spurred reforms, though no single one is decisive, and correction needs incentives.",
       "Replications are usually flawed, because no experiment is repeated exactly, and so they should not be trusted."
@@ -5054,7 +5054,7 @@
      "options": [
       "the conditions are named only after a failure and yield no new testable predictions",
       "the conditions concern the mood of participants or the time of day of testing",
-      "the replication was conducted in a different country with different participants",
+      "the replication was conducted in a different country with a different pool of participants",
       "the original experiment used a large sample drawn from many laboratories"
      ],
      "answer": 0,
@@ -5138,7 +5138,7 @@
      "options": [
       "Reinsurance does not cover large disasters, so insurers must bear those losses alone.",
       "Losses from such events hit many policies in the pool at once rather than independently.",
-      "Large disasters are unpredictable, so no record of past claims can help to price them.",
+      "Large disasters are unpredictable, so no record of past claims can help insurers to price them.",
       "Homeowners in disaster-prone areas do not buy insurance, so the pool is too small."
      ],
      "answer": 1,
@@ -5157,7 +5157,7 @@
      "set": "pr1-rc2",
      "type": "mcq",
      "options": [
-      "Prohibiting all new construction near coasts and in other areas exposed to wildfire.",
+      "Prohibiting all new construction near coasts and in any other area exposed to wildfire or floods.",
       "Requiring private insurers to remain in every market, however exposed it becomes.",
       "Giving targeted help to low-income households while letting premiums reflect actual risk.",
       "Subsidising premiums in high-risk areas to keep them low for all residents alike."
@@ -5181,7 +5181,7 @@
       "explain how insurers calculate premiums from their records of past claims",
       "introduce the idea that suppressing premiums can weaken incentives to reduce exposure",
       "show that homeowners ignore the price of insurance when deciding where to live",
-      "argue that premiums should always be as high as possible, so as to deter building"
+      "argue that premiums should always be as high as possible, so as to deter any new building"
      ],
      "answer": 1,
      "pack": "practice-rc-1",
@@ -5242,7 +5242,7 @@
      "type": "mcq",
      "options": [
       "show that literary criticism has made no progress since the canon was first formed",
-      "argue that the canon should be abolished because it rests on later writers' success",
+      "argue that the canon should be abolished because it rests on the success of later writers",
       "endorse historical reading over present-minded reading as the more accurate method",
       "set out opposing risks that the balanced position in the final paragraph tries to avoid"
      ],
@@ -5325,7 +5325,7 @@
      "set": "pr1-rc4",
      "type": "mcq",
      "options": [
-      "Mice that are deprived of sleep for several days show accumulation of certain proteins in the brain.",
+      "Mice that are deprived of sleep for several days show an accumulation of certain proteins in the brain.",
       "Some species with very low brain metabolism nonetheless sleep as much as species with high metabolism.",
       "The anaesthetics used in some experiments alter many brain processes, including fluid flow.",
       "Fluid flow in the brain varies with body position, whether the animal is asleep or awake."
@@ -5370,7 +5370,7 @@
       "manual work is more satisfying than office work, which is why the trades have kept their appeal",
       "all young people should be trained as tradespeople, since graduates now earn less than electricians",
       "forecasts about work overlook skilled trades that resist mechanisation and offshoring and remain in demand",
-      "skilled manual trades are disappearing because of automation, leaving only professional and service jobs"
+      "skilled manual trades are disappearing because of automation, leaving only professional and low-paid service jobs"
      ],
      "answer": 2,
      "pack": "practice-rc-2",
@@ -5512,7 +5512,7 @@
      "options": [
       "Better forecasts help farmers only insofar as they fit the scale, timing and risks of farmers' decisions.",
       "Monsoon forecasts have not improved in recent decades, despite better models of ocean temperatures.",
-      "Farmers should rely on advice rather than forecasts, since advice leads to better decisions on average.",
+      "Farmers should rely on advice rather than forecasts, since advice leads them to better decisions on average.",
       "Probabilistic forecasting should be abandoned, because honest uncertainty erodes the trust of farmers."
      ],
      "answer": 0,
@@ -5534,7 +5534,7 @@
       "describing the history of a particular constitution, from its drafting to its later amendments by legislatures",
       "how constitutions square binding later generations with democracy, and the trade-offs among ways to adapt them",
       "defending judicial interpretation as the best form of constitutional change, since it keeps old texts current",
-      "arguing that constitutions should be rewritten by each generation so that the living are not ruled by the dead"
+      "arguing that constitutions should be rewritten by each generation so that the living are never ruled by the dead"
      ],
      "answer": 1,
      "pack": "practice-rc-2",
@@ -5576,7 +5576,7 @@
       "interpretation moves the problem of democratic legitimacy to the judiciary rather than solving it",
       "constitutions written long ago are always misunderstood by the courts that read them today",
       "judges are generally more competent than legislators to adapt a constitution to the present",
-      "courts should never interpret constitutions, leaving every change to formal amendment instead"
+      "courts should never interpret constitutions, leaving every change to formal amendment by legislatures"
      ],
      "answer": 0,
      "pack": "practice-rc-2",
@@ -5617,7 +5617,7 @@
      "options": [
       "photography should no longer be used as evidence in courts, newspapers or science, now that images can be generated",
       "photographs' authority always depended on conditions, such as framing and the cost of faking, that digital tools have altered",
-      "digital signatures embedded at the moment of capture will soon restore complete trust in photographic images of every kind",
+      "digital signatures embedded at the moment of capture will soon restore complete public trust in photographic images of every kind",
       "photographs were perfectly reliable evidence until digital tools made manipulation cheap and easy"
      ],
      "answer": 1,
@@ -5637,7 +5637,7 @@
      "options": [
       "photographers deliberately deceive their viewers by choosing misleading angles and moments",
       "the frame of a photograph is always misleading, whatever the photographer's intentions",
-      "photographs taken from different angles are equally false, since each contradicts the other",
+      "photographs taken from different angles are all equally false, since each contradicts the others",
       "the accuracy of what is recorded can make the photographer's selective choices seem neutral"
      ],
      "answer": 3,
@@ -5656,7 +5656,7 @@
      "type": "mcq",
      "options": [
       "the fact that convincing fabrication cost more than photographing a scene",
-      "the absence of skilled manipulators able to paint out or combine images",
+      "the absence of skilled manipulators able to paint out details or combine images",
       "the impossibility of altering negatives once a picture had been taken",
       "the endorsement of courts, newspapers and scientists who adopted them"
      ],
@@ -5716,7 +5716,7 @@
      "type": "mcq",
      "options": [
       "restaurants routinely exaggerated the size of the fish they listed on their menus",
-      "they are always contradicted by the scientific data gathered after industrial fishing",
+      "they are always contradicted by the scientific data gathered after industrial fishing began",
       "they were deliberately falsified by merchants seeking to avoid taxes on their catch",
       "changes in recorded fish sizes could reflect factors other than changes in the population"
      ],
@@ -5758,7 +5758,7 @@
       "be stated openly as one chosen historical reference point among others, with its limits acknowledged",
       "be abandoned as hopelessly unambitious, since the sea was far richer a century earlier",
       "be presented as a full return to natural conditions, so as to win public support",
-      "be replaced in every case by a target of pre-industrial abundance, however hard that may be to reach"
+      "be replaced in every case by a target of pre-industrial abundance, however hard that target may be to reach"
      ],
      "answer": 0,
      "pack": "practice-rc-3",
@@ -5775,7 +5775,7 @@
      "set": "pr3-rc2",
      "type": "mcq",
      "options": [
-      "is resented mainly because it is expensive and slows down the matches that spectators have paid to watch live",
+      "is resented mainly because it is expensive and slows down the matches that spectators have paid good money to watch live",
       "has eliminated errors in refereeing, though fans still resent the delays it causes during play",
       "should be abandoned in all sports, since it has eroded the referee's authority instead of restoring it",
       "has in some sports multiplied disputes by shifting the standard of correctness and over-applying real-time rules"
@@ -5797,7 +5797,7 @@
      "options": [
       "it implies that a right answer exists, so an unwelcome outcome looks like a missed one",
       "commentators deliberately mislead viewers by replaying only the most damaging angles",
-      "replays always show the correct answer, which the referee on the pitch failed to see",
+      "replays always show the correct answer, which the referee on the pitch had failed to see",
       "referees refuse to watch replays, so obvious errors on the pitch go uncorrected"
      ],
      "answer": 0,
@@ -5816,7 +5816,7 @@
      "type": "mcq",
      "options": [
       "players frequently cheat in ways that only a slow-motion replay is able to reveal",
-      "the offside and handball rules should be abolished because neither can be applied at full speed",
+      "the offside and handball rules should be abolished because neither can be applied fairly at full speed",
       "frame-by-frame scrutiny can make rules meant for the naked eye yield decisions that seem absurd",
       "software for drawing offside lines is inaccurate by a few centimetres in most cases"
      ],
@@ -5978,7 +5978,7 @@
       "new scripts cannot represent the old words of the language, which therefore fall out of use",
       "old texts are destroyed when a script changes, so that nothing written before the reform survives",
       "within a generation, older writings become legible mainly to specialists who choose what to transcribe",
-      "governments ban the reading of older books and documents in order to make a clean break with the past"
+      "governments ban the reading of older books and documents in order to make a clean and final break with the past"
      ],
      "answer": 2,
      "pack": "practice-rc-3",
@@ -5997,7 +5997,7 @@
      "options": [
       "argue that Latin letters should replace all other scripts, since they are best supported on screens",
       "show that technology has had only beneficial effects on scripts, by making fonts and keyboards cheap",
-      "explain the history of encoding standards in detail, from the early decades of computing to the present",
+      "explain the history of encoding standards in detail, from the early decades of computing up to the present day",
       "introduce digital support as a further factor shaping script use, with lasting effects from earlier gaps"
      ],
      "answer": 3,
@@ -6569,7 +6569,7 @@
       "They could not find enough donated tools to stock their shelves.",
       "Borrowers returned items late or damaged, and members drifted away.",
       "Members preferred to buy their own tools rather than borrow them.",
-      "The yearly fee was too high for most of the families in the town."
+      "The yearly fee was too high for most of the families living in the town."
      ],
      "answer": 1,
      "pack": "practice-z1",
@@ -6715,7 +6715,7 @@
      "options": [
       "By flying in quick circles inside the hive to warm the air.",
       "By tensing their flight muscles rapidly without moving their wings.",
-      "By eating more honey than usual so that their bodies burn it.",
+      "By eating more honey than usual so that their bodies burn it as fuel.",
       "By sealing the hive entrance with wax to keep out cold air."
      ],
      "answer": 1,
@@ -6736,7 +6736,7 @@
      "options": [
       "To show that bees build parts of their hives from clay and mud.",
       "To explain that evaporating water carries heat away and so cools the hive.",
-      "To suggest that beekeepers should wrap hives in damp cloth in summer.",
+      "To suggest that beekeepers should wrap their hives in damp cloth during the summer.",
       "To show that bees need large amounts of water to make their honey."
      ],
      "answer": 1,
@@ -6776,7 +6776,7 @@
      "set": "z1-rc2",
      "type": "mcq",
      "options": [
-      "Beekeepers should control hive temperature themselves with small heaters and fans.",
+      "Beekeepers should control hive temperature themselves with small electric heaters and fans.",
       "Good beekeeping supports the colony's own temperature control rather than replacing it.",
       "Hives should always be opened in the morning, before the bees begin their work.",
       "Bees cannot survive hot or cold weather without help from a skilled beekeeper."
@@ -7157,7 +7157,7 @@
       "Free returns should be abolished immediately because of the lorries and the landfill they cause.",
       "Free returns achieved their purpose, but once customers expected them, they became hard to withdraw.",
       "Customers no longer trust online shopping now that many retailers charge a fee for returns.",
-      "Retailers made a serious mistake in offering free returns, which ate the profit from extra sales."
+      "Retailers made a serious mistake in offering free returns, which ate the profit from the extra sales."
      ],
      "answer": 1,
      "pack": "practice-z1",
@@ -7471,7 +7471,7 @@
      "options": [
       "marginal groups were more often involved in legal disputes than other groups, as court records show",
       "the selective way archives were formed can distort conclusions even when each document is read critically",
-      "historians should abandon official records in favour of oral traditions, songs and archaeological sources",
+      "historians should abandon official records altogether in favour of oral traditions, songs and archaeological sources",
       "historical documents frequently contain deliberate falsehoods that even careful historians fail to detect"
      ],
      "answer": 1,
@@ -7529,7 +7529,7 @@
      "set": "s1-rc1",
      "type": "mcq",
      "options": [
-      "neutral, since the author merely describes the two responses without evaluating either of them at all",
+      "neutral, since the author merely describes the two responses without evaluating either of them in any way",
       "dismissive, because both introduce biases worse than those of the official archives",
       "enthusiastic, because together they solve the problem of the archive's silences at last",
       "qualified appreciation, valuing both while noting that neither can fully overcome the archive's limits"
@@ -7669,7 +7669,7 @@
      "set": "s1-rc3",
      "type": "mcq",
      "options": [
-      "Most people say in surveys that they would much rather have honest friends than tactful ones, even when honesty sometimes hurts them.",
+      "Most people say in surveys that they would much rather have honest friends than tactful ones, even when that honesty sometimes hurts them.",
       "In a study, people given polite praise often believed their work had truly been well received, and were surprised by later criticism.",
       "Tactful answers are much more common among close friends and relatives than among strangers or new colleagues.",
       "Polite conventions differ between cultures, so that what counts as tactful in one may seem evasive in another."
@@ -7770,7 +7770,7 @@
      "type": "mcq",
      "options": [
       "Soil carbon practices have real benefits, but their uncertain carbon gains should not count as avoided emissions.",
-      "Practices that increase soil carbon should be abandoned, since their effect on the climate cannot be measured.",
+      "Practices that increase soil carbon should be abandoned, since their effect on the climate can never be measured.",
       "Soil carbon credits are fraudulent and should be banned, because farmers are paid for gains that never occur.",
       "Better models calibrated on more field trials will soon make soil carbon credits fully reliable offsets."
      ],
@@ -7921,7 +7921,7 @@
      "set": "s2-rc1",
      "type": "mcq",
      "options": [
-      "advertisers are responsible for the decline of foreign reporting, having moved their money to search engines",
+      "advertisers are responsible for the decline of foreign reporting, having moved their money to search engines and feeds",
       "subscriptions are the best solution to the problems of local journalism, as national titles have shown",
       "unbundling removed a hidden cross-subsidy, leaving reporting that matters to small, concerned audiences unfunded",
       "digital media have made all news coverage more trivial, since every article is now judged by its clicks"
@@ -7941,7 +7941,7 @@
      "set": "s2-rc1",
      "type": "mcq",
      "options": [
-      "click counts are frequently inaccurate and overstate how many people actually read an article to the end",
+      "click counts are frequently inaccurate and greatly overstate how many people actually read an article to the end",
       "the value of some reporting lies in its effects through a small readership, not in the readership's size",
       "local readers do not use the internet, so online reports on their councils go largely unread",
       "editors should ignore audience data entirely and publish whatever they consider important"
@@ -7962,7 +7962,7 @@
      "type": "mcq",
      "options": [
       "A single library membership fee pays for the whole collection, including specialised reference works few members consult.",
-      "A streaming service charges subscribers a separate fee for each film they choose to watch, and nothing for the rest.",
+      "A streaming service charges subscribers a separate fee for each film they choose to watch, and nothing for the rest of the catalogue.",
       "A software firm offers a free version of its product, supported by advertising shown to everyone who uses it.",
       "A charity asks each of its donors to fund a specific project of their own choosing rather than its general work."
      ],
@@ -7983,7 +7983,7 @@
      "options": [
       "local readers are unwilling to pay for any news at all, however closely it concerns them",
       "a small population may not supply enough paying subscribers, especially when summaries are free elsewhere",
-      "national titles with large and affluent audiences prevent local outlets from offering subscriptions",
+      "national titles with large and affluent audiences prevent local outlets from offering subscriptions of their own",
       "advertisers refuse to support papers that also charge their readers for subscriptions"
      ],
      "answer": 1,
@@ -8004,7 +8004,7 @@
       "Wheat, in a literal sense, domesticated human beings, using them to spread across vast areas of the earth.",
       "Domestication was a deliberate human project that succeeded completely in bending nature to human purposes.",
       "Domestication was reciprocal: humans were reshaped by the species they cultivated, largely without intending it.",
-      "Early farmers were healthier and taller than the foragers who preceded them, thanks to a steady food supply."
+      "Early farmers were healthier and taller than the foragers who preceded them, thanks to a steadier supply of food."
      ],
      "answer": 2,
      "pack": "varc-sectional-2",
@@ -8104,7 +8104,7 @@
       "The effect depends on aspects of performance and listening that the score does not record.",
       "Such moments never recur in other pieces, so analysis has no pattern to work with.",
       "Listeners cannot perceive differences in timing as small as a fraction of a second.",
-      "Analysts dislike discussing individual performances and confine themselves to scores."
+      "Analysts dislike discussing individual performances and confine themselves to printed scores."
      ],
      "answer": 0,
      "pack": "varc-sectional-2",
@@ -8141,7 +8141,7 @@
      "set": "s2-rc3",
      "type": "mcq",
      "options": [
-      "shows that the teacher does not really understand the music being taught",
+      "shows that the teacher does not really understand the music that is being taught",
       "is worthless because it is incomplete and stops short of a real reason",
       "should be replaced by demonstration alone, which the student can imitate",
       "can still be valuable if it helps the student apply the reasoning elsewhere"
@@ -8162,7 +8162,7 @@
      "type": "mcq",
      "options": [
       "quantification gives a defensible basis for decisions where trust in personal judgement is weak",
-      "officials lack the experience needed to make such decisions on the basis of their own judgement",
+      "officials lack the experience needed to make such decisions soundly on the basis of their own judgement",
       "the public prefers numbers to words and distrusts any decision that is explained in prose",
       "numbers are always more accurate than human judgement, as officials have long recognised"
      ],

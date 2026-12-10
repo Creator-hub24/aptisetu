@@ -78,7 +78,7 @@
     "They could not find enough donated tools to stock their shelves.",
     "Borrowers returned items late or damaged, and members drifted away.",
     "Members preferred to buy their own tools rather than borrow them.",
-    "The yearly fee was too high for most of the families in the town."
+    "The yearly fee was too high for most of the families living in the town."
    ],
    "answer": 1
   },
@@ -200,7 +200,7 @@
    "options": [
     "By flying in quick circles inside the hive to warm the air.",
     "By tensing their flight muscles rapidly without moving their wings.",
-    "By eating more honey than usual so that their bodies burn it.",
+    "By eating more honey than usual so that their bodies burn it as fuel.",
     "By sealing the hive entrance with wax to keep out cold air."
    ],
    "answer": 1
@@ -218,7 +218,7 @@
    "options": [
     "To show that bees build parts of their hives from clay and mud.",
     "To explain that evaporating water carries heat away and so cools the hive.",
-    "To suggest that beekeepers should wrap hives in damp cloth in summer.",
+    "To suggest that beekeepers should wrap their hives in damp cloth during the summer.",
     "To show that bees need large amounts of water to make their honey."
    ],
    "answer": 1
@@ -252,7 +252,7 @@
    "set": "z1-rc2",
    "type": "mcq",
    "options": [
-    "Beekeepers should control hive temperature themselves with small heaters and fans.",
+    "Beekeepers should control hive temperature themselves with small electric heaters and fans.",
     "Good beekeeping supports the colony's own temperature control rather than replacing it.",
     "Hives should always be opened in the morning, before the bees begin their work.",
     "Bees cannot survive hot or cold weather without help from a skilled beekeeper."
@@ -573,7 +573,7 @@
     "Free returns should be abolished immediately because of the lorries and the landfill they cause.",
     "Free returns achieved their purpose, but once customers expected them, they became hard to withdraw.",
     "Customers no longer trust online shopping now that many retailers charge a fee for returns.",
-    "Retailers made a serious mistake in offering free returns, which ate the profit from extra sales."
+    "Retailers made a serious mistake in offering free returns, which ate the profit from the extra sales."
    ],
    "answer": 1
   },

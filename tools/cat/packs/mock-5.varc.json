@@ -91,7 +91,7 @@
    "options": [
     "aviation's success rests on features other fields lack, so they should borrow its principle, not its procedures",
     "aviation's approach to failure is overrated, since its record owes more to luck than to learning",
-    "hospitals should adopt aviation's reporting systems unchanged, as anaesthesia did with such marked success",
+    "hospitals should adopt aviation's reporting systems unchanged, just as anaesthesia did with such marked success early on",
     "pilots are more careful than doctors because they personally share the risks of every error"
    ],
    "answer": 0
@@ -146,7 +146,7 @@
    "set": "m5-rc2",
    "type": "mcq",
    "options": [
-    "dishonest, deliberately hiding facts that would weaken their case",
+    "dishonest, deliberately hiding facts that would weaken the case they make",
     "inclined to overlook the conditions that make aviation's approach work",
     "uninterested in safety and more concerned with cutting costs",
     "experts in aviation history who assume others know its details"
@@ -225,7 +225,7 @@
     "Rural birds sing better than urban birds, whose songs have been degraded by traffic noise.",
     "Urban birds have successfully adapted to noise, shifting pitch and timing at no real cost.",
     "Urban song reflects a compromise among competing pressures, which a single explanation can obscure.",
-    "The masking explanation is completely wrong, since higher notes do not carry as far as low ones."
+    "The masking explanation is completely wrong, since higher notes do not carry as far as lower ones do."
    ],
    "answer": 2
   },
@@ -300,7 +300,7 @@
    "options": [
     "argue that advertisements should be banned from screens where users accept terms",
     "show that users never read the terms of service they accept dozens of times a week",
-    "prove that digital agreements are legally invalid, because a click is not a signature in law",
+    "prove that digital agreements are legally invalid, because a click is not a valid signature in law",
     "illustrate how digital consent has no marker separating a consequential act from a trivial one"
    ],
    "answer": 3

@@ -166,7 +166,7 @@
    "type": "mcq",
    "options": [
     "should be abolished in the digital age, since permanent records make them pointless",
-    "exist mainly because evidence becomes unreliable over time, as memories fade and witnesses die",
+    "exist mainly because evidence becomes unreliable over time, as memories fade and old witnesses die",
     "are unique to modern legal systems, having arisen only with the bankruptcy laws",
     "serve a forward-looking purpose, letting people rely on settled matters and rebuild their lives"
    ],
@@ -185,7 +185,7 @@
    "type": "mcq",
    "options": [
     "prove that the decay of evidence is entirely irrelevant to the law's rules",
-    "argue that limitation periods should be lengthened for document-based claims",
+    "argue that limitation periods should be lengthened for claims that rest on documents",
     "show that evidence decay cannot be the whole rationale for limitation periods",
     "criticise legal systems for applying limitation rules inconsistently"
    ],
@@ -244,7 +244,7 @@
     "such services are planned by reference to mapped streets and registered addresses",
     "authorities lack the funds to extend water, drainage or schools to any new area",
     "residents refuse to cooperate with the surveys that authorities try to carry out",
-    "informal settlements are always located on dangerous land that cannot be serviced"
+    "informal settlements are always located on dangerous land that cannot be safely serviced"
    ],
    "answer": 0
   },

@@ -152,7 +152,7 @@
    "set": "b16-rc2",
    "type": "mcq",
    "options": [
-    "traders are gamblers who usually lose money on bales whose contents prove worthless",
+    "traders are gamblers who usually lose money on bales whose contents prove to be worthless",
     "the trade should be regulated like gambling, since buyers are risking money unseen",
     "customers in the markets cannot know the quality of the garments they buy",
     "success in the trade depends on skill in managing uncertainty, not merely on chance"
@@ -207,7 +207,7 @@
    "type": "mcq",
    "options": [
     "Fire is always beneficial to ecosystems, so every park should burn its land as often as it possibly can.",
-    "Early travellers were poor observers of nature who regularly mistook managed forests for open grassland.",
+    "Early travellers were poor observers of nature who regularly mistook managed forests for natural open grassland.",
     "Some landscapes valued as natural were kept that way by human practices, so removing people changed them.",
     "Forests are less valuable than grasslands, so parks should prevent trees from spreading."
    ],
@@ -404,7 +404,7 @@
    "set": "b16-rc6",
    "type": "mcq",
    "options": [
-    "octopuses can regrow lost limbs, and a severed arm keeps working while a new one forms",
+    "octopuses can regrow lost limbs, and a severed arm keeps working normally while a new one forms",
     "octopuses feel pain in their arms even after the arms are separated from the body",
     "much of the octopus's nervous control is spread through its arms rather than centralised",
     "the octopus's central brain is larger and more complex than scientists once thought"
@@ -460,7 +460,7 @@
    "options": [
     "it is more intelligent than mammals despite having evolved from a worm-like ancestor",
     "its mind may be rich yet unlike ours, which questions our habit of extending concern by resemblance",
-    "science has now proved beyond doubt that it is sentient, so our treatment of it must change at once",
+    "science has now proved beyond any doubt that it is sentient, so our treatment of it must change at once",
     "its evolutionary history is unknown, so we cannot tell how its intelligence arose"
    ],
    "answer": 1

@@ -16,7 +16,7 @@
     "manual work is more satisfying than office work, which is why the trades have kept their appeal",
     "all young people should be trained as tradespeople, since graduates now earn less than electricians",
     "forecasts about work overlook skilled trades that resist mechanisation and offshoring and remain in demand",
-    "skilled manual trades are disappearing because of automation, leaving only professional and service jobs"
+    "skilled manual trades are disappearing because of automation, leaving only professional and low-paid service jobs"
    ],
    "answer": 2
   },
@@ -148,7 +148,7 @@
    "options": [
     "Better forecasts help farmers only insofar as they fit the scale, timing and risks of farmers' decisions.",
     "Monsoon forecasts have not improved in recent decades, despite better models of ocean temperatures.",
-    "Farmers should rely on advice rather than forecasts, since advice leads to better decisions on average.",
+    "Farmers should rely on advice rather than forecasts, since advice leads them to better decisions on average.",
     "Probabilistic forecasting should be abandoned, because honest uncertainty erodes the trust of farmers."
    ],
    "answer": 0
@@ -168,7 +168,7 @@
     "describing the history of a particular constitution, from its drafting to its later amendments by legislatures",
     "how constitutions square binding later generations with democracy, and the trade-offs among ways to adapt them",
     "defending judicial interpretation as the best form of constitutional change, since it keeps old texts current",
-    "arguing that constitutions should be rewritten by each generation so that the living are not ruled by the dead"
+    "arguing that constitutions should be rewritten by each generation so that the living are never ruled by the dead"
    ],
    "answer": 1
   },
@@ -206,7 +206,7 @@
     "interpretation moves the problem of democratic legitimacy to the judiciary rather than solving it",
     "constitutions written long ago are always misunderstood by the courts that read them today",
     "judges are generally more competent than legislators to adapt a constitution to the present",
-    "courts should never interpret constitutions, leaving every change to formal amendment instead"
+    "courts should never interpret constitutions, leaving every change to formal amendment by legislatures"
    ],
    "answer": 0
   },
@@ -243,7 +243,7 @@
    "options": [
     "photography should no longer be used as evidence in courts, newspapers or science, now that images can be generated",
     "photographs' authority always depended on conditions, such as framing and the cost of faking, that digital tools have altered",
-    "digital signatures embedded at the moment of capture will soon restore complete trust in photographic images of every kind",
+    "digital signatures embedded at the moment of capture will soon restore complete public trust in photographic images of every kind",
     "photographs were perfectly reliable evidence until digital tools made manipulation cheap and easy"
    ],
    "answer": 1
@@ -262,7 +262,7 @@
    "options": [
     "photographers deliberately deceive their viewers by choosing misleading angles and moments",
     "the frame of a photograph is always misleading, whatever the photographer's intentions",
-    "photographs taken from different angles are equally false, since each contradicts the other",
+    "photographs taken from different angles are all equally false, since each contradicts the others",
     "the accuracy of what is recorded can make the photographer's selective choices seem neutral"
    ],
    "answer": 3
@@ -280,7 +280,7 @@
    "type": "mcq",
    "options": [
     "the fact that convincing fabrication cost more than photographing a scene",
-    "the absence of skilled manipulators able to paint out or combine images",
+    "the absence of skilled manipulators able to paint out details or combine images",
     "the impossibility of altering negatives once a picture had been taken",
     "the endorsement of courts, newspapers and scientists who adopted them"
    ],

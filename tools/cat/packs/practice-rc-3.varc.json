@@ -33,7 +33,7 @@
    "type": "mcq",
    "options": [
     "restaurants routinely exaggerated the size of the fish they listed on their menus",
-    "they are always contradicted by the scientific data gathered after industrial fishing",
+    "they are always contradicted by the scientific data gathered after industrial fishing began",
     "they were deliberately falsified by merchants seeking to avoid taxes on their catch",
     "changes in recorded fish sizes could reflect factors other than changes in the population"
    ],
@@ -73,7 +73,7 @@
     "be stated openly as one chosen historical reference point among others, with its limits acknowledged",
     "be abandoned as hopelessly unambitious, since the sea was far richer a century earlier",
     "be presented as a full return to natural conditions, so as to win public support",
-    "be replaced in every case by a target of pre-industrial abundance, however hard that may be to reach"
+    "be replaced in every case by a target of pre-industrial abundance, however hard that target may be to reach"
    ],
    "answer": 0
   },
@@ -89,7 +89,7 @@
    "set": "pr3-rc2",
    "type": "mcq",
    "options": [
-    "is resented mainly because it is expensive and slows down the matches that spectators have paid to watch live",
+    "is resented mainly because it is expensive and slows down the matches that spectators have paid good money to watch live",
     "has eliminated errors in refereeing, though fans still resent the delays it causes during play",
     "should be abandoned in all sports, since it has eroded the referee's authority instead of restoring it",
     "has in some sports multiplied disputes by shifting the standard of correctness and over-applying real-time rules"
@@ -110,7 +110,7 @@
    "options": [
     "it implies that a right answer exists, so an unwelcome outcome looks like a missed one",
     "commentators deliberately mislead viewers by replaying only the most damaging angles",
-    "replays always show the correct answer, which the referee on the pitch failed to see",
+    "replays always show the correct answer, which the referee on the pitch had failed to see",
     "referees refuse to watch replays, so obvious errors on the pitch go uncorrected"
    ],
    "answer": 0
@@ -128,7 +128,7 @@
    "type": "mcq",
    "options": [
     "players frequently cheat in ways that only a slow-motion replay is able to reveal",
-    "the offside and handball rules should be abolished because neither can be applied at full speed",
+    "the offside and handball rules should be abolished because neither can be applied fairly at full speed",
     "frame-by-frame scrutiny can make rules meant for the naked eye yield decisions that seem absurd",
     "software for drawing offside lines is inaccurate by a few centimetres in most cases"
    ],
@@ -282,7 +282,7 @@
     "new scripts cannot represent the old words of the language, which therefore fall out of use",
     "old texts are destroyed when a script changes, so that nothing written before the reform survives",
     "within a generation, older writings become legible mainly to specialists who choose what to transcribe",
-    "governments ban the reading of older books and documents in order to make a clean break with the past"
+    "governments ban the reading of older books and documents in order to make a clean and final break with the past"
    ],
    "answer": 2
   },
@@ -300,7 +300,7 @@
    "options": [
     "argue that Latin letters should replace all other scripts, since they are best supported on screens",
     "show that technology has had only beneficial effects on scripts, by making fonts and keyboards cheap",
-    "explain the history of encoding standards in detail, from the early decades of computing to the present",
+    "explain the history of encoding standards in detail, from the early decades of computing up to the present day",
     "introduce digital support as a further factor shaping script use, with lasting effects from earlier gaps"
    ],
    "answer": 3
