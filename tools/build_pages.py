@@ -202,9 +202,8 @@ exec(open("tools/facts.py").read())
 import json as _omj, datetime as _omdt
 _oml=sorted(_omj.load(open("data/open-mock.json",encoding="utf8"))["mocks"],key=lambda m:m["starts_at"]); _omnow=_omdt.datetime.now(_omdt.timezone.utc); _omh=next((m for m in _oml if _omdt.datetime.fromisoformat(m["ends_at"])>_omnow),_oml[-1]); _omh_q=sum(_omh["questions"].values()); _omh_d=_omdt.date.fromisoformat(_omh["date"]); _omh_date=f"Sunday {_omh_d.day} {_omh_d.strftime('%B %Y')}"; _omh_label=_omh.get("label") or ("Ranked" if _omh.get("ranked") else "Unranked practice"); _wa=(CFG.get("WHATSAPP") or dict(SOCIAL).get("WhatsApp Channel") or "").strip()
 _wa_link=(f'<a href="{A(_wa)}" target="_blank" rel="noopener">WhatsApp channel</a>' if _wa else "WhatsApp channel")
-_om_live=_omdt.datetime.fromisoformat(_omh["ends_at"])>_omnow  # False once the last scheduled Open Mock has ended
-_hero2=(f'<a href="open-mock.html" class="btn btn-ghost" id="hero-om" data-end="{_omh["ends_at"]}" data-alt-href="mock-tests.html" data-alt-text="Take a full CAT mock">Take the Open Mock</a>' if _om_live else '<a href="mock-tests.html" class="btn btn-ghost">Take a full CAT mock</a>')
-_om_note=(f"Next edition: <b>{_omh_date}</b>, 10 am to 10 pm IST. {_omh_label}, with no leaderboard. Reminders on the {_wa_link}." if _om_live else f"The {_omh_d.strftime('%B %Y')} edition has ended; you can still take its sections as practice. The next date will be announced here and on the {_wa_link}.")
+# Weekly Open Mock ended (Vaibhav, 10 Dec 2026): the hero always shows the full-CAT-mock button, whatever the schedule in data/open-mock.json.
+_hero2='<a href="mock-tests.html" class="btn btn-ghost">Take a full CAT mock</a>'
 # Countdown strip: exams in date order, each date from the official site (CAT: iimcat.ac.in, XAT: xatonline.in). home-countdown.js shows the first one not yet over and hides the strip when none is left.
 _CD=[("CAT 2026 exam","2026-11-29"),("XAT 2027 exam","2027-01-03")]
 _cd_up=[e for e in _CD if _omdt.date.fromisoformat(e[1])>=_omnow.astimezone(_omdt.timezone(_omdt.timedelta(hours=5,minutes=30))).date()] or _CD[-1:]
@@ -1039,12 +1038,11 @@ _M,_S,_PR=_pack_cards()
 page("mock-tests.html","Mock Tests","""
 <div class="page-head"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Mock Tests</div><h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">CAT mock tests</h1><p class="muted">Full CAT-pattern mocks: VARC, DILR and QA, 40 minutes per section, +3 / −1 for a wrong MCQ and 0 for a wrong TITA. Take the sections in order (VARC, DILR, QA) for the real exam experience.</p></div></div>
 <section style="padding-top:16px"><div class="container">
-<div class="notice" style="margin-bottom:16px">📅 <b>AptiSetu Open Mock</b>: one free mock for everyone every Sunday. %OML% <a href="open-mock.html">Details and next date →</a></div>
 <h2>Full mocks</h2><div class="grid g3">%M%</div>
 <h2 style="margin-top:24px">Sectional tests</h2><div class="grid g3">%S%</div>
 <h2 style="margin-top:24px">Practice packs</h2><div class="grid g3">%P%</div>
 <div class="notice" style="margin-top:20px">Random CAT sectionals and topic practice are on the <a href="cat-practice.html">CAT practice page</a>. Bank, SSC and GMAT mocks are coming soon.</div></div></section>
-""".replace("%OML%",_om_note).replace("%M%",_M).replace("%S%",_S).replace("%P%",_PR), desc="Free full-length CAT mocks, VARC and DILR sectionals and practice packs, with CAT marking and worked solutions.")
+""".replace("%M%",_M).replace("%S%",_S).replace("%P%",_PR), desc="Free full-length CAT mocks, VARC and DILR sectionals and practice packs, with CAT marking and worked solutions.")
 
 page("placements.html","Placement Prep","""
 <div class="page-head"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Placement Prep</div><h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">Campus placement prep</h1><p class="muted">Aptitude practice for the written round of IT-services and campus hiring tests: Quant, Reasoning and data-interpretation questions with worked solutions.</p></div></div>

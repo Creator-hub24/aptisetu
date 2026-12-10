@@ -32,17 +32,18 @@ def _om_card(m, first):
  </div>"""
 _om = _oms[0]
 _omlabel_short = _om_label(_om)
-page("open-mock.html", "AptiSetu Open Mock", f"""
+# Weekly Open Mock ended (Vaibhav, 10 Dec 2026). The page is kept (old links and bookmarks still work) but is no longer
+# linked from the site and is noindex, so it is left out of sitemap.xml. The edition card code above is kept unused.
+page("open-mock.html", "AptiSetu Open Mock", """
 <div class="page-head"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / <a href="mock-tests.html">Mock Tests</a> / Open Mock</div>
-<h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">AptiSetu Open Mock</h1>
-<p class="om-label" style="margin:4px 0 8px"><span class="sbadge soon" style="font-size:.9rem">Unranked practice</span></p>
-<p class="muted" style="max-width:720px">One free CAT-pattern mock that everyone can take on the same day. It runs every <b>Sunday, 10:00 am to 10:00 pm IST</b>. Every edition is <b>unranked practice</b>: there is no leaderboard and no rank.</p></div></div>
+<h1 style="font-size:clamp(1.8rem,4vw,2.6rem)">AptiSetu Open Mock</h1></div></div>
 <section style="padding-top:16px"><div class="container" style="max-width:860px">
-{"".join(_om_card(m, i == 0) for i, m in enumerate(_oms))}
- <p class="muted" style="font-size:.85rem">Only you can see your scores. Nothing is shown to other people.</p>
+ <div class="notice om-ended" role="status"><p style="margin:0">The weekly Open Mock has ended. Practise with our <a href="mock-tests.html">full CAT mocks</a> instead.</p></div>
 </div></section>
-""", desc="AptiSetu Open Mock: a free CAT-pattern mock, every Sunday, 10 am to 10 pm IST. Unranked practice, with no leaderboard and no rank.",
-     extra='<script src="assets/js/open-mock.js"></script>')
+""", desc="The weekly AptiSetu Open Mock has ended. Practise with our full CAT mocks instead.",
+     noindex=True)
+
+
 
 page("account.html", "My account", f"""
 <div class="page-head compact-head"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / My account</div>
@@ -56,7 +57,7 @@ page("account.html", "My account", f"""
 
 page("pass.html", "AptiSetu Pass", f"""
 <div class="page-head compact-head"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / AptiSetu Pass</div>
-<h1 style="font-size:clamp(1.6rem,3.6vw,2.3rem)">AptiSetu Pass</h1><p class="muted" style="max-width:680px">Free practice stays free: every question, solution, quiz, sectional and the Open Mock itself. When it launches, the Pass will add the extras below.</p></div></div>
+<h1 style="font-size:clamp(1.6rem,3.6vw,2.3rem)">AptiSetu Pass</h1><p class="muted" style="max-width:680px">Free practice stays free: every question, solution, quiz and sectional. When it launches, the Pass will add the extras below.</p></div></div>
 <section style="padding-top:12px"><div class="container" style="max-width:860px">
  <div class="card"><h2 style="margin-top:0"><span class="status st-soon">Coming soon</span> What the Pass is planned to add</h2><ul>
   <li><b>Detailed report</b> after every test: weak topics, time per question and your progress graph.</li>
