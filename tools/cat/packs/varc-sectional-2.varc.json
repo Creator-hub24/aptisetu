@@ -13,10 +13,10 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "advertisers are responsible for the decline of foreign reporting",
-    "subscriptions are the best solution to the problems of local journalism",
-    "the unbundling of news has removed a hidden cross-subsidy, leaving reporting valuable to small, concerned audiences without a means of support",
-    "digital media have made all news coverage more trivial"
+    "advertisers are responsible for the decline of foreign reporting, having moved their money to search engines",
+    "subscriptions are the best solution to the problems of local journalism, as national titles have shown",
+    "unbundling removed a hidden cross-subsidy, leaving reporting that matters to small, concerned audiences unfunded",
+    "digital media have made all news coverage more trivial, since every article is now judged by its clicks"
    ],
    "answer": 2
   },
@@ -32,10 +32,10 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "click counts are frequently inaccurate",
-    "the value of some reporting lies in its effects through a small readership rather than in the size of that readership",
-    "local readers do not use the internet",
-    "editors should ignore audience data entirely"
+    "click counts are frequently inaccurate and overstate how many people actually read an article to the end",
+    "the value of some reporting lies in its effects through a small readership, not in the readership's size",
+    "local readers do not use the internet, so online reports on their councils go largely unread",
+    "editors should ignore audience data entirely and publish whatever they consider important"
    ],
    "answer": 1
   },
@@ -51,10 +51,10 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "A single membership fee at a public library pays for the whole collection, including specialised reference works that few members ever consult.",
-    "A streaming service charges extra for each film watched.",
-    "A software firm offers a free version supported by advertising.",
-    "A charity asks donors to fund a specific project of their choosing."
+    "A single library membership fee pays for the whole collection, including specialised reference works few members consult.",
+    "A streaming service charges subscribers a separate fee for each film they choose to watch, and nothing for the rest.",
+    "A software firm offers a free version of its product, supported by advertising shown to everyone who uses it.",
+    "A charity asks each of its donors to fund a specific project of their own choosing rather than its general work."
    ],
    "answer": 0
   },
@@ -70,10 +70,10 @@
    "set": "s2-rc1",
    "type": "mcq",
    "options": [
-    "local readers are unwilling to pay for any news",
-    "a small population may not provide enough paying subscribers, particularly when summaries are available for free",
-    "national titles prevent local outlets from offering subscriptions",
-    "advertisers refuse to support subscription papers"
+    "local readers are unwilling to pay for any news at all, however closely it concerns them",
+    "a small population may not supply enough paying subscribers, especially when summaries are free elsewhere",
+    "national titles with large and affluent audiences prevent local outlets from offering subscriptions",
+    "advertisers refuse to support papers that also charge their readers for subscriptions"
    ],
    "answer": 1
   },
@@ -89,10 +89,10 @@
    "set": "s2-rc2",
    "type": "mcq",
    "options": [
-    "Wheat, in a literal sense, domesticated human beings.",
-    "Domestication was a deliberate human project that succeeded completely.",
-    "Domestication was a reciprocal process in which humans were reshaped by the species they cultivated, largely without intending the outcome.",
-    "Early farmers were healthier than foragers."
+    "Wheat, in a literal sense, domesticated human beings, using them to spread across vast areas of the earth.",
+    "Domestication was a deliberate human project that succeeded completely in bending nature to human purposes.",
+    "Domestication was reciprocal: humans were reshaped by the species they cultivated, largely without intending it.",
+    "Early farmers were healthier and taller than the foragers who preceded them, thanks to a steady food supply."
    ],
    "answer": 2
   },
@@ -108,10 +108,10 @@
    "set": "s2-rc2",
    "type": "mcq",
    "options": [
-    "foraging was always more productive than farming",
-    "the difficulty of returning to foraging arose from cumulative effects rather than from any single mistaken decision",
-    "early farmers were foolish to adopt agriculture",
-    "agriculture was imposed on early communities by outsiders"
+    "foraging was always more productive than farming, so early farmers would have done better to keep it",
+    "the difficulty of returning to foraging came from cumulative effects, not from any single mistaken decision",
+    "early farmers were foolish to adopt agriculture when its costs to their health and labour were so plain to see",
+    "agriculture was imposed on early communities by outsiders who wanted their land for fields"
    ],
    "answer": 1
   },
@@ -146,10 +146,10 @@
    "set": "s2-rc2",
    "type": "mcq",
    "options": [
-    "shorter stature is always caused by heavier labour",
-    "the skeletal differences reflect the farmers' way of life rather than differences in the populations that happened to be sampled",
-    "foragers never suffered from poor health",
-    "early farmers kept careful records of their health"
+    "shorter stature is always caused by heavier labour in childhood rather than by diet, disease or inheritance",
+    "the skeletal differences reflect the farmers' way of life, not differences between the populations sampled",
+    "foragers never suffered from poor health, heavy labour or shortages of food",
+    "early farmers kept careful records of their health that confirm what the skeletons show"
    ],
    "answer": 1
   },
@@ -165,10 +165,10 @@
    "set": "s2-rc3",
    "type": "mcq",
    "options": [
-    "prove that scores fully determine musical experience",
-    "show that performers are generally anti-intellectual",
-    "argue that musical analysis should be abandoned",
-    "clarify the conditions under which explanation of music is valuable and those under which musicians rightly resist it"
+    "prove that scores fully determine musical experience, whoever happens to perform them",
+    "show that performers are generally anti-intellectual in their suspicion of analysis",
+    "argue that musical analysis should be abandoned in favour of listening and demonstration",
+    "clarify when explanation of music is valuable and when musicians are right to resist it"
    ],
    "answer": 3
   },
@@ -184,10 +184,10 @@
    "set": "s2-rc3",
    "type": "mcq",
    "options": [
-    "The effect depends on features of performance and listening that the score does not record.",
-    "Such moments never recur in other pieces.",
-    "Listeners cannot perceive differences in timing.",
-    "Analysts dislike discussing individual performances."
+    "The effect depends on aspects of performance and listening that the score does not record.",
+    "Such moments never recur in other pieces, so analysis has no pattern to work with.",
+    "Listeners cannot perceive differences in timing as small as a fraction of a second.",
+    "Analysts dislike discussing individual performances and confine themselves to scores."
    ],
    "answer": 0
   },
@@ -204,9 +204,9 @@
    "type": "mcq",
    "options": [
     "structural understanding can enrich emotional response rather than replace it",
-    "analysis fully explains why music moves listeners",
-    "repetition is the most important feature of musical form",
-    "untrained listeners enjoy music more than trained ones"
+    "analysis fully explains why music moves listeners, once its structure is understood",
+    "repetition is the most important feature of musical form in any long piece",
+    "untrained listeners enjoy music more than trained ones, who hear only structure"
    ],
    "answer": 0
   },
@@ -222,9 +222,9 @@
    "set": "s2-rc3",
    "type": "mcq",
    "options": [
-    "shows that the teacher does not understand the music",
-    "is worthless because it is incomplete",
-    "should be replaced by demonstration alone",
+    "shows that the teacher does not really understand the music being taught",
+    "is worthless because it is incomplete and stops short of a real reason",
+    "should be replaced by demonstration alone, which the student can imitate",
     "can still be valuable if it helps the student apply the reasoning elsewhere"
    ],
    "answer": 3
@@ -241,10 +241,10 @@
    "set": "s2-rc4",
    "type": "mcq",
    "options": [
-    "quantification offers a defensible basis for decisions where trust in personal judgement is weak",
-    "officials lack the experience to make decisions",
-    "the public prefers numbers to words",
-    "numbers are always more accurate than human judgement"
+    "quantification gives a defensible basis for decisions where trust in personal judgement is weak",
+    "officials lack the experience needed to make such decisions on the basis of their own judgement",
+    "the public prefers numbers to words and distrusts any decision that is explained in prose",
+    "numbers are always more accurate than human judgement, as officials have long recognised"
    ],
    "answer": 0
   },
@@ -260,10 +260,10 @@
    "set": "s2-rc4",
    "type": "mcq",
    "options": [
-    "professions that adopt numbers are incompetent",
-    "medicine has never used numbers",
-    "strong professions always produce better outcomes",
-    "the adoption of measurement may indicate that a profession's personal authority is contested"
+    "professions that adopt numbers are incompetent and need formulas to hide their mistakes",
+    "medicine has never used numbers, even when its authority came under public challenge",
+    "strong professions always produce better outcomes than those that rely on measurement",
+    "adopting measurement may signal that a profession's personal authority is contested"
    ],
    "answer": 3
   },
@@ -279,10 +279,10 @@
    "set": "s2-rc4",
    "type": "mcq",
    "options": [
-    "A government replaces a committee with an independent auditor.",
-    "A school is praised for its examination results by parents.",
-    "A city publishes crime statistics that show a decline in burglary.",
-    "Police officers, assessed by the number of cases closed, begin recording minor incidents as resolved without investigating them."
+    "A government replaces a committee of experienced officials with an independent auditor who reports to parliament.",
+    "A school is praised by parents for its examination results, which have risen steadily over several years.",
+    "A city publishes crime statistics showing a decline in burglary after it installs more street lighting.",
+    "Police officers, judged by cases closed, start recording minor incidents as resolved without investigating them."
    ],
    "answer": 3
   },
@@ -298,10 +298,10 @@
    "set": "s2-rc4",
    "type": "mcq",
    "options": [
-    "summarise the history of measurement in medicine",
-    "argue for a return to discretionary decision-making",
-    "reject quantification as harmful",
-    "balance the preceding criticism by noting the benefits of numbers and warning against confusing defensibility with correctness"
+    "summarise the history of measurement in medicine and other professions secure in their authority",
+    "argue for a return to discretionary decision-making by trusted officials who share a common background",
+    "reject quantification as harmful, since those it judges always learn to improve the number instead",
+    "balance the preceding criticism by noting what numbers offer and warning against confusing defensible with correct"
    ],
    "answer": 3
   },
