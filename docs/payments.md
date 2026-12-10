@@ -13,8 +13,8 @@ what code exists, what it does, and the exact steps to turn it on later. The cod
 *AptiSetu Pass* is a planned paid plan (one payment, valid for a period, one person). The idea is to charge for
 extras such as the detailed report, saved history across devices and full-length mocks. Payments use
 **Razorpay** (an Indian payment company). The page [pass.html](../pass.html) says "Coming soon, not on sale yet".
-Terms and the [refund policy](../refund.html) are marked *draft*, and those three pages are `noindex` and not in
-the sitemap.
+The Pass section of the terms and the [refund policy](../refund.html) are marked *draft*. `pass.html` and
+`refund.html` are `noindex` and not in the sitemap.
 
 ## 2. Which files
 
