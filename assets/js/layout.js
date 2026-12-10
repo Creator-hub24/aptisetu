@@ -49,12 +49,13 @@
   }
   // footer is written into each page by tools/build_pages.py
 
-  // Labelled Telegram / WhatsApp join CTAs for quiz/exam results (URLs from config.js).
+  // Labelled Telegram / WhatsApp / YouTube join CTAs for quiz/exam results (URLs from config.js).
   window.joinCta = function () {
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    const tg = (S.TELEGRAM || "").trim(), wa = (S.WHATSAPP || "").trim(), btns = [];
+    const tg = (S.TELEGRAM || "").trim(), wa = (S.WHATSAPP || "").trim(), yt = (S.YOUTUBE || "").trim(), btns = [];
     if (tg) btns.push(`<a class="btn btn-ghost btn-join btn-telegram" href="${esc(tg)}" target="_blank" rel="noopener">Join Telegram</a>`);
     if (wa) btns.push(`<a class="btn btn-ghost btn-join btn-whatsapp" href="${esc(wa)}" target="_blank" rel="noopener">Join WhatsApp Channel</a>`);
+    if (yt) btns.push(`<a class="btn btn-ghost btn-join btn-youtube" href="${esc(yt)}" target="_blank" rel="noopener">Subscribe on YouTube</a>`);
     if (!btns.length) return "";
     return `<p class="join-note muted">Get the daily quiz and Open Mock reminders.</p><div class="cta-row join-row">${btns.join("")}</div>`;
   };

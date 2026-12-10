@@ -82,11 +82,12 @@ TITLES={}
 GC_TAG=(f'<script data-goatcounter="https://{GC}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n    ' if GC else "")
 SOCIAL=[(n,u) for n,u in (("WhatsApp Channel",CFG.get("WHATSAPP","").strip()),("YouTube",CFG.get("YOUTUBE","").strip()),("Telegram",CFG.get("TELEGRAM","").strip()),("Instagram",CFG.get("INSTAGRAM","").strip()),("Facebook",CFG.get("FACEBOOK","").strip())) if u]
 def join_cta_html(extra_class=""):
-    """Labelled Telegram / WhatsApp join buttons. Empty if those URLs are unset."""
+    """Labelled Telegram / WhatsApp Channel / YouTube join buttons. Each is left out if its URL is unset."""
     btns=[]
-    tg,wa=CFG.get("TELEGRAM","").strip(),CFG.get("WHATSAPP","").strip()
+    tg,wa,yt=CFG.get("TELEGRAM","").strip(),CFG.get("WHATSAPP","").strip(),CFG.get("YOUTUBE","").strip()
     if tg: btns.append(f'<a class="btn btn-ghost btn-join btn-telegram" href="{A(tg)}" target="_blank" rel="noopener">Join Telegram</a>')
     if wa: btns.append(f'<a class="btn btn-ghost btn-join btn-whatsapp" href="{A(wa)}" target="_blank" rel="noopener">Join WhatsApp Channel</a>')
+    if yt: btns.append(f'<a class="btn btn-ghost btn-join btn-youtube" href="{A(yt)}" target="_blank" rel="noopener">Subscribe on YouTube</a>')
     return f'<div class="cta-row join-row {extra_class}">{"".join(btns)}</div>' if btns else ""
 SOCIAL_ICONS={
 "Facebook":'<path d="M14 21v-8h3l.5-3.5H14V7.7c0-1 .4-1.7 1.8-1.7h1.8V3.1A22 22 0 0 0 15.3 3C12.8 3 11 4.6 11 7.4v2.1H8V13h3v8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>',
@@ -100,7 +101,7 @@ def footer_html():
     return f"""<div class="container footer-grid">
       <div><a href="index.html" class="logo"><img src="assets/img/favicon.svg" alt="" width="34" height="34" class="logo-mark"><span data-brand>{_esc.escape(BRAND)}</span></a>
         <p class="muted">Free Quant, Reasoning, DILR and VARC practice for CAT, CUET, Bank, SSC and campus placements. Not affiliated with NTA, the IIMs or any exam body.</p>
-        <div class="social" aria-label="Follow AptiSetu">{social}</div></div>
+        <div class="social" aria-label="Follow AptiSetu">{social}</div>{join_cta_html("footer-join")}</div>
       <div><h2 class="fh">Learn</h2><a href="quant.html">Quantitative Aptitude</a><a href="quant-lab.html">Quant Lab</a><a href="reasoning-lab.html">Reasoning Lab</a><a href="reasoning.html">Logical Reasoning</a><a href="dilr.html">DILR</a><a href="cat.html">CAT track</a><a href="cuet.html">CUET (UG) track</a><a href="bank-ssc.html">Bank &amp; SSC track</a><a href="varc.html">VARC</a><a href="after12.html">After 12</a><a href="after-graduation.html">After Graduation</a></div>
       <div><h2 class="fh">Practice</h2><a href="cat-practice.html">CAT sectionals</a><a href="cuet-practice.html">CUET sectionals</a><a href="practice.html?exam=general">Bank / SSC quizzes</a><a href="practice.html?section=mixed">Mixed practice</a><a href="q/index.html">Question bank</a></div>
       <div><h2 class="fh">About</h2><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="corrections.html">Corrections</a>{contact}<a href="login.html">Log in</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms &amp; disclaimer</a></div>
