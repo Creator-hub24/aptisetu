@@ -13,10 +13,10 @@
    "set": "pr3-rc1",
    "type": "mcq",
    "options": [
-    "explaining how reference points for ecological health drift across generations and why this matters for setting recovery targets",
-    "proving that industrial fishing has destroyed all fish populations",
-    "recommending a return to pre-industrial fishing methods",
-    "arguing that historical sources are more reliable than scientific data"
+    "explaining how ecological reference points drift across generations and why this matters for recovery targets",
+    "proving that industrial fishing has destroyed all fish populations in the seas where records exist",
+    "recommending a return to pre-industrial fishing methods so that stocks can recover to their former size and abundance",
+    "arguing that historical sources such as ships' logs are more reliable than modern scientific data"
    ],
    "answer": 0
   },
@@ -32,10 +32,10 @@
    "set": "pr3-rc1",
    "type": "mcq",
    "options": [
-    "restaurants exaggerated the size of the fish they served",
-    "they are always contradicted by scientific data",
-    "they were deliberately falsified by merchants",
-    "changes in recorded fish sizes could reflect factors other than changes in fish populations"
+    "restaurants routinely exaggerated the size of the fish they listed on their menus",
+    "they are always contradicted by the scientific data gathered after industrial fishing",
+    "they were deliberately falsified by merchants seeking to avoid taxes on their catch",
+    "changes in recorded fish sizes could reflect factors other than changes in the population"
    ],
    "answer": 3
   },
@@ -51,10 +51,10 @@
    "set": "pr3-rc1",
    "type": "mcq",
    "options": [
-    "A government sets a target based on a neighbouring country's policies.",
-    "A forest agency measures tree growth with improved instruments.",
-    "Residents of a city that has grown steadily noisier for decades each describe the level of traffic noise in their own childhood as \"normal quiet\".",
-    "A scientist revises an estimate after discovering a calculation error."
+    "A government sets its noise target by copying the policies of a neighbouring country with quieter streets.",
+    "A forest agency measures tree growth with improved instruments and finds its older records too low.",
+    "Residents of a city that has grown noisier for decades each call the traffic of their own childhood \"normal quiet\".",
+    "A scientist revises an estimate of fish stocks after discovering an error in an earlier calculation."
    ],
    "answer": 2
   },
@@ -70,10 +70,10 @@
    "set": "pr3-rc1",
    "type": "mcq",
    "options": [
-    "be stated openly as a choice of one historical reference point among others, with its limitations acknowledged",
-    "be abandoned as hopelessly unambitious",
-    "be presented as a full return to natural conditions",
-    "be replaced by a target of pre-industrial abundance in every case"
+    "be stated openly as one chosen historical reference point among others, with its limits acknowledged",
+    "be abandoned as hopelessly unambitious, since the sea was far richer a century earlier",
+    "be presented as a full return to natural conditions, so as to win public support",
+    "be replaced in every case by a target of pre-industrial abundance, however hard that may be to reach"
    ],
    "answer": 0
   },
@@ -89,10 +89,10 @@
    "set": "pr3-rc2",
    "type": "mcq",
    "options": [
-    "is resented mainly because it is expensive",
-    "has eliminated errors in refereeing",
-    "should be abandoned in all sports",
-    "has in some sports increased disputes by changing the standard of correctness and applying rules designed for real-time judgement with excessive precision"
+    "is resented mainly because it is expensive and slows down the matches that spectators have paid to watch live",
+    "has eliminated errors in refereeing, though fans still resent the delays it causes during play",
+    "should be abandoned in all sports, since it has eroded the referee's authority instead of restoring it",
+    "has in some sports multiplied disputes by shifting the standard of correctness and over-applying real-time rules"
    ],
    "answer": 3
   },
@@ -108,10 +108,10 @@
    "set": "pr3-rc2",
    "type": "mcq",
    "options": [
-    "it implies that a determinate right answer exists, so an unwelcome outcome looks like a missed one",
-    "commentators deliberately mislead viewers",
-    "replays always show the correct answer",
-    "referees refuse to watch replays"
+    "it implies that a right answer exists, so an unwelcome outcome looks like a missed one",
+    "commentators deliberately mislead viewers by replaying only the most damaging angles",
+    "replays always show the correct answer, which the referee on the pitch failed to see",
+    "referees refuse to watch replays, so obvious errors on the pitch go uncorrected"
    ],
    "answer": 0
   },
@@ -127,10 +127,10 @@
    "set": "pr3-rc2",
    "type": "mcq",
    "options": [
-    "players frequently cheat",
-    "the offside rule should be abolished",
-    "frame-by-frame scrutiny can make rules designed for the naked eye produce decisions that seem absurd",
-    "software for drawing lines is inaccurate"
+    "players frequently cheat in ways that only a slow-motion replay is able to reveal",
+    "the offside and handball rules should be abolished because neither can be applied at full speed",
+    "frame-by-frame scrutiny can make rules meant for the naked eye yield decisions that seem absurd",
+    "software for drawing offside lines is inaccurate by a few centimetres in most cases"
    ],
    "answer": 2
   },
@@ -146,10 +146,10 @@
    "set": "pr3-rc2",
    "type": "mcq",
    "options": [
-    "spectators' acceptance of decisions depended partly on recognising that the referee shared the players' limited view",
-    "players never disagreed with referees before video review",
-    "remote officials are less competent than on-field referees",
-    "referees made fewer errors before video review"
+    "spectators accepted decisions partly because they saw that the referee shared the players' limited view",
+    "players never disagreed with referees before video review was introduced to their sport",
+    "remote officials are less competent than on-field referees at judging intent, control and clear advantage",
+    "referees made fewer errors before video review, when they relied only on their own eyes"
    ],
    "answer": 0
   },
@@ -165,10 +165,10 @@
    "set": "pr3-rc3",
    "type": "mcq",
    "options": [
-    "arguing that group selection is the only valid explanation",
-    "surveying explanations for cooperation among unrelated strangers and suggesting that they may be complementary",
-    "describing experiments on the effect of images of eyes",
-    "proving that humans are naturally selfish"
+    "arguing that group selection is the only valid explanation, since the other accounts face fatal objections",
+    "surveying explanations for cooperation among strangers and suggesting they may be complementary",
+    "describing experiments on how images of eyes and the threat of punishment change people's generosity",
+    "proving that humans are naturally selfish and cooperate only when someone else is watching"
    ],
    "answer": 1
   },
@@ -184,10 +184,10 @@
    "set": "pr3-rc3",
    "type": "mcq",
    "options": [
-    "explaining cooperation through costly punishment raises the question of why individuals bear the cost of punishing for a shared benefit",
-    "punishment is always more costly than cooperation",
-    "punishment has been shown not to exist",
-    "norms cannot be enforced"
+    "explaining cooperation by costly punishment raises the question of why anyone pays to punish for a shared benefit",
+    "punishment is always more costly than cooperation, so groups that rely on it will eventually collapse",
+    "punishment has been shown not to exist outside laboratory experiments in which participants gain nothing",
+    "norms cannot be enforced once a group grows too large for its members to observe one another"
    ],
    "answer": 0
   },
@@ -203,10 +203,10 @@
    "set": "pr3-rc3",
    "type": "mcq",
    "options": [
-    "Many societies have elaborate rules about fairness.",
-    "In carefully designed experiments where participants are certain that no one can ever learn of their choices, levels of generosity towards strangers remain almost unchanged.",
-    "Groups with cooperative norms tend to grow faster.",
-    "People are more generous when they know their actions are recorded."
+    "Many societies have elaborate rules about fairness and punish those who break them, even at a cost to themselves.",
+    "Experiments in which participants are certain no one can ever learn of their choices find generosity to strangers almost unchanged.",
+    "Groups with strongly cooperative norms tend to grow faster and to absorb neighbouring groups whose members cooperate less.",
+    "People are noticeably more generous when they know that their actions are being recorded and may be shared."
    ],
    "answer": 1
   },
@@ -222,10 +222,10 @@
    "set": "pr3-rc3",
    "type": "mcq",
    "options": [
-    "suggest a feature of humans that would allow reputational mechanisms to operate on a much larger scale",
-    "argue that language evolved for punishment",
-    "explain why animals cannot cooperate",
-    "prove that group selection occurred"
+    "suggest a human feature that would let reputational mechanisms work on a much larger scale",
+    "argue that language evolved mainly so that groups could coordinate the punishment of cheats",
+    "explain why other animals cannot cooperate even with relatives or with repeated partners",
+    "prove that group selection occurred, since only groups with language could spread their norms"
    ],
    "answer": 0
   },
@@ -241,10 +241,10 @@
    "set": "pr3-rc4",
    "type": "mcq",
    "options": [
-    "scripts are not neutral tools but carry identities and consequences, and their fortunes depend on social, political and technological factors",
-    "alphabetic scripts are superior to other kinds of script",
-    "digital technology will inevitably destroy minority scripts",
-    "governments should never change official scripts"
+    "scripts are not neutral tools but carry identities, and their fate depends on social, political and technical forces",
+    "alphabetic scripts are superior to other kinds of script because learners can begin reading them much sooner",
+    "digital technology will inevitably destroy minority scripts that were poorly supported in the early decades of computing",
+    "governments should never change official scripts, since doing so cuts citizens off from everything written before"
    ],
    "answer": 0
   },
@@ -260,10 +260,10 @@
    "set": "pr3-rc4",
    "type": "mcq",
    "options": [
-    "it is quicker to learn",
-    "it requires fewer characters",
-    "it may allow speakers of mutually unintelligible varieties to read the same texts",
-    "it is better supported by computers"
+    "it is quicker to learn, since a learner can begin reading after a few lessons",
+    "it requires fewer characters than an alphabet with a small number of letters",
+    "it may let speakers of mutually unintelligible varieties read the same texts",
+    "it is better supported by computers, fonts and keyboards than alphabetic scripts"
    ],
    "answer": 2
   },
@@ -279,10 +279,10 @@
    "set": "pr3-rc4",
    "type": "mcq",
    "options": [
-    "new scripts cannot represent old words",
-    "old texts are destroyed when a script changes",
-    "within a generation, older writings become legible mainly to specialists who decide what to transcribe",
-    "governments ban the reading of older books"
+    "new scripts cannot represent the old words of the language, which therefore fall out of use",
+    "old texts are destroyed when a script changes, so that nothing written before the reform survives",
+    "within a generation, older writings become legible mainly to specialists who choose what to transcribe",
+    "governments ban the reading of older books and documents in order to make a clean break with the past"
    ],
    "answer": 2
   },
@@ -298,10 +298,10 @@
    "set": "pr3-rc4",
    "type": "mcq",
    "options": [
-    "argue that Latin letters should replace all other scripts",
-    "show that technology has had only beneficial effects on scripts",
-    "explain the history of encoding standards in detail",
-    "introduce digital support as an additional factor affecting how scripts are used, with lasting effects from earlier gaps"
+    "argue that Latin letters should replace all other scripts, since they are best supported on screens",
+    "show that technology has had only beneficial effects on scripts, by making fonts and keyboards cheap",
+    "explain the history of encoding standards in detail, from the early decades of computing to the present",
+    "introduce digital support as a further factor shaping script use, with lasting effects from earlier gaps"
    ],
    "answer": 3
   }
