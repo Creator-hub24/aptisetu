@@ -31,8 +31,8 @@ page("contact.html","Contact",info_head("Contact","Contact us","Questions, feedb
 """, desc=f"Contact {BRAND}: send feedback, report a wrong answer or suggest a topic.", extra='<script src="assets/js/contact.js"></script>')
 
 # ---------- ABOUT ----------
-page("about.html","About",info_head("About",f"About {B}","A free practice site for Indian students preparing for aptitude tests.")+prose(f"""
-<p><span data-brand>{B}</span> helps students practise Quantitative Aptitude, Logical Reasoning, DILR and VARC for competitive exams and campus placements. It is free to use, and you can practise without an account. <a href="login.html">Log in (optional)</a> to save your results across devices.</p>
+page("about.html","About",info_head("About",f"About {B}","A practice site for Indian students preparing for aptitude tests.")+prose(f"""
+<p><span data-brand>{B}</span> helps students practise Quantitative Aptitude, Logical Reasoning, DILR and VARC for competitive exams and campus placements. You can practise without an account. <a href="login.html">Log in (optional)</a> to save your results across devices.</p>
 <p><b>About the name:</b> <span data-brand>{B}</span> (<a href="index.html">aptisetu.com</a>) is spelled A-P-T-I, for <i>aptitude</i>, and <i>setu</i> means bridge: the bridge from aptitude to selection. We are an independent practice site and have no connection with API Setu, the Government of India's API platform.</p>
 <h3>What's on the site</h3><ul>
 <li><b>Bank / SSC / Placements track:</b> <a href="quant.html">Quant</a>, <a href="reasoning.html">Reasoning</a> and <a href="dilr.html">DILR</a> pages with concept notes, formula sheets and <a href="practice.html?exam=general">timed quizzes</a>.</li>
@@ -41,7 +41,7 @@ page("about.html","About",info_head("About",f"About {B}","A free practice site f
 <h3>Our questions</h3><p>Every question and passage on the site was written by our team. None are taken from past papers or any coaching material. Each comes with a worked solution, and our build process checks the answers automatically before anything is published. If you still spot a mistake, please <a href="contact.html">tell us</a>; see our <a href="corrections.html">corrections &amp; editorial policy</a>.</p>
 <h3>Who makes it</h3><p><span data-brand>{B}</span> is made by Vaibhav Gupta, who has taught CAT and CLAT aptitude for six years, at a national coaching institute and at Edumaths360 in Prayagraj. Questions and solutions are written and checked by our team; see how we fix errors on the <a href="corrections.html">corrections page</a>. Write to <a href="mailto:{A(EMAIL)}">{_esc.escape(EMAIL)}</a>.</p>
 <h3>Independent</h3><p><span data-brand>{B}</span> is an independent site. It is not affiliated with, endorsed by or connected to the National Testing Agency (NTA), the IIMs, IBPS, SBI, SSC or any other exam body or company. Exam names are used only to describe what the practice is for.</p>
-"""), desc=f"About {BRAND}: a free, independent aptitude practice site with original questions for CAT, CUET (UG), Bank, SSC and placements.")
+"""), desc=f"About {BRAND}: an independent aptitude practice site with original questions for CAT, CUET (UG), Bank, SSC and placements.")
 
 # ---------- FAQ ----------
 # Feature status: Available now / Pilot / Coming soon. Counts come from the data (same rule as data/qindex.json).
@@ -69,7 +69,7 @@ faqs=[("How do I find AptiSetu? Search shows \"API Setu\"","Type <b>aptisetu.com
 ("Are you linked to NTA or the IIMs?","No. This is an independent site, not affiliated with NTA, the IIMs or any exam body. Always check official exam websites for dates and rules."),
 ("I found a mistake. What should I do?","Use the <b>⚑ Report an error</b> link under any question, or <a href=\"contact.html\">contact us</a> with the page and the question text. Fixes are listed on our <a href=\"corrections.html\">corrections page</a>.")]
 page("faq.html","FAQ",info_head("FAQ","Frequently asked questions","Quick answers about how the site works.")+prose("".join(f"<h3>{q}</h3><p>{a}</p>" for q,a in faqs)),
- desc=f"FAQ: how {BRAND} works. Free, no login needed; optional login saves your results across devices. CAT, CUET (UG) and Bank / SSC tracks, timed sectionals, marking and practice mode.")
+ desc=f"FAQ: how {BRAND} works. No login needed; optional login saves your results across devices. CAT, CUET (UG) and Bank / SSC tracks, timed sectionals, marking and practice mode.")
 
 # ---------- CORRECTIONS & EDITORIAL POLICY ----------
 page("corrections.html","Corrections & Editorial Policy",info_head("Corrections","Corrections &amp; editorial policy","How our questions are made, how to report a mistake, and a public record of what we fixed.")+prose(f"""

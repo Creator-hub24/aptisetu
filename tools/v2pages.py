@@ -28,7 +28,7 @@ page("tracks.html","Tracks &amp; Practice: CAT, CUET, Bank, SSC and Placements",
    <ul class="tr-links"><li><a href="placements.html">Placement prep</a></li><li><a href="practice.html?section=quant">Quant quiz</a></li><li><a href="practice.html?section=reasoning">Reasoning quiz</a></li></ul></article>
  </div>
  <p class="muted tr-note">Cutoffs are not listed here. We only publish a number when we can cite an official, dated source for it; check each exam body's result notice for cutoffs.</p>
- <div class="cta-row"><a class="btn" href="practice.html">Start a free quiz →</a><a class="btn btn-ghost" href="mistakes.html">Mistakes notebook</a></div>
+ <div class="cta-row"><a class="btn" href="practice.html">Start a quiz →</a><a class="btn btn-ghost" href="mistakes.html">Mistakes notebook</a></div>
 </div></section>
 """,desc="All AptiSetu practice tracks: CAT and OMETs, CUET (UG), Bank and SSC with Hindi solutions, and campus placements, with official exam patterns and a no-repeat question pool.",
  extra='<script src="assets/js/sol-lang.js"></script>\n<script src="assets/js/tracks.js"></script>')
