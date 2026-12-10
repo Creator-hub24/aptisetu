@@ -1,4 +1,5 @@
 -- AptiSetu, 13 November 2026: sealed Open Mock editions (a fresh mock whose answers are not in any public file).
+-- rollback: drop function if exists public.open_mock_review(text, text); alter table public.open_mock_keys drop column if exists solution;
 -- 1. open_mock_keys also stores each question's worked solution (still no client grants on the table).
 -- 2. open_mock_review() hands the key and the solutions to the browser ONLY after the edition has ended, so the
 --    results page can show answers and solutions from 10 pm IST without anyone publishing a file at that moment.

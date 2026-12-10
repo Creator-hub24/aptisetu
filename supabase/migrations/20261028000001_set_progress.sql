@@ -1,4 +1,5 @@
 -- AptiSetu: CAT practice-set progress. Run once in Supabase > SQL Editor.
+-- rollback: drop table if exists public.set_progress;  (deletes every saved CAT/CUET/Bank/SSC set result; export it first)
 -- Each logged-in user can read, insert and update only their own rows (Row Level Security).
 
 create table if not exists public.set_progress (
