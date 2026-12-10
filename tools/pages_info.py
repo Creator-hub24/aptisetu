@@ -116,7 +116,7 @@ page("privacy.html","Privacy Policy",info_head("Privacy","Privacy policy",f"Last
 <p>Payments will be processed by <b>Razorpay</b>. We would receive the order and payment IDs, amount and status, and never your card, UPI or bank details. See Razorpay's privacy policy. Payment records may have to be kept for as long as tax law requires.</p>
 <h3>Children</h3><p>The site is meant for students, including school students preparing for CUET (UG). You can use all the practice without an account and without giving us any personal information. If you are under 18, please create an account only with the permission of a parent or guardian.</p>
 <h3>Changes and contact</h3><p>We'll update this page if anything changes. Questions? <a href="contact.html">Contact us</a>.</p>
-"""), desc=f"Privacy policy for {BRAND}: login is optional; if you log in we store your email, results and optional profile (via Supabase); we don't sell data; no cookies. Hosted on GitHub Pages; fonts from Google Fonts.")
+"""), desc=f"Privacy policy for {BRAND}: login is optional; if you log in we store your email, results and optional profile (via Supabase); we don't sell data; no cookies"+("; privacy-friendly visitor counts with GoatCounter (no personal data)" if GC else "")+". Hosted on GitHub Pages; fonts from Google Fonts.")
 
 # ---------- TERMS ----------
 page("terms.html","Terms & Disclaimer",info_head("Terms","Terms of use &amp; disclaimer","Please read these before using the site.")+prose(f"""
