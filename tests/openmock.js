@@ -1,7 +1,7 @@
 // Open Mock is UNRANKED practice: label shown, no leaderboard/rank anywhere, own saved scores only, repeat attempt keeps the first score.
-const {chromium}=require('playwright');const B='http://localhost:8765/';let f=0;
+const {chromium}=require('playwright');const B=process.env.BASE||'http://localhost:8765/';let f=0;
 const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)f++};
-(async()=>{const b=await chromium.launch();const p=await b.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME||undefined});const p=await b.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
 const om=JSON.parse(require('fs').readFileSync('data/open-mock.json','utf8')).mocks.slice(-1)[0];
 ok(om.ranked===false&&/^Unranked practice, (Mock \d|new) questions$/.test(om.label),'open-mock.json: ranked false + label');
 await p.goto(B+'open-mock.html');const txt=await p.locator('main, body').first().innerText();

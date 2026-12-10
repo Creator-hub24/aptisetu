@@ -8,7 +8,7 @@ const PAGES = fs.readFileSync(process.env.PAGES_FILE, 'utf8').split('\n').filter
 const FIX = 'Date.now=(()=>{const t=Date.parse("2026-10-29T12:00:00+05:30");let k=0;return()=>t+(k++)})();Math.random=(()=>{let s=42;return()=>(s=(s*16807)%2147483647)/2147483647})();';
 const res = { pages: PAGES.length, shots: 0, identical: 0, allowedOnly: 0, unexpected: [], heightChanges: [] };
 (async () => {
-  const br = await chromium.launch(); fs.mkdirSync(OUT, { recursive: true });
+  const br = await chromium.launch({executablePath:process.env.CHROME||undefined}); fs.mkdirSync(OUT, { recursive: true });
   for (const W of [1280, 390]) for (const scheme of ['light', 'dark']) {
     const mk = async () => { const c = await br.newContext({ viewport: { width: W, height: W > 500 ? 900 : 844 }, colorScheme: scheme, reducedMotion: 'reduce' });
       await c.route(u => !/^http:\/\/127\.0\.0\.1/.test(u), r => r.fulfill({ status: 204, body: '' })); await c.addInitScript(FIX); return c.newPage(); };
