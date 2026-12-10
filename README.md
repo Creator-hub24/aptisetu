@@ -82,7 +82,7 @@ per topic, trap explanations for every wrong option, error-log review and a weak
 - **Pages:** hubs `cuet-{gat,english,maths}-sets.html`, `bank-{quant,reasoning,di}-sets.html`, `ssc-{maths,reasoning}-sets.html`; sets open in `set.html?exam=cuet|bank|ssc&sec=&set=N` (no `exam` = CAT, unchanged). `assets/js/sets.js` handles all four exams; random quizzes and sectionals are unchanged.
 - **Progress:** `set_progress.section` is `qa`/`varc`/`dilr` for CAT (unchanged) and `<exam>-<section>` for the others (e.g. `cuet-gat`, `bank-quant`), so rows never collide. **Run `supabase/migrations/20261112000008_exam_set_progress.sql` once** (section list, numeric score for −0.25 / −0.50 marking); until then CUET/Bank/SSC results are not saved.
 - **Tests:** `tests/examsets.js` (data rules, hubs, guest access, unlocking, timers, marking, saved keys, 390 px light/dark screenshots in `screenshots/phase1/`), `tests/supabase/set_progress_exams.test.mjs` (pglite).
-- **No question counts in the UI** (site owner's rule): set counts, timings and marking may be shown.
+- **No question counts** anywhere on the site (site owner's rule). The number of gifted mocks may be shown (e.g. "5 free full-length mocks"). Set counts, timings and marking may be shown.
 
 ## Quant Lab (branch `quant-lab`)
 

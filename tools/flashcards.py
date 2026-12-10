@@ -73,5 +73,5 @@ page("flashcards.html", "Formula Flashcards: CAT Quant, Bank &amp; SSC, Reasonin
 <p class="muted" id="fc-sheet"></p>
 <details class="fc-all"><summary>See all cards as a list</summary>{_fc_list}</details>
 </div></section>""",
- desc=f"Free formula flashcards for CAT Quant, Bank and SSC Quant and Reasoning: {FC_TOTAL} cards to recall and check, built from printable sheets whose formulas are checked by script.",
+ desc=f"Formula flashcards for CAT Quant, Bank and SSC Quant and Reasoning: {FC_TOTAL} cards to recall and check, built from printable sheets whose formulas are checked by script.",
  extra='<script src="assets/js/flashcards-data.js"></script>\n<script src="assets/js/flashcards.js"></script>')
