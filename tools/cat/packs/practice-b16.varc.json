@@ -62,10 +62,10 @@
    "set": "b16-rc1",
    "type": "mcq",
    "options": [
-    "Participants who are told about position effects in advance no longer show them.",
-    "People are usually accurate when they report which step of a calculation they are on.",
-    "Participants give longer explanations for important decisions than for trivial ones.",
-    "Observers who merely read a description of an experiment predict the reasons participants will give about as accurately as the participants report them, and make the same errors."
+    "Participants who are told about position effects in advance no longer show them when choosing between the identical items.",
+    "People are usually accurate when they report which step of a mental calculation they have reached, even when interrupted.",
+    "Participants give longer and more detailed explanations for important decisions than for trivial everyday ones such as choosing stockings.",
+    "Observers who merely read about the experiment predict participants' reasons as well as participants report them, with the same errors."
    ],
    "answer": 3
   },
@@ -98,10 +98,10 @@
    "set": "b16-rc1",
    "type": "mcq",
    "options": [
-    "nothing at all, since self-reports are always false",
-    "the candidate's true motives, provided she is sincere",
-    "something about what the candidate and her culture regard as acceptable reasons, even if they misdescribe what moved her",
-    "whether the candidate is lying, if her account is compared with a stranger's"
+    "nothing at all, since self-reports about motives are always false and should be wholly disregarded",
+    "the candidate's true motives, provided she is sincere and has reflected carefully on them",
+    "what she and her culture count as acceptable reasons, even if these misdescribe what moved her",
+    "whether the candidate is lying, if her account is compared with the one a stranger would give"
    ],
    "answer": 2
   },
@@ -116,10 +116,10 @@
    "set": "b16-rc2",
    "type": "mcq",
    "options": [
-    "argue that African governments should ban imports of used clothing",
-    "defend the used-clothing trade as wholly beneficial to importing countries",
-    "show that debates about the used-clothing trade confuse an empirical question about industry with a separate question about responsibility for waste",
-    "explain why textile factories in Africa were never competitive"
+    "argue that African governments should ban imports of used clothing so that domestic textile factories can revive",
+    "defend the used-clothing trade as wholly beneficial to importing countries and to the many traders and tailors it supports",
+    "show that the debate runs together an empirical question about industry and a question of responsibility for waste",
+    "explain why textile factories in Africa were never competitive, even before cheap Asian clothing arrived"
    ],
    "answer": 2
   },
@@ -134,10 +134,10 @@
    "set": "b16-rc2",
    "type": "mcq",
    "options": [
-    "infers that one development caused the factories' decline because the two happened at the same time, ignoring other causes in the same period",
-    "relies on data from too few countries",
-    "assumes that donors in wealthy countries act out of charity",
-    "overlooks the fact that tariffs on used clothing have never been tried"
+    "infers that one development caused the decline because the two coincided, ignoring other causes of that period",
+    "relies on data from too few countries, and too few factories, to support any general conclusion about the trade",
+    "assumes that donors in wealthy countries act out of charity rather than to dispose of waste",
+    "overlooks the fact that tariffs on used clothing have never actually been tried by any government"
    ],
    "answer": 0
   },
@@ -152,9 +152,9 @@
    "set": "b16-rc2",
    "type": "mcq",
    "options": [
-    "traders are gamblers who usually lose money",
-    "the trade should be regulated like gambling",
-    "customers cannot know the quality of what they buy",
+    "traders are gamblers who usually lose money on bales whose contents prove worthless",
+    "the trade should be regulated like gambling, since buyers are risking money unseen",
+    "customers in the markets cannot know the quality of the garments they buy",
     "success in the trade depends on skill in managing uncertainty, not merely on chance"
    ],
    "answer": 3
@@ -170,10 +170,10 @@
    "set": "b16-rc2",
    "type": "mcq",
    "options": [
-    "It shows that Africans should stop buying used clothing",
-    "It reflects the scale of clothing consumption in donor countries, whose costs are shifted onto the importing countries",
-    "It proves that the used-clothing trade has destroyed local industry",
-    "It is caused mainly by careless disposal practices in the importing countries"
+    "It shows that Africans should stop buying used clothing and buy locally made garments instead",
+    "It reflects how much donor countries consume, with the costs shifted onto importing countries",
+    "It proves that the used-clothing trade has destroyed local industry as well as polluting rivers",
+    "It is caused mainly by careless disposal practices in the importing countries' markets"
    ],
    "answer": 1
   },
@@ -188,10 +188,10 @@
    "set": "b16-rc3",
    "type": "mcq",
    "options": [
-    "equating protection with the absence of people and disregarding the inhabitants as part of what was protected",
-    "trying to protect landscapes that were not in fact threatened",
-    "allowing logging and mining inside the parks",
-    "failing to draw boundaries around the parks"
+    "equating protection with the absence of people and not counting the inhabitants as part of it",
+    "trying to protect landscapes that were not in fact threatened by logging, mining or settlement",
+    "allowing industrial logging and mining inside the parks to pay for the cost of protecting them",
+    "failing to draw boundaries around the parks, so that settlement spread into them"
    ],
    "answer": 0
   },
@@ -206,10 +206,10 @@
    "set": "b16-rc3",
    "type": "mcq",
    "options": [
-    "Fire is always beneficial to ecosystems.",
-    "Early travellers were poor observers of nature.",
-    "Some landscapes valued as natural were maintained by human practices, so removing the people changed them.",
-    "Forests are less valuable than grasslands."
+    "Fire is always beneficial to ecosystems, so every park should burn its land as often as it possibly can.",
+    "Early travellers were poor observers of nature who regularly mistook managed forests for open grassland.",
+    "Some landscapes valued as natural were kept that way by human practices, so removing people changed them.",
+    "Forests are less valuable than grasslands, so parks should prevent trees from spreading."
    ],
    "answer": 2
   },
@@ -224,10 +224,10 @@
    "set": "b16-rc3",
    "type": "mcq",
    "options": [
-    "funders prefer large projects to small ones",
+    "funders prefer large projects to small ones because they promise more measurable results",
     "the language of funding can carry an unstated assumption that human presence is damage",
-    "communities inside parks have destroyed the habitats they live in",
-    "conservationists have stopped using the word 'wilderness'"
+    "communities inside parks have destroyed the habitats in which they have lived for centuries",
+    "conservationists have stopped using the word 'wilderness' and found a vaguer substitute"
    ],
    "answer": 1
   },
@@ -242,10 +242,10 @@
    "set": "b16-rc3",
    "type": "mcq",
    "options": [
-    "Abolishing protected areas and returning all land to private ownership",
-    "Fencing parks more strictly to keep out every form of human use",
-    "Allowing industrial logging inside parks to fund conservation",
-    "Inviting a community expelled from a park to resume seasonal burning under its own guidance, with the park's support"
+    "Abolishing protected areas altogether and returning all of their land to private ownership",
+    "Fencing parks more strictly so as to keep out every form of human use, however traditional",
+    "Allowing industrial logging inside parks so that the revenue can be used to fund conservation",
+    "Helping an expelled community resume seasonal burning in a park, under its own guidance"
    ],
    "answer": 3
   },
@@ -260,10 +260,10 @@
    "set": "b16-rc4",
    "type": "mcq",
    "options": [
-    "Their staff provided worse service once tips were removed",
-    "Laws required them to permit tipping",
-    "Customers refused to pay for service at all",
-    "Their prices looked higher than rivals' even when the final bill was similar, so customers chose the rivals"
+    "Their staff provided noticeably worse service once tips were removed, and regular customers complained",
+    "Laws in their countries required them to permit tipping and to show prices before tips",
+    "Customers refused to pay for service at all once it was included in the menu price",
+    "Their prices looked higher than rivals' even when final bills were similar, so diners went elsewhere"
    ],
    "answer": 3
   },
@@ -296,10 +296,10 @@
    "set": "b16-rc4",
    "type": "mcq",
    "options": [
-    "argue that customers should stop tipping",
-    "show that tipping improves service",
+    "argue that customers should stop tipping and pay servers directly instead",
+    "show that tipping improves service because servers fear losing the gift",
     "explain why depending on tips exposes workers to customers' prejudices",
-    "suggest that servers prefer gifts to wages"
+    "suggest that servers prefer gifts to wages because gifts feel more personal"
    ],
    "answer": 2
   },
@@ -314,10 +314,10 @@
    "set": "b16-rc4",
    "type": "mcq",
    "options": [
-    "If price disguise is the main cause, a rule requiring all restaurants to show all-inclusive prices at the same time would address it",
-    "If customers value giving, tipping should be banned by law",
-    "Market competition alone will eventually eliminate tipping",
-    "A guaranteed base wage would increase the size of tips"
+    "If price disguise is the main cause, making every restaurant show all-inclusive prices at once would address it",
+    "If customers mainly value the gesture of giving, tipping should simply be banned by law everywhere",
+    "Market competition alone will eventually eliminate tipping, as diners tire of calculating percentages",
+    "A guaranteed base wage for servers would increase the size of tips, since diners would feel more generous"
    ],
    "answer": 0
   },
@@ -332,10 +332,10 @@
    "set": "b16-rc5",
    "type": "mcq",
    "options": [
-    "ellipses are more beautiful than circles",
-    "standards of beauty change to fit successful theories, so beauty cannot independently test them",
-    "early astronomers had no interest in elegance",
-    "simple theories are always false"
+    "ellipses are in fact more beautiful than circles, once the mathematics behind them is properly understood",
+    "standards of beauty shift to fit successful theories, so beauty cannot test them independently",
+    "early astronomers had no real interest in elegance, only in matching observations",
+    "simple theories are always false, since nature prefers the irregular to the perfect"
    ],
    "answer": 1
   },
@@ -350,9 +350,9 @@
    "set": "b16-rc5",
    "type": "mcq",
    "options": [
-    "nature itself is fundamentally beautiful",
-    "beautiful theories are more likely to attract funding",
-    "simple theories are easier to teach to students",
+    "nature itself is fundamentally beautiful, so elegant theories are more likely to be true",
+    "beautiful theories are more likely to attract funding and talented young researchers",
+    "simple theories are easier to teach to students and to explain to the wider public",
     "theories with fewer adjustable parts make sharper predictions and are easier to refute"
    ],
    "answer": 3
@@ -368,10 +368,10 @@
    "set": "b16-rc5",
    "type": "mcq",
    "options": [
-    "One who keeps defending a theory without any testable prediction because it is too elegant to be wrong",
-    "One who prefers the simpler of two theories because it is easier to test",
-    "One who abandons an elegant theory after an experiment refutes it",
-    "One who pursues an elegant idea to see whether it yields testable predictions"
+    "One who defends an untestable theory for years because it is too elegant to be wrong",
+    "One who prefers the simpler of two rival theories because it is easier to test",
+    "One who abandons an elegant theory as soon as a careful experiment refutes it",
+    "One who pursues an elegant idea for years to see whether it yields testable predictions"
    ],
    "answer": 0
   },
@@ -404,10 +404,10 @@
    "set": "b16-rc6",
    "type": "mcq",
    "options": [
-    "octopuses can regrow lost limbs",
-    "octopuses feel pain in their arms",
-    "much of the octopus's nervous control is distributed in its arms rather than centralised",
-    "the octopus brain is larger than once thought"
+    "octopuses can regrow lost limbs, and a severed arm keeps working while a new one forms",
+    "octopuses feel pain in their arms even after the arms are separated from the body",
+    "much of the octopus's nervous control is spread through its arms rather than centralised",
+    "the octopus's central brain is larger and more complex than scientists once thought"
    ],
    "answer": 2
   },
@@ -422,10 +422,10 @@
    "set": "b16-rc6",
    "type": "mcq",
    "options": [
-    "By conceding the point but noting that the same is true of the evidence we accept for other animals, so it does not settle the matter",
-    "By rejecting it, since the behaviour proves sentience beyond doubt",
-    "By arguing that machines also feel pain",
-    "By pointing out that octopuses share our anatomy"
+    "By conceding it but noting that the same holds for the evidence we accept for other animals, so it settles nothing",
+    "By rejecting it outright, since the wound-tending and painkiller evidence proves sentience beyond any doubt",
+    "By arguing that a sufficiently complicated machine would also feel pain if it tended its injuries",
+    "By pointing out that octopuses share the anatomy of mammals, which makes the inference to feeling strong"
    ],
    "answer": 0
   },
@@ -440,10 +440,10 @@
    "set": "b16-rc6",
    "type": "mcq",
    "options": [
-    "protection should await proof that an animal is sentient",
-    "octopuses certainly feel pain as humans do",
-    "farming octopuses is acceptable if painkillers are used",
-    "where suffering is a realistic possibility, those who would impose harmful conditions must justify them"
+    "protection should await proof that an animal is sentient, since uncertainty cannot justify regulation",
+    "octopuses certainly feel pain as humans do, as the government review has now established",
+    "farming octopuses is acceptable provided that painkillers are offered to injured animals",
+    "where suffering is a realistic possibility, those imposing harmful conditions must justify them"
    ],
    "answer": 3
   },
@@ -458,10 +458,10 @@
    "set": "b16-rc6",
    "type": "mcq",
    "options": [
-    "it is more intelligent than mammals",
-    "it may have a rich mind that does not resemble ours, which calls into question our habit of extending concern by resemblance",
-    "science has proved that it is sentient",
-    "its evolutionary history is unknown"
+    "it is more intelligent than mammals despite having evolved from a worm-like ancestor",
+    "its mind may be rich yet unlike ours, which questions our habit of extending concern by resemblance",
+    "science has now proved beyond doubt that it is sentient, so our treatment of it must change at once",
+    "its evolutionary history is unknown, so we cannot tell how its intelligence arose"
    ],
    "answer": 1
   },

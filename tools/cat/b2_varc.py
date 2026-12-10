@@ -33,11 +33,11 @@ def build(B):
     R2 = lambda *a, **k: M(RC, *a, set_id="b2-rc2", **k)
 
     R1("Medium", "The central concern of the passage is to:",
-       ["show that de-extinction is technically impossible and should be abandoned",
-        "explain what de-extinction can realistically produce, set out the arguments about it, and draw out what the debate reveals about the aims of conservation",
-        "argue that private investors should fund conservation rather than de-extinction",
-        "prove that edited elephants would restore the grasslands of the far north"],
-       "explain what de-extinction can realistically produce, set out the arguments about it, and draw out what the debate reveals about the aims of conservation",
+       ["show that de-extinction is technically impossible, since no complete genome can be recovered from old remains, and should be abandoned",
+        "explain what de-extinction can really produce, set out the arguments, and show what they reveal about conservation's aims",
+        "argue that private investors should fund conservation of species declining now rather than spectacular revival projects",
+        "prove that edited elephants would restore the grasslands of the far north and keep the ground beneath them colder"],
+       "explain what de-extinction can really produce, set out the arguments, and show what they reveal about conservation's aims",
        "The passage moves from what is realistically on offer (para 1), through supporters and critics (paras 2–3) and the lack of evidence (para 4), to what the debate reveals about conservation's goal (para 5). 'Technically impossible' overstates: the passage says the product is 'modest', not impossible. The investor and grassland options turn single details into the main point, and the grassland one contradicts para 4 ('claims about ecological benefit remain projections').")
     R1("Hard", "Supporters and critics of de-extinction, as described in the passage, agree that:",
        ["the revived animal would be genetically identical to the extinct one",
@@ -47,11 +47,11 @@ def build(B):
        "the value of reviving an animal should be judged by the ecological role it would play",
        "Para 3 opens: 'Critics accept the functional framing but draw the opposite conclusion from it.' So both sides judge by function. Genetic identity is denied in para 1. The funding claim is the critics' assumption, which para 4 questions, not a shared view. The horses-and-bison claim is the critics' suggestion only, and they say substitutes supply functions 'partly'.")
     R1("Hard", "Which of the following, if true, would most weaken the critics' 'moral hazard' worry as described in the passage?",
-       ["Surveys find that people told about revival projects become more willing, not less, to support protection of currently endangered species.",
-        "The cost of editing elephant embryos is expected to fall sharply over the next decade.",
-        "Bison released onto Siberian grassland have survived several winters.",
-        "Some museum specimens yield longer DNA fragments than permafrost remains."],
-       "Surveys find that people told about revival projects become more willing, not less, to support protection of currently endangered species.",
+       ["Surveys find that people told about revival projects become more, not less, willing to protect currently endangered species.",
+        "The cost of editing elephant embryos is expected to fall sharply over the next decade as the technique matures.",
+        "Bison and horses released onto Siberian grassland have survived several winters and begun to change the vegetation.",
+        "Some museum specimens yield longer DNA fragments than permafrost remains, leaving fewer gaps to fill from relatives."],
+       "Surveys find that people told about revival projects become more, not less, willing to protect currently endangered species.",
        "The moral-hazard worry is that if extinction seems reversible, 'the urgency of preventing it may fade'. Evidence that revival stories increase support for preventing extinction directly cuts against it. Falling costs bear on the expense argument, not on urgency. The bison and DNA-fragment options concern substitutes and technique, not public urgency.")
     R1("Medium", "The author's attitude towards the claims made by both sides is best described as:",
        ["dismissive, since both sides are said to be motivated by marketing",
@@ -69,11 +69,11 @@ def build(B):
        "the judgement needed to decide which proverb fits a situation",
        "Para 3: 'the real knowledge lies not in the proverbs but in the judgement that selects among them'. Para 2 denies that proverbs are premises or general laws, which rules out 'logical rules' and 'correct in general'. Memorisation is never offered as the source of knowledge.")
     R2("Hard", "The carpenter analogy in the second paragraph is used chiefly to suggest that:",
-       ["proverbs, like tools, wear out with use",
-        "contradictory proverbs are no more inconsistent than a set of tools meant for different jobs",
-        "proverbs are mainly useful for practical trades",
-        "a person should own only the proverbs they actually need"],
-       "contradictory proverbs are no more inconsistent than a set of tools meant for different jobs",
+       ["proverbs, like tools, wear out with use and must be replaced by newer sayings",
+        "contradictory proverbs are no more inconsistent than tools suited to different jobs",
+        "proverbs are mainly useful for practical trades such as carpentry and building",
+        "a person should own only the proverbs they actually need, just as a carpenter owns only useful tools"],
+       "contradictory proverbs are no more inconsistent than tools suited to different jobs",
        "The analogy answers the charge of inconsistency: a carpenter 'is not inconsistent for owning both a saw and a glue pot', because each suits a different job. The other options import ideas the analogy never carries (wear, trades, owning fewer tools).")
     R2("Hard", "Which of the following best illustrates the 'less flattering' use of proverbs described in the fourth paragraph?",
        ["Before choosing a career, a student weighs 'look before you leap' against 'he who hesitates is lost' to decide how much research to do.",
