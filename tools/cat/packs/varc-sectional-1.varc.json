@@ -13,10 +13,10 @@
    "set": "s1-rc1",
    "type": "mcq",
    "options": [
-    "marginal groups were more often involved in legal disputes than other groups",
-    "the selective way archives were created can distort historical conclusions even when individual documents are read critically",
-    "historians should abandon official records in favour of oral and archaeological sources",
-    "historical documents frequently contain deliberate falsehoods that historians fail to detect"
+    "marginal groups were more often involved in legal disputes than other groups, as court records show",
+    "the selective way archives were formed can distort conclusions even when each document is read critically",
+    "historians should abandon official records altogether in favour of oral traditions, songs and archaeological sources",
+    "historical documents frequently contain deliberate falsehoods that even careful historians fail to detect"
    ],
    "answer": 1
   },
@@ -51,10 +51,10 @@
    "set": "s1-rc1",
    "type": "mcq",
    "options": [
-    "the difficulty of dating oral traditions and archaeological finds",
-    "the reason that marginal groups were rarely recorded by institutions",
-    "the superiority of scientific methods over traditional historical ones",
-    "an approach that infers the scale of what is missing from the pattern of what has been preserved"
+    "the difficulty of dating oral traditions and archaeological finds from households",
+    "the reason that marginal groups were rarely recorded by the institutions of their time",
+    "the superiority of scientific methods over traditional historical ones for studying the past",
+    "an approach that infers the scale of what is missing from the pattern of what survives"
    ],
    "answer": 3
   },
@@ -70,10 +70,10 @@
    "set": "s1-rc1",
    "type": "mcq",
    "options": [
-    "neutral, since the author does not evaluate them",
-    "dismissive, because both introduce worse biases than official archives",
-    "enthusiastic, because together they solve the problem of the archive's silences",
-    "qualified appreciation, recognising their value while noting that neither can fully overcome the archive's limitations"
+    "neutral, since the author merely describes the two responses without evaluating either of them in any way",
+    "dismissive, because both introduce biases worse than those of the official archives",
+    "enthusiastic, because together they solve the problem of the archive's silences at last",
+    "qualified appreciation, valuing both while noting that neither can fully overcome the archive's limits"
    ],
    "answer": 3
   },
@@ -89,10 +89,10 @@
    "set": "s1-rc2",
    "type": "mcq",
    "options": [
-    "developers prefer to build in the suburbs",
-    "residents of such neighbourhoods oppose new buildings",
-    "the approval process remains lengthy even after the limit is removed",
-    "prices there may be too low to cover the higher per-square-metre cost of building beyond a certain height"
+    "developers prefer to build in the suburbs, where land is cheaper and rules are looser",
+    "residents of such neighbourhoods oppose new buildings and delay them through objections",
+    "the approval process remains lengthy even after the limit itself has been removed",
+    "prices there may not cover the higher cost per square metre of building beyond a certain height"
    ],
    "answer": 3
   },
@@ -108,10 +108,10 @@
    "set": "s1-rc2",
    "type": "mcq",
    "options": [
-    "are right that deregulation never benefits those on lower incomes",
-    "have been proved wrong by the expansion of mid-rise housing",
-    "misunderstand the costs of building tall structures",
-    "correctly observe deregulation's initial effects but draw the wrong conclusion about its eventual consequences"
+    "are right that deregulation never benefits those on lower incomes, even in the long run",
+    "have been proved wrong by the expansion of mid-rise housing in countries with new codes",
+    "misunderstand the costs of building tall structures in the most expensive districts",
+    "correctly observe deregulation's first effects but misjudge its eventual consequences"
    ],
    "answer": 3
   },
@@ -127,10 +127,10 @@
    "set": "s1-rc2",
    "type": "mcq",
    "options": [
-    "Towers in such cities are mostly occupied by offices rather than housing.",
-    "Height limits in such cities are set separately for each neighbourhood.",
-    "After a country permitted single-staircase designs for six-to-eight-storey buildings, applications for buildings of that height rose sharply while applications for towers were unchanged.",
-    "In a city with such a pattern, survey data show that most residents prefer to live in detached houses."
+    "Towers in such cities are mostly occupied by offices rather than housing, and were built before the current rules.",
+    "Height limits in such cities are set separately for each neighbourhood, and are relaxed most often in central districts.",
+    "When single-staircase designs were allowed at six to eight storeys, applications at that height jumped while tower applications held steady.",
+    "In a city with such a pattern, survey data show that most residents would much prefer to live in detached houses with private gardens."
    ],
    "answer": 2
   },
@@ -146,10 +146,10 @@
    "set": "s1-rc2",
    "type": "mcq",
    "options": [
-    "Mid-rise housing is always the most efficient form of urban development.",
-    "Building regulations are the only significant obstacle to housing supply.",
-    "Regulation does restrict housing supply, but the cost structure of construction shapes where and how supply responds once rules are relaxed.",
-    "Deregulation benefits only the wealthy and should be resisted."
+    "Mid-rise housing is always the most efficient form of urban development, wherever rules allow it to be built.",
+    "Building regulations are the only significant obstacle to housing supply, so removing them will lower prices evenly across a city.",
+    "Regulation does restrict supply, but construction's cost structure shapes where and how supply responds once rules ease.",
+    "Deregulation benefits only the wealthy, as luxury towers show, and should be resisted in every city."
    ],
    "answer": 2
   },
@@ -165,10 +165,10 @@
    "set": "s1-rc3",
    "type": "mcq",
    "options": [
-    "arguing that lying to a murderer is morally required",
-    "examining whether everyday tact can be reconciled with views about the wrongness of lying",
-    "showing that politeness conventions are universally shared",
-    "defending the strict view that lying is always wrong"
+    "arguing that lying to a murderer at the door is morally required, whatever the strict view says",
+    "examining whether everyday tact can be squared with views about why lying is wrong",
+    "showing that politeness conventions are universally shared, so that tact never misleads anyone",
+    "defending the strict view that lying is always wrong, even when tact would spare someone's feelings"
    ],
    "answer": 1
   },
@@ -184,10 +184,10 @@
    "set": "s1-rc3",
    "type": "mcq",
    "options": [
-    "tactful speakers always intend to cause harm",
-    "the strict view has no principled basis",
-    "literal truth is impossible to achieve in ordinary conversation",
-    "if deception is wrong because it manipulates beliefs, then a truth selected to produce a false belief is open to the same objection"
+    "tactful speakers always intend to cause harm, even when they choose only true words to speak",
+    "the strict view has no principled basis at all and rests only on an appeal to extreme or unusual examples",
+    "literal truth is impossible to achieve in ordinary conversation, so the defence cannot be tested",
+    "if lying is wrong because it manipulates belief, a truth chosen to create a false belief faces the same objection"
    ],
    "answer": 3
   },
@@ -203,10 +203,10 @@
    "set": "s1-rc3",
    "type": "mcq",
    "options": [
-    "Most people say they prefer honest friends to tactful ones.",
-    "In a study, people who received polite praise for their work frequently believed the work had been genuinely well received and were surprised by later criticism.",
-    "Tactful answers are more common among close friends than among strangers.",
-    "Polite conventions differ between cultures."
+    "Most people say in surveys that they would much rather have honest friends than tactful ones, even when that honesty sometimes hurts them.",
+    "In a study, people given polite praise often believed their work had truly been well received, and were surprised by later criticism.",
+    "Tactful answers are much more common among close friends and relatives than among strangers or new colleagues.",
+    "Polite conventions differ between cultures, so that what counts as tactful in one may seem evasive in another."
    ],
    "answer": 1
   },
@@ -241,10 +241,10 @@
    "set": "s1-rc4",
    "type": "mcq",
    "options": [
-    "Farmers refuse to allow sampling on their land.",
-    "Models are required by law.",
-    "Detecting small changes against large natural variation requires extensive and costly sampling.",
-    "Soil samples cannot be taken below the surface."
+    "Farmers refuse to allow repeated sampling on their land because it disturbs their crops.",
+    "Models are required by law in most of the countries where soil carbon credits are sold.",
+    "Detecting small changes against large natural variation needs extensive, costly sampling.",
+    "Soil samples cannot be taken below the surface without damaging the layers being measured."
    ],
    "answer": 2
   },
@@ -260,10 +260,10 @@
    "set": "s1-rc4",
    "type": "mcq",
    "options": [
-    "deeper soil layers contain no carbon",
-    "a measured increase in surface carbon need not mean that the soil as a whole holds more carbon",
-    "ploughing increases the total carbon stored in soil",
-    "reduced tillage always lowers the total carbon in soil"
+    "deeper soil layers contain no carbon worth measuring, so surface samples are sufficient",
+    "a measured rise in surface carbon need not mean the soil as a whole holds more carbon",
+    "ploughing increases the total carbon stored in soil by mixing it through the deeper layers",
+    "reduced tillage always lowers the total carbon in soil, whatever crops the farmer grows"
    ],
    "answer": 1
   },
@@ -279,10 +279,10 @@
    "set": "s1-rc4",
    "type": "mcq",
    "options": [
-    "farmers are generally dishonest about their practices",
-    "soil carbon credits are cheaper than other offsets",
-    "the warming effect of an emission that a credit offsets continues over a period long enough for stored soil carbon to be released",
-    "warmer climates slow the decomposition of organic matter"
+    "farmers are generally dishonest about their practices once they have been paid for their credits",
+    "soil carbon credits are cheaper than other offsets, so companies prefer them to cutting emissions",
+    "an offset emission keeps warming the planet long enough for stored soil carbon to be released in the meantime",
+    "warmer climates slow the decomposition of organic matter, making soil carbon more permanent over time"
    ],
    "answer": 2
   },
@@ -298,10 +298,10 @@
    "set": "s1-rc4",
    "type": "mcq",
    "options": [
-    "Soil carbon practices have real benefits, but their carbon gains are too uncertain to be treated as equivalent to avoided emissions.",
-    "Practices that increase soil carbon should be abandoned.",
-    "Soil carbon credits are fraudulent and should be banned.",
-    "Better models will soon make soil carbon credits fully reliable."
+    "Soil carbon practices have real benefits, but their uncertain carbon gains should not count as avoided emissions.",
+    "Practices that increase soil carbon should be abandoned, since their effect on the climate can never be measured.",
+    "Soil carbon credits are fraudulent and should be banned, because farmers are paid for gains that never occur.",
+    "Better models calibrated on more field trials will soon make soil carbon credits fully reliable offsets."
    ],
    "answer": 0
   },

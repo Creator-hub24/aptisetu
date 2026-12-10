@@ -13,10 +13,10 @@
    "set": "pr2-rc1",
    "type": "mcq",
    "options": [
-    "manual work is more satisfying than office work",
-    "all young people should be trained as tradespeople",
-    "common forecasts about work overlook skilled trades that resist mechanisation and offshoring, which remain in demand",
-    "skilled manual trades are disappearing because of automation"
+    "manual work is more satisfying than office work, which is why the trades have kept their appeal",
+    "all young people should be trained as tradespeople, since graduates now earn less than electricians",
+    "forecasts about work overlook skilled trades that resist mechanisation and offshoring and remain in demand",
+    "skilled manual trades are disappearing because of automation, leaving only professional and low-paid service jobs"
    ],
    "answer": 2
   },
@@ -32,10 +32,10 @@
    "set": "pr2-rc1",
    "type": "mcq",
    "options": [
-    "rich households prefer handmade goods",
-    "tradespeople have raised their prices",
-    "machines in rich cities break down more often",
-    "wealthier households own more possessions while having less time to maintain them"
+    "rich households prefer handmade goods to the identical products of machines",
+    "tradespeople have raised their prices as the supply of skilled workers fell",
+    "machines in rich cities break down more often because they are used more heavily",
+    "wealthier households own more possessions but have less time to maintain them"
    ],
    "answer": 3
   },
@@ -51,10 +51,10 @@
    "set": "pr2-rc1",
    "type": "mcq",
    "options": [
-    "qualify the author's case by acknowledging the real hardships of manual and self-employed work",
-    "argue that the trades should be abolished",
-    "show that writers about the trades are dishonest",
-    "prove that office work is safer than manual work"
+    "qualify the author's case by admitting the real hardships of manual and self-employed work",
+    "argue that the trades should be abolished because the work is too physically demanding to sustain",
+    "show that writers about the trades are dishonest about the pleasures and pressures of craft work",
+    "prove that office work is safer than manual work and offers more security over a long career"
    ],
    "answer": 0
   },
@@ -70,10 +70,10 @@
    "set": "pr2-rc1",
    "type": "mcq",
    "options": [
-    "Many tradespeople have university degrees.",
-    "Studies of automation's effects mostly analyse occupations in manufacturing and offices, with little data on local repair and maintenance work.",
-    "Office workers report higher job satisfaction than tradespeople.",
-    "Some repair tasks have been successfully automated."
+    "Many tradespeople now hold university degrees and chose the trades after working in offices.",
+    "Studies of automation mostly analyse factory and office jobs, with little data on local repair and maintenance work.",
+    "Office workers consistently report higher job satisfaction than tradespeople in surveys across several large countries.",
+    "Some repair tasks, such as diagnosing faults in modern cars, have been successfully automated."
    ],
    "answer": 1
   },
@@ -89,10 +89,10 @@
    "set": "pr2-rc2",
    "type": "mcq",
    "options": [
-    "it is issued too late in the season",
-    "it does not tell her whether rain will fall on her fields at the critical time after sowing",
-    "farmers do not have access to forecasts",
-    "it is usually inaccurate"
+    "it is issued too late in the season for her to change what she has already decided to sow",
+    "it does not say whether rain will fall on her fields at the critical time after sowing",
+    "farmers in most districts do not have access to seasonal forecasts at all",
+    "it is usually inaccurate, since monsoon models have improved only slightly"
    ],
    "answer": 1
   },
@@ -108,10 +108,10 @@
    "set": "pr2-rc2",
    "type": "mcq",
    "options": [
-    "forecasts with stated probabilities are always misleading",
-    "forecasters should express their predictions with certainty",
-    "a probabilistic forecast that turns out \"wrong\" in a given year may still have been well calibrated",
-    "farmers should ignore forecasts entirely"
+    "forecasts with stated probabilities are always misleading to the farmers who rely on them",
+    "forecasters should express their predictions with certainty so as to keep farmers' trust",
+    "a probabilistic forecast that proves \"wrong\" in a given year may still have been well calibrated",
+    "farmers should ignore forecasts entirely, since they are wrong about three times in ten"
    ],
    "answer": 2
   },
@@ -127,10 +127,10 @@
    "set": "pr2-rc2",
    "type": "mcq",
    "options": [
-    "advice is never followed by farmers",
-    "the appropriate decision under a given forecast depends on the farmer's own capacity to bear risk",
-    "farmers cannot understand probabilities",
-    "early-maturing varieties always yield less"
+    "advice is never followed by farmers who have already lost money acting on a forecast",
+    "the right decision under a given forecast depends on the farmer's own capacity to bear risk",
+    "farmers cannot understand probabilities and so need to be told exactly what to plant",
+    "early-maturing varieties always yield less than crops that need steady rain in July"
    ],
    "answer": 1
   },
@@ -146,10 +146,10 @@
    "set": "pr2-rc2",
    "type": "mcq",
    "options": [
-    "Better forecasts help farmers only to the extent that they match the scale, timing and risk tolerance of farmers' decisions.",
-    "Monsoon forecasts have not improved in recent decades.",
-    "Farmers should rely on advice rather than forecasts.",
-    "Probabilistic forecasting should be abandoned."
+    "Better forecasts help farmers only insofar as they fit the scale, timing and risks of farmers' decisions.",
+    "Monsoon forecasts have not improved in recent decades, despite better models of ocean temperatures.",
+    "Farmers should rely on advice rather than forecasts, since advice leads them to better decisions on average.",
+    "Probabilistic forecasting should be abandoned, because honest uncertainty erodes the trust of farmers."
    ],
    "answer": 0
   },
@@ -165,10 +165,10 @@
    "set": "pr2-rc3",
    "type": "mcq",
    "options": [
-    "describing the history of a particular constitution",
-    "examining how constitutions reconcile binding future generations with democratic legitimacy, and the trade-offs among ways of adapting them",
-    "defending judicial interpretation as the best form of constitutional change",
-    "arguing that constitutions should be rewritten by each generation"
+    "describing the history of a particular constitution, from its drafting to its later amendments by legislatures",
+    "how constitutions square binding later generations with democracy, and the trade-offs among ways to adapt them",
+    "defending judicial interpretation as the best form of constitutional change, since it keeps old texts current",
+    "arguing that constitutions should be rewritten by each generation so that the living are never ruled by the dead"
    ],
    "answer": 1
   },
@@ -184,9 +184,9 @@
    "set": "pr2-rc3",
    "type": "mcq",
    "options": [
-    "it makes planning impossible",
-    "it was proposed by unelected founders",
-    "it is rarely invoked by courts",
+    "it makes planning impossible for investors, minorities and opposition parties",
+    "it was proposed by unelected founders who are no longer alive to defend it",
+    "it is rarely invoked by courts when they interpret the constitution's text",
     "its justification rests on the claim that some values outweigh majority rule"
    ],
    "answer": 3
@@ -203,10 +203,10 @@
    "set": "pr2-rc3",
    "type": "mcq",
    "options": [
-    "interpretation transfers the problem of democratic legitimacy to the judiciary rather than resolving it",
-    "constitutions written long ago are always misunderstood",
-    "judges are generally more competent than legislators",
-    "courts should never interpret constitutions"
+    "interpretation moves the problem of democratic legitimacy to the judiciary rather than solving it",
+    "constitutions written long ago are always misunderstood by the courts that read them today",
+    "judges are generally more competent than legislators to adapt a constitution to the present",
+    "courts should never interpret constitutions, leaving every change to formal amendment by legislatures"
    ],
    "answer": 0
   },
@@ -222,10 +222,10 @@
    "set": "pr2-rc3",
    "type": "mcq",
    "options": [
-    "rule out an unchanging constitution as a realistic option, reinforcing that the real choice is how change is distributed",
-    "argue for abolishing written constitutions",
-    "show that legislatures should keep the text current",
-    "endorse periodic conventions"
+    "rule out an unchanging constitution, reinforcing that the real choice is how the power to change is distributed",
+    "argue for abolishing written constitutions, since circumstances change whether or not the text does",
+    "show that legislatures, rather than courts or conventions, should be the ones to keep the text current over time",
+    "endorse periodic conventions as the method of adaptation that carries the fewest risks"
    ],
    "answer": 0
   },
@@ -241,10 +241,10 @@
    "set": "pr2-rc4",
    "type": "mcq",
    "options": [
-    "photography should no longer be used as evidence",
-    "the evidential authority of photographs has always depended on conditions, such as framing and the cost of manipulation, that digital tools have now altered",
-    "digital signatures will restore complete trust in images",
-    "photographs have always been perfectly reliable evidence"
+    "photography should no longer be used as evidence in courts, newspapers or science, now that images can be generated",
+    "photographs' authority always depended on conditions, such as framing and the cost of faking, that digital tools have altered",
+    "digital signatures embedded at the moment of capture will soon restore complete public trust in photographic images of every kind",
+    "photographs were perfectly reliable evidence until digital tools made manipulation cheap and easy"
    ],
    "answer": 1
   },
@@ -260,10 +260,10 @@
    "set": "pr2-rc4",
    "type": "mcq",
    "options": [
-    "photographers deliberately deceive their viewers",
-    "the frame of a photograph is always misleading",
-    "photographs taken from different angles are equally false",
-    "the accuracy of what is recorded can make the photographer's selective decisions appear neutral"
+    "photographers deliberately deceive their viewers by choosing misleading angles and moments",
+    "the frame of a photograph is always misleading, whatever the photographer's intentions",
+    "photographs taken from different angles are all equally false, since each contradicts the others",
+    "the accuracy of what is recorded can make the photographer's selective choices seem neutral"
    ],
    "answer": 3
   },
@@ -279,10 +279,10 @@
    "set": "pr2-rc4",
    "type": "mcq",
    "options": [
-    "the fact that convincing fabrication was more costly than simply photographing a scene",
-    "the absence of skilled manipulators",
-    "the impossibility of altering negatives",
-    "the endorsement of courts"
+    "the fact that convincing fabrication cost more than photographing a scene",
+    "the absence of skilled manipulators able to paint out details or combine images",
+    "the impossibility of altering negatives once a picture had been taken",
+    "the endorsement of courts, newspapers and scientists who adopted them"
    ],
    "answer": 0
   },
@@ -298,10 +298,10 @@
    "set": "pr2-rc4",
    "type": "mcq",
    "options": [
-    "nostalgic for an era of reliable evidence",
-    "indifferent",
-    "alarmed, because no image can now be believed",
-    "cautiously positive, since habitual questioning of images may be healthier than a trust that was always too generous"
+    "nostalgic for an era when photographs could be relied on as faithful evidence of what really happened",
+    "indifferent, treating the change as a technical matter for those who certify images",
+    "alarmed, because it believes that no image can now be believed by anyone at all",
+    "cautiously positive, since habitual questioning may be healthier than a trust that was too generous"
    ],
    "answer": 3
   }

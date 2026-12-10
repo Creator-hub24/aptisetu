@@ -12,10 +12,10 @@
    "set": "ez-rc1",
    "type": "mcq",
    "options": [
-    "Local clocks were usually broken and could not be repaired.",
-    "Stations in different towns showed different times, which confused timetables and endangered trains on shared track.",
-    "Astronomers would not allow towns to change their clocks.",
-    "Farmers refused to travel by train unless trains followed local time."
+    "Local clocks were usually broken, and no one in the small towns could repair them.",
+    "Stations showed different times, which confused timetables and put trains on shared track at risk.",
+    "Astronomers would not allow towns to change their clocks away from the local sun.",
+    "Farmers refused to travel by train to market unless the trains followed their own local time."
    ],
    "answer": 1
   },
@@ -48,10 +48,10 @@
    "set": "ez-rc1",
    "type": "mcq",
    "options": [
-    "Most people today still set their clocks by the local sun.",
-    "Astronomers invented time zones to improve scientific measurement.",
-    "A time zone may show noon slightly before or after the sun is actually highest at a given place.",
-    "Time zones were designed to make clocks match the sun more closely."
+    "Most people today still set their clocks by the moment the local sun stands highest.",
+    "Astronomers invented time zones in order to improve the accuracy of scientific measurement.",
+    "Clock noon in a time zone may come slightly before or after the sun is highest at a place.",
+    "Time zones were designed to make clocks match the local sun more closely than before."
    ],
    "answer": 2
   },
@@ -66,9 +66,9 @@
    "set": "ez-rc1",
    "type": "mcq",
    "options": [
-    "Standard time was a practical agreement that faster travel made necessary, even though it departs from local solar time.",
-    "Britain was the first country in the world to build railways.",
-    "Railways were dangerous in the nineteenth century because of poor engineering.",
+    "Standard time was a practical agreement made necessary by faster travel, though it departs from solar time.",
+    "Britain was the first country in the world to build railways and to set its clocks by them.",
+    "Railways were dangerous in the nineteenth century mainly because of poor engineering on single tracks.",
     "Local solar time is more accurate than any other way of keeping time and should be restored."
    ],
    "answer": 0
@@ -172,9 +172,9 @@
    "type": "mcq",
    "options": [
     "By blocking sunlight and releasing water vapour that carries heat away.",
-    "By drawing cool air up from underground pipes.",
-    "By absorbing traffic noise and dust.",
-    "By preventing people from walking on hot pavements."
+    "By drawing cool air up from the underground pipes that run beneath their roots.",
+    "By absorbing the noise and dust produced by passing traffic.",
+    "By preventing people from walking on the hot pavements below them."
    ],
    "answer": 0
   },
@@ -207,10 +207,10 @@
    "set": "ez-rc2",
    "type": "mcq",
    "options": [
-    "Because residents prefer streets without trees.",
-    "Because most of the benefit comes from trees that survive to maturity, and many saplings die.",
-    "Because young trees provide more shade than old ones.",
-    "Because planting trees is too expensive for most cities."
+    "Because residents generally prefer streets without trees, so most planting is wasted.",
+    "Because most benefit comes from trees that reach maturity, and many saplings die.",
+    "Because young trees provide more shade and absorb more water than old ones.",
+    "Because planting trees is too expensive for most cities to keep up for long."
    ],
    "answer": 1
   },
@@ -366,10 +366,10 @@
    "set": "ez-rc3",
    "type": "mcq",
    "options": [
-    "Librarians act as translators between different languages.",
-    "Libraries link one town's book collection to another's.",
-    "Libraries are usually built near rivers.",
-    "The library connects people who lack internet access or skills to services that have moved online."
+    "Librarians act as translators between visitors who speak different languages.",
+    "Libraries link one town's book collection to another's through shared lending.",
+    "Libraries are usually built near rivers, so a bridge is often needed for visitors to reach them.",
+    "It connects people lacking internet access or skills to services that have moved online."
    ],
    "answer": 3
   },
@@ -384,10 +384,10 @@
    "set": "ez-rc3",
    "type": "mcq",
    "options": [
-    "The internet has made libraries unnecessary for most people.",
-    "The usefulness of libraries comes largely from being free public spaces, not only from their books.",
-    "Libraries should stop lending books and focus only on computers.",
-    "Public libraries no longer need government funding."
+    "The internet has made libraries unnecessary for most people except a few students.",
+    "Libraries are useful largely as free public spaces, not only for their books.",
+    "Libraries should stop lending books and focus only on computers and digital help.",
+    "Public libraries no longer need government funding, since they now lend tools."
    ],
    "answer": 1
   },
@@ -507,10 +507,10 @@
    "set": "ez-rc4",
    "type": "mcq",
    "options": [
-    "They were dying from disease and had to be removed.",
-    "They were seen as useless wasteland and the land was wanted for other purposes.",
-    "They were believed to cause storms.",
-    "Fishermen asked for them to be removed to reach the sea."
+    "They were dying from a disease and had to be removed before it could spread.",
+    "They were seen as useless wasteland, and the land was wanted for other uses.",
+    "They were believed to cause the storms that damaged villages along the coast.",
+    "Fishermen asked for them to be removed so that boats could reach the open sea."
    ],
    "answer": 1
   },
@@ -525,10 +525,10 @@
    "set": "ez-rc4",
    "type": "mcq",
    "options": [
-    "Clearing mangroves affects only the land where the trees grew.",
-    "Destroying a mangrove forest can harm people who live and work some distance away from it.",
-    "Replanting seedlings anywhere on the shore always succeeds.",
-    "Mangroves store most of their carbon in their leaves."
+    "Clearing mangroves affects only the land where the trees once grew and nowhere else.",
+    "Destroying a mangrove forest can harm people who live and work some distance away.",
+    "Replanting seedlings anywhere on the shore always succeeds within a few years.",
+    "Mangroves store most of their carbon in their leaves rather than in the mud."
    ],
    "answer": 1
   },
@@ -543,10 +543,10 @@
    "set": "ez-rc4",
    "type": "mcq",
    "options": [
-    "Why Beaches Are Disappearing Worldwide",
-    "The Problem of Mosquitoes in the Tropics",
+    "Why Tropical Beaches Are Disappearing Around the World",
+    "The Problem of Mosquitoes in Tropical Coastal Forests",
     "Mangroves: From Wasteland to Valued Coastal Protector",
-    "How to Build a Shrimp Farm"
+    "How to Build a Shrimp Farm on a Muddy Tropical Coast"
    ],
    "answer": 2
   },
@@ -648,10 +648,10 @@
    "set": "ez-rc5",
    "type": "mcq",
    "options": [
-    "Repeating the same instruction several times.",
-    "Having more than one way of doing something important so that one failure does not stop everything.",
-    "Removing parts of a system that are rarely used.",
-    "Dismissing workers when a factory closes."
+    "Repeating the same instruction several times so that no one can forget it.",
+    "Having more than one way to do something important, so one failure does not stop everything.",
+    "Removing the parts of a system that sit idle most of the time, to save money and space.",
+    "Dismissing workers when a factory closes or no longer needs their jobs."
    ],
    "answer": 1
   },
@@ -702,10 +702,10 @@
    "set": "ez-rc5",
    "type": "mcq",
    "options": [
-    "Spare capacity can look wasteful in normal times but protects against failure, provided it is chosen sensibly and kept ready.",
-    "Spare keys are the most important safety measure in a household.",
-    "Organisations should always cut spare capacity to save money.",
-    "Every system should have as many backups as possible."
+    "Spare capacity looks wasteful in normal times but guards against failure, if chosen sensibly and kept ready.",
+    "Spare keys are the most important safety measure in any household, and should always be left with a neighbour.",
+    "Organisations should always cut spare capacity to save money, since backups are rarely used.",
+    "Every system should have as many backups as possible, whatever they cost to buy and maintain."
    ],
    "answer": 0
   },

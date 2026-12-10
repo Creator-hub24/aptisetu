@@ -13,10 +13,10 @@
    "set": "m4-rc1",
    "type": "mcq",
    "options": [
-    "boredom is a useful signal whose value is lost when it is immediately silenced",
-    "boredom is the main source of human creativity",
-    "boredom should be eliminated through better entertainment",
-    "psychologists disagree about whether boredom exists"
+    "boredom is a useful signal whose value is lost when it is silenced at once",
+    "boredom is the main source of human creativity, as the mind turns inward",
+    "boredom should be eliminated through better entertainment and productivity tools",
+    "psychologists disagree about whether boredom is a real feeling at all"
    ],
    "answer": 0
   },
@@ -51,10 +51,10 @@
    "set": "m4-rc1",
    "type": "mcq",
    "options": [
-    "complete acceptance",
-    "outright rejection on moral grounds",
+    "complete acceptance, citing studies of boredom before creative tasks",
+    "outright rejection of it on moral grounds, as an excuse for idleness",
     "sceptical, regarding the evidence as weak and possibly confounded",
-    "indifference"
+    "indifference, since creativity lies outside the scope of the passage"
    ],
    "answer": 2
   },
@@ -70,10 +70,10 @@
    "set": "m4-rc1",
    "type": "mcq",
    "options": [
-    "A researcher studies boredom in laboratory conditions.",
-    "A child who is bored on a long journey invents a game.",
-    "A student bored in a lecture decides to switch to a course that suits her better.",
-    "An employee who finds his job unrewarding fills every idle moment with videos, and so never considers whether to seek a different role."
+    "A researcher induces boredom in volunteers with a dull task and then measures their creativity on a second task.",
+    "A child who is bored on a long journey invents a game to pass the time until the car arrives.",
+    "A student bored in a lecture decides to switch to a course that suits her interests better.",
+    "An employee bored by his job fills every idle moment with videos, so never asks whether to seek another role."
    ],
    "answer": 3
   },
@@ -89,10 +89,10 @@
    "set": "m4-rc2",
    "type": "mcq",
    "options": [
-    "recipes should be protected by copyright",
-    "economic theory accurately predicts behaviour in professional kitchens",
-    "chain restaurants are the main threat to culinary creativity",
-    "creativity in cuisine persists without legal protection, sustained partly by informal norms whose reach is limited"
+    "recipes should be protected by copyright, since chefs otherwise have no remedy against copying",
+    "economic theory accurately predicts behaviour in kitchens, where copying is rare and invention is slow",
+    "chain restaurants are the main threat to culinary creativity and should be restrained by law",
+    "creativity in cuisine persists without legal protection, sustained partly by norms of limited reach"
    ],
    "answer": 3
   },
@@ -108,10 +108,10 @@
    "set": "m4-rc2",
    "type": "mcq",
    "options": [
-    "critics review new dishes",
-    "chefs share techniques with trusted peers",
-    "the copier is a distant or large operation with no interest in the community's opinion",
-    "the dish is newly invented"
+    "critics review new dishes before chefs have had time to refine them",
+    "chefs share their techniques with trusted peers inside the same professional circle",
+    "the copier is a distant or large operation indifferent to the community's opinion",
+    "the dish is newly invented and its creator's reputation has not yet been established"
    ],
    "answer": 2
   },
@@ -127,10 +127,10 @@
    "set": "m4-rc2",
    "type": "mcq",
    "options": [
-    "Most diners cannot tell whether a dish has been copied.",
-    "Chefs in countries that protect recipes produce new dishes as often as chefs elsewhere.",
-    "In a region that briefly granted legal protection to recipes, the rate of new dishes fell as leading chefs relied on their protected signature dishes.",
-    "Large chains copy dishes more often than small restaurants."
+    "Most diners cannot tell whether a dish they are served has been copied from another restaurant.",
+    "Chefs in countries that protect recipes produce new dishes just as often as chefs in countries that do not.",
+    "Where recipes briefly gained legal protection, new dishes fell as leading chefs leaned on their protected signature dishes.",
+    "Large chains copy famous dishes far more often than small independent restaurants, and are rarely sanctioned for it."
    ],
    "answer": 2
   },
@@ -146,10 +146,10 @@
    "set": "m4-rc2",
    "type": "mcq",
    "options": [
-    "explain the legal reasoning by which recipes are treated as functional rather than expressive",
-    "show that cookbooks are poorly written",
-    "criticise the law for undervaluing chefs",
-    "suggest that recipes are less creative than furniture"
+    "explain the legal reasoning by which recipes count as functional rather than expressive",
+    "show that cookbooks are poorly written compared with other kinds of instructions",
+    "criticise the law for undervaluing the creative work that chefs put into their dishes",
+    "suggest that recipes are less creative than furniture design and deserve less protection"
    ],
    "answer": 0
   },
@@ -165,9 +165,9 @@
    "set": "m4-rc3",
    "type": "mcq",
    "options": [
-    "genetic sequencing is too expensive to use widely",
-    "biologists have been careless in their counting",
-    "species become extinct faster than they are described",
+    "genetic sequencing is too expensive to use widely in soil and seawater sampling",
+    "biologists have been careless in counting the species they have already described",
+    "species become extinct faster than taxonomists are able to describe new ones",
     "most species have not been described, and estimating them requires assumptions"
    ],
    "answer": 3
@@ -184,10 +184,10 @@
    "set": "m4-rc3",
    "type": "mcq",
    "options": [
-    "relies on genetic data",
-    "uses ratios from temperate forests",
-    "assumes taxonomic effort has been spread evenly, which is not the case",
-    "ignores plants entirely"
+    "relies on genetic data whose species thresholds are a matter of convention",
+    "uses ratios measured in temperate forests that may not hold in the tropics",
+    "assumes taxonomic effort has been spread evenly, which it has not",
+    "ignores plants entirely and counts only the insects that have been described"
    ],
    "answer": 2
   },
@@ -203,10 +203,10 @@
    "set": "m4-rc3",
    "type": "mcq",
    "options": [
-    "the ratio of insects to plants in tropical forests",
-    "the number of taxonomists working on large animals",
+    "the ratio of insects to plants measured in tropical forest canopies",
+    "the number of taxonomists working on large or attractive animals",
     "the threshold of genetic difference chosen to separate microbial species",
-    "the rate of extinction in deep-sea sediments"
+    "the rate at which still undescribed species go extinct in deep-sea sediments"
    ],
    "answer": 2
   },
@@ -222,10 +222,10 @@
    "set": "m4-rc3",
    "type": "mcq",
    "options": [
-    "the question of species numbers divides into sub-questions with different degrees of uncertainty, which a single figure obscures",
-    "the number of species can never be estimated",
-    "microbial species should not be counted at all",
-    "estimates for animals and plants are as uncertain as those for microbes"
+    "the question splits into sub-questions with differing uncertainty, which a single figure obscures",
+    "the number of species can never be estimated, since every method rests on unprovable assumptions",
+    "microbial species should not be counted at all, because no definition of species applies to them",
+    "estimates for animals and plants are just as uncertain as those for microbes, whatever method is used"
    ],
    "answer": 0
   },
@@ -241,10 +241,10 @@
    "set": "m4-rc4",
    "type": "mcq",
    "options": [
-    "waiting rooms should be abolished",
-    "clinics are the worst-designed public buildings",
-    "shorter waits are always more important than better information",
-    "the design of waiting rooms significantly affects how people experience a service and deserves more attention"
+    "waiting rooms should be abolished and replaced by systems that message visitors when it is their turn",
+    "clinics are the worst-designed public buildings because their budgets go to consulting rooms",
+    "shorter waits always matter more than better information about how long the wait will be",
+    "waiting-room design strongly affects how people experience a service and deserves more attention"
    ],
    "answer": 3
   },
@@ -260,9 +260,9 @@
    "set": "m4-rc4",
    "type": "mcq",
    "options": [
-    "The quality of the consultation",
-    "The number of seats available",
-    "The friendliness of the staff",
+    "The quality of the consultation that follows",
+    "The number of seats available in the room",
+    "The friendliness of the staff at the counter",
     "Uncertainty about how long the wait will be"
    ],
    "answer": 3
@@ -279,10 +279,10 @@
    "set": "m4-rc4",
    "type": "mcq",
    "options": [
-    "thinks waiting areas have no effect on behaviour",
-    "is certain that bad design causes hostility",
-    "believes staff exaggerate such reports",
-    "recognises that the observed association may not reflect a causal effect of design"
+    "thinks the design of waiting areas has no effect at all on how visitors behave",
+    "is certain that bad design causes the hostility that staff report",
+    "believes staff exaggerate such reports to justify a costly redesign",
+    "recognises that the association may not reflect a causal effect of design"
    ],
    "answer": 3
   },
@@ -298,10 +298,10 @@
    "set": "m4-rc4",
    "type": "mcq",
    "options": [
-    "concede that waiting-room improvements are merely cosmetic",
-    "summarise the research on clinic satisfaction",
-    "recommend that institutions spend less on services",
-    "anticipate the objection that such improvements are trivial and respond that they form part of the service itself"
+    "concede that waiting-room improvements are merely cosmetic, though cheap enough to be worth making",
+    "summarise the research on clinic satisfaction, including the effect of uncertainty on how patients rate visits",
+    "recommend that institutions spend less on services and more on the rooms where people wait",
+    "anticipate the objection that such improvements are trivial and answer that they are part of the service"
    ],
    "answer": 3
   },

@@ -13,10 +13,10 @@
    "set": "pr1-rc1",
    "type": "mcq",
    "options": [
-    "Pre-registration guarantees that research findings are true.",
-    "Most published psychology experiments are false.",
-    "Failed replications exposed weaknesses in research practice, and while they do not settle every case, they prompted reforms and showed that self-correction depends on incentives.",
-    "Replications are usually flawed and should not be trusted."
+    "Pre-registration guarantees that research findings are true, which is why so many journals now encourage all researchers to adopt it.",
+    "Most published psychology experiments are false, since fewer than half of a hundred studies could be repeated.",
+    "Failed replications exposed weak practices and spurred reforms, though no single one is decisive, and correction needs incentives.",
+    "Replications are usually flawed, because no experiment is repeated exactly, and so they should not be trusted."
    ],
    "answer": 2
   },
@@ -32,10 +32,10 @@
    "set": "pr1-rc1",
    "type": "mcq",
    "options": [
-    "the conditions are specified only after a failure and yield no new testable predictions",
-    "the conditions concern the mood of participants",
-    "the replication was conducted in a different country",
-    "the original experiment used a large sample"
+    "the conditions are named only after a failure and yield no new testable predictions",
+    "the conditions concern the mood of participants or the time of day of testing",
+    "the replication was conducted in a different country with a different pool of participants",
+    "the original experiment used a large sample drawn from many laboratories"
    ],
    "answer": 0
   },
@@ -51,10 +51,10 @@
    "set": "pr1-rc1",
    "type": "mcq",
    "options": [
-    "Students are taught only replicated findings.",
-    "Scientists are generally dishonest.",
-    "Respected journals never publish false results.",
-    "The rate at which errors are corrected depends substantially on whether checking existing results is rewarded."
+    "Students are taught only those findings that have already been successfully replicated.",
+    "Scientists are generally dishonest and will hide their errors unless some outside body forces them to check.",
+    "Respected journals never publish false results, so their findings need no checking.",
+    "The speed of error correction depends substantially on whether checking accepted results is rewarded."
    ],
    "answer": 3
   },
@@ -70,10 +70,10 @@
    "set": "pr1-rc1",
    "type": "mcq",
    "options": [
-    "argue that procedural details are irrelevant to experimental results",
-    "defend all original findings against their critics",
-    "explain how the replication collaboration was organised",
-    "caution against treating a failed replication as conclusive proof that the original finding was false"
+    "argue that procedural details are irrelevant to whether an experiment's results can be repeated",
+    "defend all the original findings against critics who doubted them after the replications",
+    "explain how the replication collaboration was organised across its many laboratories",
+    "caution against treating a failed replication as conclusive proof that the original was false"
    ],
    "answer": 3
   },
@@ -89,9 +89,9 @@
    "set": "pr1-rc2",
    "type": "mcq",
    "options": [
-    "reinsurance is unavailable to such firms",
-    "the models are always less accurate than historical data",
-    "regulators prohibit the use of such models",
+    "reinsurance is unavailable to firms that depart from historical pricing",
+    "the models are always less accurate than fifty years of historical data",
+    "regulators prohibit the use of such models in setting household premiums",
     "it may charge more than competitors who rely on past records and so lose customers"
    ],
    "answer": 3
@@ -108,10 +108,10 @@
    "set": "pr1-rc2",
    "type": "mcq",
    "options": [
-    "Reinsurance does not cover large disasters.",
-    "Losses from such events strike many policies in the pool at once, rather than independently.",
-    "Large disasters are unpredictable.",
-    "Homeowners in disaster areas do not buy insurance."
+    "Reinsurance does not cover large disasters, so insurers must bear those losses alone.",
+    "Losses from such events hit many policies in the pool at once rather than independently.",
+    "Large disasters are unpredictable, so no record of past claims can help insurers to price them.",
+    "Homeowners in disaster-prone areas do not buy insurance, so the pool is too small."
    ],
    "answer": 1
   },
@@ -127,10 +127,10 @@
    "set": "pr1-rc2",
    "type": "mcq",
    "options": [
-    "Prohibiting all construction near coasts.",
-    "Requiring private insurers to remain in every market.",
-    "Providing targeted financial help to low-income households while allowing premiums to reflect actual risk.",
-    "Subsidising premiums in high-risk areas to keep them low for all residents."
+    "Prohibiting all new construction near coasts and in any other area exposed to wildfire or floods.",
+    "Requiring private insurers to remain in every market, however exposed it becomes.",
+    "Giving targeted help to low-income households while letting premiums reflect actual risk.",
+    "Subsidising premiums in high-risk areas to keep them low for all residents alike."
    ],
    "answer": 2
   },
@@ -146,10 +146,10 @@
    "set": "pr1-rc2",
    "type": "mcq",
    "options": [
-    "explain how insurers calculate premiums",
-    "introduce the idea that suppressing premiums can weaken incentives to reduce exposure to risk",
-    "show that homeowners ignore the price of insurance",
-    "argue that premiums should always be as high as possible"
+    "explain how insurers calculate premiums from their records of past claims",
+    "introduce the idea that suppressing premiums can weaken incentives to reduce exposure",
+    "show that homeowners ignore the price of insurance when deciding where to live",
+    "argue that premiums should always be as high as possible, so as to deter any new building"
    ],
    "answer": 1
   },
@@ -165,10 +165,10 @@
    "set": "pr1-rc3",
    "type": "mcq",
    "options": [
-    "later writers are always better than earlier ones",
-    "the reputation and reading of earlier writers are shaped retrospectively by later writers, which can be done well or badly",
-    "critics should read only in historical context",
-    "influence never flows forward in time"
+    "later writers are always better than earlier ones, since they build on everything their models achieved",
+    "later writers shape how earlier writers are read and ranked, and this can be done well or badly",
+    "critics should read earlier writers only in their historical context, ignoring what came after",
+    "influence never flows forward in time, since later writers create the earlier ones they claim to follow"
    ],
    "answer": 1
   },
@@ -184,10 +184,10 @@
    "set": "pr1-rc3",
    "type": "mcq",
    "options": [
-    "A novelist writes a manifesto declaring herself the forerunner of a future movement.",
-    "Two contemporaries influence each other through correspondence.",
-    "A poet's early work is less accomplished than her later work.",
-    "A little-read eighteenth-century diarist is hailed as a forerunner after a twentieth-century school adopts a similar fragmented style, and her other qualities are subsequently overlooked."
+    "A novelist publishes a manifesto declaring herself the forerunner of a movement that she expects the next generation to found.",
+    "Two contemporary poets influence each other's style through years of correspondence, and each acknowledges the debt in print.",
+    "A poet's early work is less accomplished than her later work, as critics noted in reviews published during her lifetime.",
+    "A little-read diarist is hailed as a forerunner after a later school adopts her fragmented style, and her other qualities are forgotten."
    ],
    "answer": 3
   },
@@ -203,9 +203,9 @@
    "set": "pr1-rc3",
    "type": "mcq",
    "options": [
-    "show that literary criticism has made no progress",
-    "argue that the canon should be abolished",
-    "endorse historical reading over present-minded reading",
+    "show that literary criticism has made no progress since the canon was first formed",
+    "argue that the canon should be abolished because it rests on the success of later writers",
+    "endorse historical reading over present-minded reading as the more accurate method",
     "set out opposing risks that the balanced position in the final paragraph tries to avoid"
    ],
    "answer": 3
@@ -222,10 +222,10 @@
    "set": "pr1-rc3",
    "type": "mcq",
    "options": [
-    "places an earlier writer in his historical context",
-    "recovers the original intentions of an earlier writer",
+    "places an earlier writer carefully in the context of his own historical period",
+    "recovers the original intentions of an earlier writer from his own conventions",
     "values an earlier writer only for what later writers developed from him",
-    "discovers abandoned possibilities in an earlier work"
+    "discovers abandoned possibilities in an earlier work that might still be taken up"
    ],
    "answer": 2
   },
@@ -241,10 +241,10 @@
    "set": "pr1-rc4",
    "type": "mcq",
    "options": [
-    "it disproved the memory consolidation theory",
-    "it was confirmed by every later study",
-    "it offered a simple physical explanation and seemed to connect poor sleep with feared diseases",
-    "it was based on studies in humans"
+    "it disproved the memory consolidation theory that had dominated sleep research for decades",
+    "it was confirmed by every later study, whatever the method used to measure fluid flow",
+    "it offered a simple physical answer and seemed to link poor sleep with feared diseases",
+    "it was based on studies in humans rather than on experiments with mice or fruit flies"
    ],
    "answer": 2
   },
@@ -260,10 +260,10 @@
    "set": "pr1-rc4",
    "type": "mcq",
    "options": [
-    "waste clearance occurs only in sleeping animals",
-    "sleep has no function",
-    "behaviours always evolve for a single reason",
-    "showing that sleep aids waste clearance would not by itself show that clearance explains why sleep exists"
+    "waste clearance occurs only in sleeping animals and stops entirely during waking hours",
+    "sleep has no real function at all, since every function proposed for it could be served in other ways",
+    "behaviours always evolve for a single reason, which later functions can only obscure",
+    "showing that sleep aids waste clearance would not alone show that clearance is why sleep exists"
    ],
    "answer": 3
   },
@@ -279,10 +279,10 @@
    "set": "pr1-rc4",
    "type": "mcq",
    "options": [
-    "Mice that are deprived of sleep show accumulation of certain proteins.",
-    "Some species with very low metabolic rates in the brain nonetheless sleep as much as species with high rates.",
-    "Anaesthetics alter many brain processes.",
-    "Fluid flow in the brain varies with body position."
+    "Mice that are deprived of sleep for several days show an accumulation of certain proteins in the brain.",
+    "Some species with very low brain metabolism nonetheless sleep as much as species with high metabolism.",
+    "The anaesthetics used in some experiments alter many brain processes, including fluid flow.",
+    "Fluid flow in the brain varies with body position, whether the animal is asleep or awake."
    ],
    "answer": 1
   },
@@ -298,10 +298,10 @@
    "set": "pr1-rc4",
    "type": "mcq",
    "options": [
-    "sleep research should be abandoned",
-    "the waste hypothesis has been definitively disproved",
-    "asking for the single function of sleep may be the wrong approach, since sleep may serve several purposes acquired over time",
-    "memory consolidation is the true function of sleep"
+    "sleep research should be abandoned, since a century of proposals has explained so little of the evidence",
+    "the waste hypothesis has been definitively disproved by studies that used better methods",
+    "asking for the single function of sleep may be misguided, as sleep may serve several acquired purposes",
+    "memory consolidation is the true function of sleep, and other functions were acquired later"
    ],
    "answer": 2
   }
