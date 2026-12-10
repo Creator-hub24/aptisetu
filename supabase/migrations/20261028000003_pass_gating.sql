@@ -1,4 +1,7 @@
 -- Pass gating switch. While pass_gating = false (the default) every feature stays free, so nothing changes for users
+-- rollback: delete from public.app_settings where key = 'pass_gating';  (pass_ok() then treats gating as off; the table can stay)
+-- WARNING (10 Dec 2026): superseded by 20261030000006. Do NOT re-run this file on its own on the live project: it re-creates pass_ok(uid)
+--           and fails with 'function public.pass_ok() is not unique'. If it is ever re-run, run 20261030000006 straight after it.
 -- until the owner confirms the price and turns it on:  update public.app_settings set value = 'true' where key = 'pass_gating';
 create table if not exists public.app_settings (key text primary key, value jsonb not null);
 alter table public.app_settings enable row level security;

@@ -1,4 +1,8 @@
 -- AptiSetu accounts: profiles, saved test history, AptiSetu Pass, Open Mock + leaderboard.
+-- rollback: drop function if exists public.open_mock_leaderboard(text, integer), public.my_open_mock_rank(text), public.submit_open_mock(text, text, jsonb), public.has_pass(uuid);
+--           drop table if exists public.open_mock_attempts, public.open_mock_keys, public.open_mocks, public.passes, public.test_attempts, public.aptisetu_profiles;  (deletes user data; export first)
+-- WARNING (10 Dec 2026): superseded by 20261030000006. Do NOT re-run this file on its own on the live project: it re-creates has_pass(uid)
+--           (lets a user ask about another user's Pass) and re-grants the public leaderboard. If it is ever re-run, run 20261030000006 straight after it.
 -- Applied by tools/deploy_supabase.sh (supabase db push). Every table has Row Level Security on.
 -- Clients use the public anon key; the service-role key is used only inside Edge Functions.
 

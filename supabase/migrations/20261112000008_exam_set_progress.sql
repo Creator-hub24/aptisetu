@@ -1,4 +1,7 @@
 -- AptiSetu: practice-set progress for CUET (UG), Bank and SSC as well as CAT.
+-- rollback: delete from public.set_progress where section not in ('qa','varc','dilr'); then re-add the CAT-only check: alter table public.set_progress drop constraint if exists set_progress_section_check;
+--           alter table public.set_progress add constraint set_progress_section_check check (section in ('qa','varc','dilr'));  (deletes CUET/Bank/SSC results)
+-- STATUS (10 Dec 2026): not confirmed whether this file has been run on the live project. Check with the query in supabase/README.md.
 -- NOT YET APPLIED: Vaibhav must run this once in Supabase > SQL Editor (or `supabase db push`) before the
 -- CUET / Bank / SSC sets can save results. Until then those saves fail with a check-constraint error and the site
 -- shows "Could not save your result"; CAT sets keep working unchanged.

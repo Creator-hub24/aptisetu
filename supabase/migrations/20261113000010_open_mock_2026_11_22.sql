@@ -3,4 +3,5 @@
 -- The answer key and solutions are NOT in this file or anywhere in the repository, because the repository is public.
 -- They are in private/sql/20261113000010_open_mock_2026_11_22_KEY_PRIVATE.sql (git-ignored); run that file by hand in the Supabase SQL Editor after this one
 -- and after 20261113000009_open_mock_sealed_review.sql.
+-- rollback: deleting the edition also deletes its attempts (on delete cascade). Only if select count(*) from public.open_mock_attempts where mock_id = '2026-11-22' returns 0: delete from public.open_mock_keys where mock_id = '2026-11-22'; delete from public.open_mocks where id = '2026-11-22';
 insert into public.open_mocks (id, title, pack, starts_at, ends_at) values ('2026-11-22', 'AptiSetu Open Mock · 22 November 2026', 'mock-6', '2026-11-22T10:00:00+05:30', '2026-11-22T22:00:00+05:30') on conflict (id) do update set title = excluded.title, pack = excluded.pack, starts_at = excluded.starts_at, ends_at = excluded.ends_at;
