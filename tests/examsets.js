@@ -29,7 +29,7 @@ const LV=['Easy','Medium','Hard'];
  ok(allOk,'each question is in at most one set across CUET, Bank and SSC; CUET sets use no shared Bank/SSC items');
  ok(levelOk,'set level = question difficulty tag (passages/data sets whole, majority level)');
  const cq=J('data/cat/sets.json');ok(cq.timers.qa===20&&cq.timers.varc===20&&cq.timers.dilr===25,'CAT set timers unchanged (20/20/25)');}
-(async()=>{const br=await chromium.launch();
+(async()=>{const br=await chromium.launch({executablePath:process.env.CHROME||undefined});
  const mk=async(scheme='light')=>{const ctx=await br.newContext({viewport:{width:390,height:844},colorScheme:scheme});await ctx.route(/fonts\.(googleapis|gstatic)\.com|gc\.zgo\.at|supabase\.co/,r=>r.abort());return ctx};
  const watch=p=>{const e=[];p.on('pageerror',x=>e.push(x.message));p.on('console',m=>{if(m.type()==='error'&&!/Failed to load resource|ERR_FAILED|net::/.test(m.text()))e.push(m.text())});return e};
  const HUBS=Object.entries(META).flatMap(([ex,m])=>Object.keys(m.sections).map(sec=>[ex,sec]));

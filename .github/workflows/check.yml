@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   pull_request:
+permissions:
+  contents: read
+env:
+  # Dev-only test tools (never shipped to the site). Pinned so CI results are repeatable.
+  TEST_DEPS: playwright@1.57.0 axe-core@4.14.1 @electric-sql/pglite@0.6.3
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -14,11 +19,57 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
       - name: Build pages
         run: python3 tools/build_pages.py
       - name: Site health (links, titles, sitemap, secrets)
         run: python3 tools/check_site.py
-      - name: Quant Lab tests
+      - name: Install test tools
+        run: npm install --no-save --no-package-lock $TEST_DEPS
+      - name: Quant Lab generators (independent solver)
+        run: RUNS=300 node tests/quant-lab/generator.test.js
+      - name: Quant Lab visuals (valid SVG)
+        run: RUNS=300 node tests/quant-lab/viz.test.js
+      - name: Reasoning Lab generators (independent solver)
+        run: node tests/reasoning-lab/run.js 200
+      - name: Reasoning Lab originality scan
+        run: node tests/reasoning-lab/originality.js 50
+      - name: Supabase SQL (pglite)
         run: |
-          cd tests/quant-lab
-          node all.js
+          node tests/supabase/sql.test.mjs
+          node tests/supabase/set_progress_exams.test.mjs
+          node tests/supabase/open_mock_sealed.test.mjs
+      - name: Razorpay helpers (Deno)
+        run: deno test supabase/functions/_shared/razorpay_test.ts
+
+  browser:
+    # Playwright tests against the committed site (what GitHub Pages serves), on http://localhost:8765/.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install test tools and Chromium
+        run: |
+          npm install --no-save --no-package-lock $TEST_DEPS
+          npx playwright install --with-deps chromium
+      - name: Serve the site
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
+      - name: Browser tests
+        env:
+          BASE: http://127.0.0.1:8765/
+          SHOTS: ${{ runner.temp }}/shots/
+        run: |
+          set -e
+          for t in flow features month3 openmock phase1 phase1b profile uiux v2 examsets contrast; do
+            echo "::group::tests/$t.js"
+            node tests/$t.js "$RUNNER_TEMP/out"
+            echo "::endgroup::"
+          done
+          node tests/quant-lab/e2e.js
+          node tests/reasoning-lab/e2e.js

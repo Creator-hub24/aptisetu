@@ -1,7 +1,7 @@
 // Phase 1b checks: home goal selector, contact report builder, backup code, WebSite JSON-LD. Server on :8765 (see tests/flow.js).
-const {chromium}=require('playwright');const B='http://localhost:8765/';const OUT=process.argv[2]||require('os').tmpdir();
+const {chromium}=require('playwright');const B=process.env.BASE||'http://localhost:8765/';const OUT=process.argv[2]||require('os').tmpdir();
 let fails=0;const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)fails++;};
-(async()=>{const br=await chromium.launch();
+(async()=>{const br=await chromium.launch({executablePath:process.env.CHROME||undefined});
  const ctx=await br.newContext({viewport:{width:390,height:844},deviceScaleFactor:2});
  await ctx.route(/fonts\.(googleapis|gstatic)\.com|gc\.zgo\.at|supabase/,r=>r.abort());
  const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));

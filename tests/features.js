@@ -1,6 +1,6 @@
 // Month-1 features: question pages, Daily 10, post-test report, report links. Run: NODE_PATH=... node tests/features.js (server on :8765)
-const {chromium}=require('playwright');const fs=require('fs');const B='http://localhost:8765/';
-(async()=>{const b=await chromium.launch();let fails=0,n=0;const ok=(t,c,x='')=>{n++;if(!c)fails++;console.log((c?'PASS ':'FAIL ')+t+(x?' — '+x:''))};
+const {chromium}=require('playwright');const fs=require('fs');const B=process.env.BASE||'http://localhost:8765/';
+(async()=>{const b=await chromium.launch({executablePath:process.env.CHROME||undefined});let fails=0,n=0;const ok=(t,c,x='')=>{n++;if(!c)fails++;console.log((c?'PASS ':'FAIL ')+t+(x?' — '+x:''))};
 const newP=async(w=1280)=>{const p=await b.newPage({viewport:{width:w,height:900}});p.errs=[];p.on('console',m=>{if(m.type()==='error')p.errs.push(m.text())});p.on('pageerror',e=>p.errs.push(e.message));return p};
 // static checks
 const sm=fs.readFileSync('sitemap.xml','utf8');const qfiles=['cat','cuet','bank-ssc'].flatMap(t=>fs.readdirSync('q/'+t).map(f=>`q/${t}/${f}`));
