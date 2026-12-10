@@ -1,0 +1,85 @@
+name: Weekly database backup
+# Runs every Sunday 03:30 IST (Saturday 22:00 UTC) and on demand (Actions tab > Run workflow).
+# It does NOT run on pull requests, so it can never fail a PR's checks.
+# Setup and restore steps: docs/backup.md. Needs the secrets SUPABASE_DB_URL and BACKUP_PUBLIC_KEY.
+on:
+  schedule:
+    - cron: "0 22 * * 6"
+  workflow_dispatch:
+concurrency:
+  group: db-backup
+  cancel-in-progress: false
+permissions: {}
+env:
+  PG_MAJOR: "17"   # pg_dump must be the same version as, or newer than, the Supabase database
+jobs:
+  backup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    outputs:
+      file: ${{ steps.dump.outputs.file }}
+      stamp: ${{ steps.dump.outputs.stamp }}
+      bytes: ${{ steps.dump.outputs.bytes }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pg_dump and age
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq age postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y -qq "postgresql-client-${PG_MAJOR}"
+          pg_dump --version
+      - name: Dump and encrypt
+        id: dump
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          BACKUP_PUBLIC_KEY: ${{ secrets.BACKUP_PUBLIC_KEY }}
+          OUT_DIR: backup-out
+        run: bash tools/backup_db.sh
+      - name: Upload the encrypted backup (kept 30 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: aptisetu-db-backup-${{ steps.dump.outputs.stamp }}
+          path: backup-out/*.age
+          retention-days: 30
+          if-no-files-found: error
+
+  notify:
+    # Runs after every backup, success or failure, and posts to one GitHub issue.
+    # GitHub emails the repository owner (the issue is assigned to, and mentions, the owner).
+    needs: backup
+    if: ${{ always() }}
+    runs-on: ubuntu-24.04
+    permissions:
+      issues: write
+      contents: read
+    steps:
+      - name: Post the result on the "Weekly backup status" issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          RESULT: ${{ needs.backup.result }}
+          FILE: ${{ needs.backup.outputs.file }}
+          BYTES: ${{ needs.backup.outputs.bytes }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          title="Weekly backup status"
+          now="$(TZ=Asia/Kolkata date '+%d %b %Y, %I:%M %p IST')"
+          if [ "$RESULT" = "success" ]; then
+            body="@${OWNER} ✅ **Backup OK** on ${now}. Encrypted file \`${FILE}\` (${BYTES} bytes). Download it from the run page (Artifacts, kept 30 days): ${RUN_URL}"
+          else
+            body="@${OWNER} ❌ **Backup FAILED** (${RESULT}) on ${now}. Open the run to see why: ${RUN_URL} . Steps to fix: docs/backup.md, section 'If a backup fails'."
+          fi
+          num="$(gh issue list --state all --search "\"${title}\" in:title" --json number,title --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)"
+          if [ -z "$num" ]; then
+            intro="This issue is the weekly backup log. The backup workflow adds one comment after every run (success or failure). Keep this issue open and subscribed. See docs/backup.md."
+            gh issue create --title "$title" --body "$intro" --assignee "$OWNER" >/dev/null
+            num="$(gh issue list --state all --search "\"${title}\" in:title" --json number,title --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)"
+          else
+            gh issue reopen "$num" >/dev/null 2>&1 || true
+          fi
+          gh issue comment "$num" --body "$body"
