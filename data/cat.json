@@ -14,10 +14,10 @@
      "set": "cv-repair",
      "type": "mcq",
      "options": [
-      "consumers today repair less than earlier generations because they value their possessions less",
-      "the decline of repair is driven mainly by shifting relative prices, so policy should narrow the cost gap rather than appeal to values",
-      "right-to-repair rules are essentially consumer-protection measures",
-      "manufacturing efficiency has made repair technicians less skilled over time"
+      "consumers today repair less than earlier generations did because they have come to value their possessions far less, so campaigns are needed",
+      "repair has declined mainly because relative prices have shifted, so policy should narrow the cost gap rather than appeal to values",
+      "right-to-repair rules are best understood as consumer-protection measures rather than as tools of economic policy",
+      "manufacturing efficiency has made repair technicians less skilled, so their work now takes longer and costs more"
      ],
      "answer": 1,
      "level": "Hard",
@@ -34,10 +34,10 @@
      "set": "cv-repair",
      "type": "mcq",
      "options": [
-      "Repair technicians now demand higher wages than factory workers",
-      "Repair productivity has barely changed, while wages must keep pace with an economy in which manufactured goods keep getting cheaper",
-      "Long supply chains have made spare parts impossible to obtain",
-      "Consumers increasingly prefer new models with more features"
+      "Repair technicians now demand higher wages than factory workers, since their skills have become scarce",
+      "Repair productivity has barely risen, yet technicians must be paid wages that keep pace with the wider economy",
+      "Long global supply chains have made spare parts hard or impossible to obtain for most older appliances",
+      "Consumers increasingly prefer new models with more features, so demand for mending old ones has largely collapsed"
      ],
      "answer": 1,
      "level": "Hard",
@@ -74,10 +74,10 @@
      "set": "cv-repair",
      "type": "mcq",
      "options": [
-      "In a region where subsidies made repair clearly cheaper than replacement, repair rates did not rise at all",
-      "Repair technicians' real wages have risen over the past fifty years",
-      "New appliances have become cheaper in real terms",
-      "Some manufacturers have lobbied against right-to-repair rules"
+      "Where subsidies made repair clearly cheaper than replacing, repair rates did not rise at all",
+      "Repair technicians' real wages have risen steadily over the past fifty years, as the wider economy grew",
+      "New appliances have become much cheaper in real terms, partly because of longer global supply chains",
+      "Some manufacturers have lobbied hard against right-to-repair rules that would require them to sell spare parts"
      ],
      "answer": 0,
      "level": "Hard",
@@ -94,10 +94,10 @@
      "set": "cv-luck",
      "type": "mcq",
      "options": [
-      "show that drink-driving penalties are too lenient",
-      "illustrate a case in which our judgements of blame seem to depend on something outside the agents' control",
-      "argue that the second driver deserves no blame at all",
-      "demonstrate that intentions matter more than outcomes"
+      "show that the penalties the law imposes on drink-driving are far too lenient in most cases",
+      "illustrate how our judgements of blame can hinge on something outside the agents' control",
+      "argue that the second driver, having been merely unlucky, deserves no blame at all",
+      "demonstrate that a driver's intentions matter more than the outcomes of the drive"
      ],
      "answer": 1,
      "level": "Medium",
@@ -114,10 +114,10 @@
      "set": "cv-luck",
      "type": "mcq",
      "options": [
-      "would make the law too harsh on careless drivers",
-      "would leave little or nothing open to moral judgement, since so much that shapes us is beyond our control",
-      "cannot account for the intentions of agents",
-      "conflicts with the way courts assign penalties"
+      "would make the law too harsh on careless drivers, whatever the outcome of their driving",
+      "would leave almost nothing to judge, since so much that shapes us is beyond our control",
+      "cannot account for the intentions of agents, which are the true objects of moral judgement",
+      "conflicts with the way courts assign penalties, which the author treats as the decisive test"
      ],
      "answer": 1,
      "level": "Medium",
@@ -134,10 +134,10 @@
      "set": "cv-luck",
      "type": "mcq",
      "options": [
-      "wholehearted endorsement",
-      "acknowledging its consistency while doubting that it fits our moral experience",
-      "dismissive contempt",
-      "strict neutrality, offering no evaluation"
+      "wholehearted endorsement of it as the only coherent answer",
+      "granting its consistency while doubting it fits our moral experience",
+      "dismissive contempt for it as a confused and unkind evasion",
+      "strict neutrality, setting out the view without ever evaluating it at all"
      ],
      "answer": 1,
      "level": "Medium",
@@ -154,10 +154,10 @@
      "set": "cv-luck",
      "type": "mcq",
      "options": [
-      "The author thinks moral luck should be eliminated from our moral practices",
-      "The author leans towards accepting moral luck, even if this makes morality less tidy and less fair",
-      "The author believes the first driver is more blameworthy than the second",
-      "The author regards the second driver's regret as irrational"
+      "The author thinks moral luck should be eliminated from our practices of praise and blame",
+      "The author leans towards accepting moral luck, though this makes morality less tidy and fair",
+      "The author believes the first driver is, on reflection, more blameworthy than the second",
+      "The author regards the second driver's regret as irrational, since the outcome was luck"
      ],
      "answer": 1,
      "level": "Medium",
@@ -174,10 +174,10 @@
      "set": "cv-replication",
      "type": "mcq",
      "options": [
-      "widespread deliberate fabrication of data",
-      "publication incentives and many small analytical choices that can make chance patterns look like real findings",
-      "outdated laboratory equipment",
-      "journals refusing to publish psychology research"
+      "widespread deliberate fabrication of data by researchers chasing publication, funding and promotion",
+      "publication pressures and small analytical choices that let chance patterns pass as real findings",
+      "outdated laboratory equipment that produced unreliable measurements in the original studies",
+      "journals refusing to publish psychology research unless it had already been replicated"
      ],
      "answer": 1,
      "level": "Hard",
@@ -194,10 +194,10 @@
      "set": "cv-replication",
      "type": "mcq",
      "options": [
-      "A significant result means there is at most a five per cent chance that the finding is false",
-      "Whether a significant result reflects a real effect depends partly on the hypothesis's prior plausibility and the study's statistical power",
-      "Significance thresholds played no role in the replication crisis",
-      "Testing many hypotheses in small samples makes false alarms rarer"
+      "A significant result means there is at most a five per cent chance that the finding itself is false",
+      "Whether a significant result reflects a real effect depends partly on prior plausibility and statistical power",
+      "Significance thresholds played no real role in the replication crisis, which was driven by fraud instead",
+      "Testing many long-shot hypotheses in small samples makes false alarms among significant results rarer"
      ],
      "answer": 1,
      "level": "Hard",
@@ -214,10 +214,10 @@
      "set": "cv-replication",
      "type": "mcq",
      "options": [
-      "speed up the publication of results",
-      "make the decision to publish independent of whether the results turn out to be striking",
-      "allow researchers to revise their analysis after seeing the data",
-      "replace peer review with public registration"
+      "speed up the publication of results so that other teams can replicate them sooner",
+      "make the decision to publish independent of whether the results prove striking",
+      "allow researchers to revise their analysis plan freely after seeing the data",
+      "replace traditional peer review with a public registration of hypotheses"
      ],
      "answer": 1,
      "level": "Hard",
@@ -234,10 +234,10 @@
      "set": "cv-replication",
      "type": "mcq",
      "options": [
-      "exploratory research should be discouraged",
-      "the problem is not exploration itself but presenting after-the-fact findings as if they had been predicted",
-      "hunches rarely lead to genuine breakthroughs",
-      "critics have misunderstood the statistics behind preregistration"
+      "exploratory research should be discouraged because it tends to produce false alarms",
+      "the problem is not exploration but presenting after-the-fact findings as if they were predicted",
+      "hunches rarely lead to genuine breakthroughs, so following them mostly wastes scarce research effort",
+      "critics have misunderstood the statistics on which the case for preregistration rests"
      ],
      "answer": 1,
      "level": "Hard",
@@ -254,10 +254,10 @@
      "set": "cv-translation",
      "type": "mcq",
      "options": [
-      "poetry cannot be translated in any meaningful sense",
-      "literal translations are always preferable to free ones",
-      "a translation is best seen as one partial reading rather than a replacement, so many translations reflect a poem's richness rather than failure",
-      "translators should always add explanatory notes"
+      "poetry cannot be translated in any meaningful sense, since sound and rhyme always belong to one language",
+      "literal translations are always preferable to free ones, because only they keep faith with what a poem says",
+      "a translation is one partial reading, not a replacement, so many versions show richness, not failure",
+      "translators should always add explanatory notes so that readers can see every pun and allusion that was lost"
      ],
      "answer": 2,
      "level": "Medium",
@@ -274,10 +274,10 @@
      "set": "cv-translation",
      "type": "mcq",
      "options": [
-      "contain errors of detail",
+      "contain small errors of detail that quietly distort the poem's meaning",
       "keep a poem's form and particulars while losing its living effect",
-      "become more beautiful than the original",
-      "be impossible for ordinary readers to understand"
+      "become more beautiful than the original by preserving its shape",
+      "be impossible for ordinary readers to understand without notes"
      ],
      "answer": 1,
      "level": "Medium",
@@ -294,10 +294,10 @@
      "set": "cv-translation",
      "type": "mcq",
      "options": [
-      "They prove that the translator stayed closest to the original",
-      "Their being admired in this way hints that they may have moved away from the source poem",
-      "They are rarely successful with readers",
-      "They usually print the original and a literal version side by side"
+      "They prove that the translator stayed closer to the original than literal versions do",
+      "Admiring them in this way hints that they may have drifted from the source poem",
+      "They are rarely successful with ordinary readers, despite praise from critics",
+      "They usually print the original and a literal version side by side for comparison"
      ],
      "answer": 1,
      "level": "Medium",
@@ -314,10 +314,10 @@
      "set": "cv-translation",
      "type": "mcq",
      "options": [
-      "Presenting a free recreation without mentioning the original's wordplay",
-      "Publishing the original with a literal and a freer version, along with notes on puns and allusions",
-      "Translating only poems that contain no wordplay",
-      "Updating the poem's imagery for modern readers without comment"
+      "Presenting a free recreation without mentioning the wordplay that the original contained",
+      "Publishing the original with literal and freer versions, plus notes on puns and allusions",
+      "Translating only those poems whose effects do not depend on wordplay, puns or rhyme at all",
+      "Updating the poem's imagery for modern readers silently, so that nothing feels foreign"
      ],
      "answer": 1,
      "level": "Medium",
@@ -589,10 +589,10 @@
      "set": "m1-rc1",
      "type": "mcq",
      "options": [
-      "Because economists have shown that prices would be set too high",
-      "Because such goods cannot be produced in larger quantities",
-      "Because waiting charges everyone in a currency that is distributed roughly equally",
-      "Because people who need such goods most have the most free time"
+      "Because economists have shown that any price for them would be set far too high",
+      "Because such goods cannot be produced in larger quantities, whatever is charged",
+      "Because waiting charges everyone in a currency held in roughly equal amounts",
+      "Because those who need such goods most also tend to have the most free time"
      ],
      "answer": 2,
      "pack": "mock-1",
@@ -649,10 +649,10 @@
      "set": "m1-rc2",
      "type": "mcq",
      "options": [
-      "such seed is adapted to climatic conditions that will not persist over the tree's life",
-      "local populations grow more slowly than southern ones",
-      "local seed is often contaminated with fungi and insects",
-      "climate models are unreliable about local conditions"
+      "such seed is adapted to conditions that will not last over the tree's life",
+      "local populations grow more slowly than southern ones and so yield less timber",
+      "local seed is often contaminated with fungi and insects from neighbouring stands",
+      "climate models are unreliable about rainfall, frost and drought at local scale"
      ],
      "answer": 0,
      "pack": "mock-1",
@@ -669,10 +669,10 @@
      "set": "m1-rc2",
      "type": "mcq",
      "options": [
-      "diversity in plantings increases expected growth",
-      "the reply is unsound and should be rejected",
-      "the reply concedes that the precise best match of tree to site cannot be known in advance",
-      "mixed plantings are a form of deception by foresters"
+      "diversity in plantings raises expected growth as well as lowering the risk of loss",
+      "the reply is unsound and should be rejected in favour of planting local seed",
+      "the reply concedes that the best tree for each site cannot be known in advance",
+      "mixed plantings are a way for foresters to disguise their real aims from the public"
      ],
      "answer": 2,
      "pack": "mock-1",
@@ -689,10 +689,10 @@
      "set": "m1-rc2",
      "type": "mcq",
      "options": [
-      "A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious",
-      "Two historical periods are compared to predict a future trend",
-      "A theory is introduced and then refuted by experimental evidence",
-      "A policy is described and its benefits are listed in order of importance"
+      "A problem and a proposed solution, two objections, a reply assessed, one objection judged graver",
+      "Two historical periods of forest migration are compared in order to predict a future trend",
+      "A theory is introduced, tested against field evidence and finally refuted by the results",
+      "A policy is described and its benefits are then listed one by one in descending order of importance"
      ],
      "answer": 0,
      "pack": "mock-1",
@@ -729,10 +729,10 @@
      "set": "m1-rc3",
      "type": "mcq",
      "options": [
-      "restorers should never clean old paintings",
-      "patina should always be preserved because it is historically truthful",
-      "the instruments used in restoration are unreliable",
-      "restoration involves interpretive choices and should be presented as argument rather than revelation"
+      "restorers should never clean old paintings, since every cleaning destroys irreplaceable evidence",
+      "patina should always be preserved because it is the only historically truthful surface of a work",
+      "the instruments used in restoration are unreliable, so cleaning decisions rest on guesswork alone",
+      "restoration involves interpretive choices and should be presented as argument, not revelation"
      ],
      "answer": 3,
      "pack": "mock-1",
@@ -749,10 +749,10 @@
      "set": "m1-rc3",
      "type": "mcq",
      "options": [
-      "it proves the artist added glazes late",
-      "restorers usually ignore such layers",
+      "it proves that the artist added glazes late in the painting's completion",
+      "restorers usually ignore such layers because analysis cannot detect them",
       "technical analysis can identify what it is made of but not why it was applied",
-      "it is always a later varnish and can safely be removed"
+      "it is always a later varnish and can therefore be safely removed by restorers"
      ],
      "answer": 2,
      "pack": "mock-1",
@@ -769,10 +769,10 @@
      "set": "m1-rc3",
      "type": "mcq",
      "options": [
-      "patina may itself distort the work, so preserving it is also a choice with consequences",
-      "patina makes ceilings too dark for modern visitors",
-      "patina is impossible to measure",
-      "patina has no historical value"
+      "patina may itself distort the work, so keeping it is also a consequential choice",
+      "patina makes old ceilings too dark for modern visitors to appreciate the figures",
+      "patina is impossible to measure, so no restorer can say how much of it exists",
+      "patina has no historical value, since it records only soot and candle smoke"
      ],
      "answer": 0,
      "pack": "mock-1",
@@ -869,10 +869,10 @@
      "set": "m1-rc4",
      "type": "mcq",
      "options": [
-      "reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement",
-      "personal histories should be written by professional historians",
-      "historians are as unreliable as individuals in judging the past",
-      "the facts of the past are constantly changing"
+      "reassessing the past when one's commitments change is a normal part of reasoned judgement",
+      "personal histories are best written by professional historians, who judge the past more carefully",
+      "historians are as unreliable as individuals when judging the past, since both follow their moods",
+      "the facts of the past themselves keep changing as later generations come to care about new questions"
      ],
      "answer": 0,
      "pack": "mock-1",
@@ -1041,10 +1041,10 @@
      "set": "m2-rc1",
      "type": "mcq",
      "options": [
-      "the museum would lose insurance coverage on its collection",
-      "the object legally belongs to the state and its removal requires legislative action",
-      "more than one community claims the object",
-      "the object's ownership records are incomplete"
+      "the museum would lose insurance coverage on its collection if the object were removed",
+      "the object belongs to the state and only the legislature can authorise its removal",
+      "more than one community claims the object, and the curator cannot choose between them",
+      "the object's ownership records are incomplete, so the curator cannot prove its origin"
      ],
      "answer": 1,
      "pack": "mock-2",
@@ -1061,10 +1061,10 @@
      "set": "m2-rc1",
      "type": "mcq",
      "options": [
-      "Many claims are made by more than one community.",
-      "Research into an object's provenance often takes several years.",
-      "Most national museums keep acquisition records only for insurance purposes.",
-      "In several countries, museum directors can deaccession objects on their own authority but routinely decline to."
+      "Many claims are made by more than one community, each with a plausible connection to the object.",
+      "Research into an object's provenance often takes several years and frequently ends without a firm answer.",
+      "Most national museums kept acquisition records only for insurance and display, not for provenance.",
+      "In several countries, directors can deaccession objects on their own authority but routinely decline to."
      ],
      "answer": 3,
      "pack": "mock-2",
@@ -1081,9 +1081,9 @@
      "set": "m2-rc1",
      "type": "mcq",
      "options": [
-      "wholly supportive of their methods",
-      "indifferent to the outcome of the debate",
-      "dismissive, regarding their demands as unjustified",
+      "wholly supportive of their methods and of the pressure they put on curators",
+      "indifferent to the outcome, interested only in describing the legal position",
+      "dismissive, regarding their demands for the return of objects as unjustified",
       "sympathetic to their goal but critical of how they frame and target the issue"
      ],
      "answer": 3,
@@ -1101,9 +1101,9 @@
      "set": "m2-rc2",
      "type": "mcq",
      "options": [
-      "recharge schemes replace the water being withdrawn",
-      "officials restrict pumping during the first years",
-      "rainfall typically increases when pumping begins",
+      "recharge schemes replace the water being withdrawn in the early years",
+      "officials restrict pumping during the first years until levels are known",
+      "rainfall typically increases in the years just after pumping begins",
       "the aquifer is initially drawing on water stored over a long period"
      ],
      "answer": 3,
@@ -1121,10 +1121,10 @@
      "set": "m2-rc2",
      "type": "mcq",
      "options": [
-      "guarantees that aquifers will not be depleted",
-      "gives individual users a reason to conserve that serves their own long-term interest",
-      "removes the need for hydrologists' estimates",
-      "allows elected officials to avoid unpopular decisions"
+      "guarantees that aquifers will not be depleted, whatever the level of use",
+      "gives users a reason to conserve that serves their own long-term interest",
+      "removes the need for hydrologists' uncertain estimates of how long the aquifer will last",
+      "allows elected officials to avoid taking unpopular decisions on pumping"
      ],
      "answer": 1,
      "pack": "mock-2",
@@ -1141,10 +1141,10 @@
      "set": "m2-rc2",
      "type": "mcq",
      "options": [
-      "recommend that elected officials be replaced by hydrologists",
-      "show that the time lag also undermines efforts at recovery, not only the detection of overuse",
-      "argue that recharge schemes are ineffective",
-      "introduce a new cause of well failure"
+      "recommend that elected officials hand control of aquifers to hydrologists, who can wait for results",
+      "show that the time lag undermines recovery efforts too, not only the detection of overuse",
+      "argue that recharge schemes are ineffective because they never raise the water table",
+      "introduce a new cause of well failure, namely irregular rainfall over the hillsides"
      ],
      "answer": 1,
      "pack": "mock-2",
@@ -1161,10 +1161,10 @@
      "set": "m2-rc2",
      "type": "mcq",
      "options": [
-      "It is the main reason aquifers are overused, and better data would solve the problem.",
-      "In practice it is used to justify continued extraction, so the deeper deficit is institutional rather than informational.",
-      "It is unavoidable and therefore no policy response is possible.",
-      "It makes projections worthless and they should be abandoned."
+      "It is the main reason aquifers are overused, and better data would largely solve the problem of depletion.",
+      "In practice it justifies continued extraction; the deeper deficit is institutional, not informational.",
+      "It is unavoidable, and therefore no policy response to the risk of depletion is really possible.",
+      "It makes hydrological projections worthless, so they should be abandoned in favour of simple rules."
      ],
      "answer": 1,
      "pack": "mock-2",
@@ -1181,10 +1181,10 @@
      "set": "m2-rc3",
      "type": "mcq",
      "options": [
-      "the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts",
-      "translators should avoid words with strong associations",
-      "lists of untranslatable words are deliberately misleading",
-      "untranslatable words prove that speakers of different languages think differently"
+      "the real difficulty lies in carrying over associations and texture, not in rendering 'untranslatable' concepts",
+      "translators should avoid words with strong associations, choosing plain equivalents so that sense is kept",
+      "lists of untranslatable words are deliberately misleading, designed to exaggerate differences between cultures",
+      "untranslatable words prove that speakers of different languages think differently about the world"
      ],
      "answer": 0,
      "pack": "mock-2",
@@ -1221,10 +1221,10 @@
      "set": "m2-rc3",
      "type": "mcq",
      "options": [
-      "bureaucratic language is harder to translate than poetry",
+      "bureaucratic language is harder to translate than poetry, which travels well",
       "problems of tone and association affect even common words, not only exotic ones",
-      "some languages have no word for home",
-      "tender words cannot be translated accurately"
+      "some languages have no word for home and must borrow one from their neighbours",
+      "tender words cannot be translated accurately into languages that lack them"
      ],
      "answer": 1,
      "pack": "mock-2",
@@ -1241,10 +1241,10 @@
      "set": "m2-rc3",
      "type": "mcq",
      "options": [
-      "Two dictionaries give different definitions for the same word.",
-      "A reader cannot understand a foreign term until it is explained in a footnote.",
-      "A language invents a new word for a newly discovered substance.",
-      "A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered."
+      "Two dictionaries give different definitions for the same word, so translators cannot agree on its meaning.",
+      "A reader cannot understand a foreign term in a translated novel until it is explained in a footnote at the back.",
+      "A language invents a new word for a newly discovered substance, which other languages then borrow.",
+      "A translated novel gets every event and statement right, yet readers of the original find its humour and formality altered."
      ],
      "answer": 3,
      "pack": "mock-2",
@@ -1261,10 +1261,10 @@
      "set": "m2-rc4",
      "type": "mcq",
      "options": [
-      "Researchers deliberately exploit flaws in public test sets.",
-      "Benchmarks should be abolished because they encourage cheating.",
-      "Fields without benchmarks make faster progress.",
-      "Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration."
+      "Researchers deliberately exploit flaws in public test sets in order to publish higher scores than rivals.",
+      "Benchmarks should be abolished because they encourage cheating and narrow what the whole field pays attention to.",
+      "Fields without benchmarks make faster progress, because each group can evaluate methods on its own data.",
+      "Benchmarks are useful but tend to become goals in themselves, so gains on them need corroboration elsewhere."
      ],
      "answer": 3,
      "pack": "mock-2",
@@ -1281,10 +1281,10 @@
      "set": "m2-rc4",
      "type": "mcq",
      "options": [
-      "the collective search adapts methods to regularities specific to the fixed test",
-      "benchmarks are replaced too often to be reliable",
-      "researchers falsify their results",
-      "newer benchmarks are always easier than older ones"
+      "the collective search tunes methods to quirks specific to the fixed test",
+      "benchmarks are replaced too often for scores on them to be compared reliably",
+      "researchers falsify their results to win publication in competitive venues",
+      "newer benchmarks are always easier than the older ones they replace"
      ],
      "answer": 0,
      "pack": "mock-2",
@@ -1301,10 +1301,10 @@
      "set": "m2-rc4",
      "type": "mcq",
      "options": [
-      "new benchmarks are always biased in favour of older methods",
-      "the people who build benchmarks are poorly qualified",
-      "replacing benchmarks does not fully escape the influence of the benchmarks replaced",
-      "benchmarks should be designed by outsiders to the field"
+      "new benchmarks are always biased in favour of the older methods they test",
+      "the people who build benchmarks are poorly qualified to judge what is difficult",
+      "replacing benchmarks does not fully escape the influence of the ones replaced",
+      "benchmarks should be designed by outsiders to the field, free of its habits"
      ],
      "answer": 2,
      "pack": "mock-2",
@@ -1321,10 +1321,10 @@
      "set": "m2-rc4",
      "type": "mcq",
      "options": [
-      "data gathered later and by other people is free of all quirks",
-      "benchmarks always overstate progress",
-      "publication incentives will soon change",
-      "the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark"
+      "data gathered later and by other people is free of all quirks and so measures true ability",
+      "benchmarks always overstate progress, so any reported gain should be presumed false until shown otherwise",
+      "publication incentives will soon change to reward slower, corroborated results",
+      "the quirks of other evaluation settings are unlikely to coincide with the original benchmark's"
      ],
      "answer": 3,
      "pack": "mock-2",
@@ -1473,10 +1473,10 @@
      "set": "m3-rc1",
      "type": "mcq",
      "options": [
-      "public services should be run exactly like markets",
-      "parents are unable to judge the quality of schools",
+      "public services should be run exactly like markets, with providers competing for users",
+      "parents are unable to judge the quality of schools, so school choice cannot work",
       "the benefits of choice depend on conditions that reforms often fail to secure",
-      "choice in public services always harms the poor"
+      "choice in public services always harms the poor, whatever the details of the scheme"
      ],
      "answer": 2,
      "pack": "mock-3",
@@ -1513,10 +1513,10 @@
      "set": "m3-rc1",
      "type": "mcq",
      "options": [
-      "fail only because parents cannot judge school quality",
-      "satisfy all three conditions for choice to work",
-      "risk sorting pupils by circumstance even if providers are rewarded for attracting them",
-      "be preferable to having no choice at all in every case"
+      "fail only because parents cannot judge school quality until years have passed",
+      "satisfy all three conditions for choice to work, since funding follows the pupils",
+      "risk sorting pupils by circumstance even if providers gain from attracting them",
+      "be preferable to having no choice at all, whatever the effect on families without cars"
      ],
      "answer": 2,
      "pack": "mock-3",
@@ -1533,10 +1533,10 @@
      "set": "m3-rc1",
      "type": "mcq",
      "options": [
-      "show that abandoned providers always improve",
-      "suggest that choice should be limited to wealthy families",
-      "introduce an entirely new argument against choice",
-      "point out a distributional cost that can arise when choice is introduced without its supporting conditions"
+      "show that abandoned providers always improve once the pressure of competition is removed",
+      "suggest that choice should be limited to wealthy families, who are best equipped to use it",
+      "introduce an entirely new argument against choice that the passage has not yet raised",
+      "point out a distributional cost of introducing choice without its supporting conditions"
      ],
      "answer": 3,
      "pack": "mock-3",
@@ -1553,10 +1553,10 @@
      "set": "m3-rc2",
      "type": "mcq",
      "options": [
-      "determine the season in which gametes mature",
+      "determine the season in which colonies mature their gametes",
       "narrow the spawning window to a few nights within the season",
-      "allow colonies to see one another",
-      "set the hour of release after sunset"
+      "allow colonies to see one another and release gametes together",
+      "set the precise hour of release after the onset of darkness"
      ],
      "answer": 1,
      "pack": "mock-3",
@@ -1573,10 +1573,10 @@
      "set": "m3-rc2",
      "type": "mcq",
      "options": [
-      "fertilisation success depends on the presence of gametes from other colonies at the same time",
-      "corals can self-fertilise if necessary",
-      "the eggs released on the wrong night are biologically defective",
-      "artificial light destroys coral gametes"
+      "fertilisation depends on gametes from other colonies being present at the same time",
+      "corals can self-fertilise if necessary, so a lone release still produces some larvae",
+      "the eggs released on the wrong night are biologically defective and cannot be fertilised",
+      "artificial light near coasts destroys coral gametes before they can be fertilised"
      ],
      "answer": 0,
      "pack": "mock-3",
@@ -1593,10 +1593,10 @@
      "set": "m3-rc2",
      "type": "mcq",
      "options": [
-      "corals will stop responding to darkness",
-      "all coral species spawn on the same night",
-      "the lunar cycle will itself change as oceans warm",
-      "maturation timing and the lunar cue may shift relative to each other because only one responds to temperature"
+      "corals will stop responding to the darkness cue as the water around them warms",
+      "all coral species on a reef spawn on the same night, so any shift affects the whole reef at once",
+      "the lunar cycle will itself change as oceans warm, moving the spawning window",
+      "maturation timing and the lunar cue may drift apart because only one responds to temperature"
      ],
      "answer": 3,
      "pack": "mock-3",
@@ -1633,10 +1633,10 @@
      "set": "m3-rc3",
      "type": "mcq",
      "options": [
-      "should be abolished in the digital age",
-      "exist mainly because evidence becomes unreliable over time",
-      "are unique to modern legal systems",
-      "serve a forward-looking purpose of allowing people to rely on settled matters and rebuild their lives"
+      "should be abolished in the digital age, since permanent records make them pointless",
+      "exist mainly because evidence becomes unreliable over time, as memories fade and witnesses die",
+      "are unique to modern legal systems, having arisen only with the bankruptcy laws",
+      "serve a forward-looking purpose, letting people rely on settled matters and rebuild their lives"
      ],
      "answer": 3,
      "pack": "mock-3",
@@ -1653,10 +1653,10 @@
      "set": "m3-rc3",
      "type": "mcq",
      "options": [
-      "prove that evidence decay is irrelevant to the law",
-      "argue that limitation periods should be lengthened",
+      "prove that the decay of evidence is entirely irrelevant to the law's rules",
+      "argue that limitation periods should be lengthened for document-based claims",
       "show that evidence decay cannot be the whole rationale for limitation periods",
-      "criticise legal systems for inconsistency"
+      "criticise legal systems for applying limitation rules inconsistently"
      ],
      "answer": 2,
      "pack": "mock-3",
@@ -1693,10 +1693,10 @@
      "set": "m3-rc3",
      "type": "mcq",
      "options": [
-      "A debtor is discharged from bankruptcy and starts a new business.",
-      "A company destroys its old financial records after ten years.",
-      "A man whose minor conviction was legally expunged keeps losing job offers because employers find old news reports about it online.",
-      "A court refuses to hear a claim filed after the limitation period expired."
+      "A debtor is discharged from bankruptcy and uses the fresh start to open a new business in the same town.",
+      "A company destroys its old financial records after ten years, as the law permits, to save storage costs.",
+      "A man's minor conviction is legally expunged, yet he loses job offers when employers find old news of it online.",
+      "A court refuses to hear a claim filed after the limitation period expired, though the documents survive."
      ],
      "answer": 2,
      "pack": "mock-3",
@@ -1714,9 +1714,9 @@
      "type": "mcq",
      "options": [
       "such services are planned by reference to mapped streets and registered addresses",
-      "authorities lack the funds to provide services anywhere",
-      "residents refuse to cooperate with authorities",
-      "informal settlements are always located on dangerous land"
+      "authorities lack the funds to extend water, drainage or schools to any new area",
+      "residents refuse to cooperate with the surveys that authorities try to carry out",
+      "informal settlements are always located on dangerous land that cannot be serviced"
      ],
      "answer": 0,
      "pack": "mock-3",
@@ -1753,9 +1753,9 @@
      "set": "m3-rc4",
      "type": "mcq",
      "options": [
-      "prove that authorities always intend to evict residents",
-      "argue that mapping projects should stop",
-      "show that maps are usually inaccurate",
+      "prove that authorities always intend to evict residents once a settlement is mapped",
+      "argue that mapping projects should stop because their risks outweigh any benefit",
+      "show that community maps are usually too inaccurate to guide any later clearance",
       "illustrate how the same information can be used against the people it describes"
      ],
      "answer": 3,
@@ -1925,10 +1925,10 @@
      "set": "m4-rc1",
      "type": "mcq",
      "options": [
-      "boredom is a useful signal whose value is lost when it is immediately silenced",
-      "boredom is the main source of human creativity",
-      "boredom should be eliminated through better entertainment",
-      "psychologists disagree about whether boredom exists"
+      "boredom is a useful signal whose value is lost when it is silenced at once",
+      "boredom is the main source of human creativity, as the mind turns inward",
+      "boredom should be eliminated through better entertainment and productivity tools",
+      "psychologists disagree about whether boredom is a real feeling at all"
      ],
      "answer": 0,
      "pack": "mock-4",
@@ -1965,10 +1965,10 @@
      "set": "m4-rc1",
      "type": "mcq",
      "options": [
-      "complete acceptance",
-      "outright rejection on moral grounds",
+      "complete acceptance, citing studies of boredom before creative tasks",
+      "outright rejection of it on moral grounds, as an excuse for idleness",
       "sceptical, regarding the evidence as weak and possibly confounded",
-      "indifference"
+      "indifference, since creativity lies outside the scope of the passage"
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -1985,10 +1985,10 @@
      "set": "m4-rc1",
      "type": "mcq",
      "options": [
-      "A researcher studies boredom in laboratory conditions.",
-      "A child who is bored on a long journey invents a game.",
-      "A student bored in a lecture decides to switch to a course that suits her better.",
-      "An employee who finds his job unrewarding fills every idle moment with videos, and so never considers whether to seek a different role."
+      "A researcher induces boredom in volunteers with a dull task and then measures their creativity on a second task.",
+      "A child who is bored on a long journey invents a game to pass the time until the car arrives.",
+      "A student bored in a lecture decides to switch to a course that suits her interests better.",
+      "An employee bored by his job fills every idle moment with videos, so never asks whether to seek another role."
      ],
      "answer": 3,
      "pack": "mock-4",
@@ -2005,10 +2005,10 @@
      "set": "m4-rc2",
      "type": "mcq",
      "options": [
-      "recipes should be protected by copyright",
-      "economic theory accurately predicts behaviour in professional kitchens",
-      "chain restaurants are the main threat to culinary creativity",
-      "creativity in cuisine persists without legal protection, sustained partly by informal norms whose reach is limited"
+      "recipes should be protected by copyright, since chefs otherwise have no remedy against copying",
+      "economic theory accurately predicts behaviour in kitchens, where copying is rare and invention slow",
+      "chain restaurants are the main threat to culinary creativity and should be restrained by law",
+      "creativity in cuisine persists without legal protection, sustained partly by norms of limited reach"
      ],
      "answer": 3,
      "pack": "mock-4",
@@ -2025,10 +2025,10 @@
      "set": "m4-rc2",
      "type": "mcq",
      "options": [
-      "critics review new dishes",
-      "chefs share techniques with trusted peers",
-      "the copier is a distant or large operation with no interest in the community's opinion",
-      "the dish is newly invented"
+      "critics review new dishes before chefs have had time to refine them",
+      "chefs share their techniques with trusted peers inside the same professional circle",
+      "the copier is a distant or large operation indifferent to the community's opinion",
+      "the dish is newly invented and its creator's reputation has not yet been established"
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -2045,10 +2045,10 @@
      "set": "m4-rc2",
      "type": "mcq",
      "options": [
-      "Most diners cannot tell whether a dish has been copied.",
-      "Chefs in countries that protect recipes produce new dishes as often as chefs elsewhere.",
-      "In a region that briefly granted legal protection to recipes, the rate of new dishes fell as leading chefs relied on their protected signature dishes.",
-      "Large chains copy dishes more often than small restaurants."
+      "Most diners cannot tell whether a dish they are served has been copied from another restaurant.",
+      "Chefs in countries that protect recipes produce new dishes just as often as chefs in countries that do not.",
+      "Where recipes briefly gained legal protection, new dishes fell as leading chefs leaned on their protected signature dishes.",
+      "Large chains copy famous dishes far more often than small independent restaurants, and are rarely sanctioned for it."
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -2065,10 +2065,10 @@
      "set": "m4-rc2",
      "type": "mcq",
      "options": [
-      "explain the legal reasoning by which recipes are treated as functional rather than expressive",
-      "show that cookbooks are poorly written",
-      "criticise the law for undervaluing chefs",
-      "suggest that recipes are less creative than furniture"
+      "explain the legal reasoning by which recipes count as functional rather than expressive",
+      "show that cookbooks are poorly written compared with other kinds of instructions",
+      "criticise the law for undervaluing the creative work that chefs put into their dishes",
+      "suggest that recipes are less creative than furniture design and deserve less protection"
      ],
      "answer": 0,
      "pack": "mock-4",
@@ -2085,9 +2085,9 @@
      "set": "m4-rc3",
      "type": "mcq",
      "options": [
-      "genetic sequencing is too expensive to use widely",
-      "biologists have been careless in their counting",
-      "species become extinct faster than they are described",
+      "genetic sequencing is too expensive to use widely in soil and seawater sampling",
+      "biologists have been careless in counting the species they have already described",
+      "species become extinct faster than taxonomists are able to describe new ones",
       "most species have not been described, and estimating them requires assumptions"
      ],
      "answer": 3,
@@ -2105,10 +2105,10 @@
      "set": "m4-rc3",
      "type": "mcq",
      "options": [
-      "relies on genetic data",
-      "uses ratios from temperate forests",
-      "assumes taxonomic effort has been spread evenly, which is not the case",
-      "ignores plants entirely"
+      "relies on genetic data whose species thresholds are a matter of convention",
+      "uses ratios measured in temperate forests that may not hold in the tropics",
+      "assumes taxonomic effort has been spread evenly, which it has not",
+      "ignores plants entirely and counts only the insects that have been described"
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -2125,10 +2125,10 @@
      "set": "m4-rc3",
      "type": "mcq",
      "options": [
-      "the ratio of insects to plants in tropical forests",
-      "the number of taxonomists working on large animals",
+      "the ratio of insects to plants measured in tropical forest canopies",
+      "the number of taxonomists working on large or attractive animals",
       "the threshold of genetic difference chosen to separate microbial species",
-      "the rate of extinction in deep-sea sediments"
+      "the rate at which undescribed species go extinct in deep-sea sediments"
      ],
      "answer": 2,
      "pack": "mock-4",
@@ -2145,10 +2145,10 @@
      "set": "m4-rc3",
      "type": "mcq",
      "options": [
-      "the question of species numbers divides into sub-questions with different degrees of uncertainty, which a single figure obscures",
-      "the number of species can never be estimated",
-      "microbial species should not be counted at all",
-      "estimates for animals and plants are as uncertain as those for microbes"
+      "the question splits into sub-questions with differing uncertainty, which a single figure obscures",
+      "the number of species can never be estimated, since every method rests on unprovable assumptions",
+      "microbial species should not be counted at all, because no definition of species applies to them",
+      "estimates for animals and plants are just as uncertain as those for microbes, whatever method is used"
      ],
      "answer": 0,
      "pack": "mock-4",
@@ -2165,10 +2165,10 @@
      "set": "m4-rc4",
      "type": "mcq",
      "options": [
-      "waiting rooms should be abolished",
-      "clinics are the worst-designed public buildings",
-      "shorter waits are always more important than better information",
-      "the design of waiting rooms significantly affects how people experience a service and deserves more attention"
+      "waiting rooms should be abolished and replaced by systems that message visitors when it is their turn",
+      "clinics are the worst-designed public buildings because their budgets go to consulting rooms",
+      "shorter waits always matter more than better information about how long the wait will be",
+      "waiting-room design strongly affects how people experience a service and deserves more attention"
      ],
      "answer": 3,
      "pack": "mock-4",
@@ -2185,9 +2185,9 @@
      "set": "m4-rc4",
      "type": "mcq",
      "options": [
-      "The quality of the consultation",
-      "The number of seats available",
-      "The friendliness of the staff",
+      "The quality of the consultation that follows",
+      "The number of seats available in the room",
+      "The friendliness of the staff at the counter",
       "Uncertainty about how long the wait will be"
      ],
      "answer": 3,
@@ -2205,10 +2205,10 @@
      "set": "m4-rc4",
      "type": "mcq",
      "options": [
-      "thinks waiting areas have no effect on behaviour",
-      "is certain that bad design causes hostility",
-      "believes staff exaggerate such reports",
-      "recognises that the observed association may not reflect a causal effect of design"
+      "thinks the design of waiting areas has no effect at all on how visitors behave",
+      "is certain that bad design causes the hostility that staff report",
+      "believes staff exaggerate such reports to justify a costly redesign",
+      "recognises that the association may not reflect a causal effect of design"
      ],
      "answer": 3,
      "pack": "mock-4",
@@ -2225,10 +2225,10 @@
      "set": "m4-rc4",
      "type": "mcq",
      "options": [
-      "concede that waiting-room improvements are merely cosmetic",
-      "summarise the research on clinic satisfaction",
-      "recommend that institutions spend less on services",
-      "anticipate the objection that such improvements are trivial and respond that they form part of the service itself"
+      "concede that waiting-room improvements are merely cosmetic, though cheap enough to be worth making",
+      "summarise the research on clinic satisfaction, including the effect of uncertainty on how patients rate visits",
+      "recommend that institutions spend less on services and more on the rooms where people wait",
+      "anticipate the objection that such improvements are trivial and answer that they are part of the service"
      ],
      "answer": 3,
      "pack": "mock-4",
@@ -2377,10 +2377,10 @@
      "set": "m5-rc1",
      "type": "mcq",
      "options": [
-      "showing how a famous example of lock-in rested on weak evidence and spread because it suited a theory",
-      "proving that markets never lock in inferior technologies",
-      "explaining the mechanical history of the typewriter",
-      "arguing that the rival keyboard layout was superior"
+      "showing how a famous lock-in example rested on weak evidence and spread because it suited a theory",
+      "proving that markets never lock in inferior technologies, however high the costs of switching may be",
+      "explaining the mechanical history of the typewriter and why its keys were arranged as they are",
+      "arguing that the rival keyboard layout was superior but lost through historical accident"
      ],
      "answer": 0,
      "pack": "mock-5",
@@ -2397,10 +2397,10 @@
      "set": "m5-rc1",
      "type": "mcq",
      "options": [
-      "training had no effect on speed",
-      "the standard layout was much faster",
+      "training had no effect on how fast typists worked",
+      "the standard layout was much faster for most typists",
       "there was little difference in speed between them",
-      "the rival layout was much faster"
+      "the rival layout was much faster, as its inventor said"
      ],
      "answer": 2,
      "pack": "mock-5",
@@ -2417,10 +2417,10 @@
      "set": "m5-rc1",
      "type": "mcq",
      "options": [
-      "it gave a teachable concrete case for a theoretical possibility economists wanted to discuss",
-      "the inventor of the rival layout promoted it in textbooks",
-      "employers insisted that it be taught",
-      "its evidence was unusually strong"
+      "it gave a teachable concrete case of a possibility economists wanted to discuss",
+      "the inventor of the rival layout promoted it in textbooks and in his own studies",
+      "employers insisted that it be taught to typists trained on the standard layout",
+      "its evidence was unusually strong, resting on several large comparative studies"
      ],
      "answer": 0,
      "pack": "mock-5",
@@ -2437,10 +2437,10 @@
      "set": "m5-rc1",
      "type": "mcq",
      "options": [
-      "A company changes its software standard at great cost.",
-      "A theory is abandoned after a single experiment contradicts it.",
-      "A new keyboard layout is adopted by a large employer.",
-      "A widely cited study of a medical treatment is later found to rest on a small, flawed sample, but it had been repeated in textbooks because it neatly illustrated a popular hypothesis."
+      "A company abandons its long-standing software standard at great cost, even though its staff were all trained on the old one.",
+      "A popular theory is abandoned after a single carefully designed experiment contradicts its central prediction.",
+      "A new keyboard layout is adopted by a large employer, which then retrains all its typists to use it at its own expense.",
+      "A much-cited medical study proves to rest on a small, flawed sample; textbooks had repeated it because it neatly fit a popular hypothesis."
      ],
      "answer": 3,
      "pack": "mock-5",
@@ -2457,10 +2457,10 @@
      "set": "m5-rc2",
      "type": "mcq",
      "options": [
-      "aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures",
-      "aviation's approach to failure is overrated",
-      "hospitals should adopt aviation's reporting systems unchanged",
-      "pilots are more careful than doctors"
+      "aviation's success rests on features other fields lack, so they should borrow its principle, not its procedures",
+      "aviation's approach to failure is overrated, since its record owes more to luck than to learning",
+      "hospitals should adopt aviation's reporting systems unchanged, as anaesthesia did with such marked success",
+      "pilots are more careful than doctors because they personally share the risks of every error"
      ],
      "answer": 0,
      "pack": "mock-5",
@@ -2497,10 +2497,10 @@
      "set": "m5-rc2",
      "type": "mcq",
      "options": [
-      "make professionals bear more risk",
-      "be more effective than aviation's system",
+      "make professionals bear more personal risk when their reported errors come to light",
+      "be more effective than aviation's system, since each case teaches something new",
       "struggle to turn individual lessons into improvements that apply broadly",
-      "produce no reports at all"
+      "produce no reports at all, because professionals fear that they will be blamed"
      ],
      "answer": 2,
      "pack": "mock-5",
@@ -2517,10 +2517,10 @@
      "set": "m5-rc2",
      "type": "mcq",
      "options": [
-      "dishonest",
+      "dishonest, deliberately hiding facts that would weaken their case",
       "inclined to overlook the conditions that make aviation's approach work",
-      "uninterested in safety",
-      "experts in aviation history"
+      "uninterested in safety and more concerned with cutting costs",
+      "experts in aviation history who assume others know its details"
      ],
      "answer": 1,
      "pack": "mock-5",
@@ -2557,10 +2557,10 @@
      "set": "m5-rc3",
      "type": "mcq",
      "options": [
-      "the change in song is always genetic",
-      "at least some of the change reflects flexible behaviour rather than inherited traits",
-      "females cannot hear low songs in cities",
-      "traffic noise damages birds' hearing"
+      "the change in song is always genetic, passed from parents to young over many generations",
+      "at least some of the change is flexible behaviour rather than an inherited trait",
+      "females in cities cannot hear low songs over the rumble of traffic at all",
+      "traffic noise damages birds' hearing, so they must sing at a higher pitch"
      ],
      "answer": 1,
      "pack": "mock-5",
@@ -2597,10 +2597,10 @@
      "set": "m5-rc3",
      "type": "mcq",
      "options": [
-      "Rural birds sing better than urban birds.",
-      "Urban birds have successfully adapted to noise with no cost.",
-      "Changes in urban birdsong reflect a compromise among competing pressures, which a single explanation can obscure.",
-      "The masking explanation is completely wrong."
+      "Rural birds sing better than urban birds, whose songs have been degraded by traffic noise.",
+      "Urban birds have successfully adapted to noise, shifting pitch and timing at no real cost.",
+      "Urban song reflects a compromise among competing pressures, which a single explanation can obscure.",
+      "The masking explanation is completely wrong, since higher notes do not carry as far as low ones."
      ],
      "answer": 2,
      "pack": "mock-5",
@@ -2617,9 +2617,9 @@
      "set": "m5-rc4",
      "type": "mcq",
      "options": [
-      "the history of forgery",
-      "why handwritten signatures are legally superior",
-      "the design of online advertisements",
+      "the history of forgery and the techniques used to copy handwritten names",
+      "why handwritten signatures are legally superior to clicks, typed names and ticked boxes",
+      "the design of online advertisements and the clicks that dismiss them",
       "the cautionary function of signing and whether digital agreements can recover it"
      ],
      "answer": 3,
@@ -2637,10 +2637,10 @@
      "set": "m5-rc4",
      "type": "mcq",
      "options": [
-      "requirements that slow people down so that they notice they are committing to something",
-      "the practice of reading documents aloud",
-      "the storage of signed documents",
-      "the legal penalty for forging a signature"
+      "requirements that slow people down so they notice they are committing to something",
+      "the practice of reading documents aloud before witnesses so that all parties agree",
+      "the safe storage of signed documents so that they can be produced in later disputes",
+      "the legal penalty for forging a signature, which deters people from signing rashly"
      ],
      "answer": 0,
      "pack": "mock-5",
@@ -2677,10 +2677,10 @@
      "set": "m5-rc4",
      "type": "mcq",
      "options": [
-      "argue that advertisements should be banned",
-      "show that users never read terms of service",
-      "prove that digital agreements are legally invalid",
-      "illustrate how digital consent lacks any marker distinguishing a consequential act from a trivial one"
+      "argue that advertisements should be banned from screens where users accept terms",
+      "show that users never read the terms of service they accept dozens of times a week",
+      "prove that digital agreements are legally invalid, because a click is not a signature in law",
+      "illustrate how digital consent has no marker separating a consequential act from a trivial one"
      ],
      "answer": 3,
      "pack": "mock-5",

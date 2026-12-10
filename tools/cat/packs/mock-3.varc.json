@@ -13,10 +13,10 @@
    "set": "m3-rc1",
    "type": "mcq",
    "options": [
-    "public services should be run exactly like markets",
-    "parents are unable to judge the quality of schools",
+    "public services should be run exactly like markets, with providers competing for users",
+    "parents are unable to judge the quality of schools, so school choice cannot work",
     "the benefits of choice depend on conditions that reforms often fail to secure",
-    "choice in public services always harms the poor"
+    "choice in public services always harms the poor, whatever the details of the scheme"
    ],
    "answer": 2
   },
@@ -51,10 +51,10 @@
    "set": "m3-rc1",
    "type": "mcq",
    "options": [
-    "fail only because parents cannot judge school quality",
-    "satisfy all three conditions for choice to work",
-    "risk sorting pupils by circumstance even if providers are rewarded for attracting them",
-    "be preferable to having no choice at all in every case"
+    "fail only because parents cannot judge school quality until years have passed",
+    "satisfy all three conditions for choice to work, since funding follows the pupils",
+    "risk sorting pupils by circumstance even if providers gain from attracting them",
+    "be preferable to having no choice at all, whatever the effect on families without cars"
    ],
    "answer": 2
   },
@@ -70,10 +70,10 @@
    "set": "m3-rc1",
    "type": "mcq",
    "options": [
-    "show that abandoned providers always improve",
-    "suggest that choice should be limited to wealthy families",
-    "introduce an entirely new argument against choice",
-    "point out a distributional cost that can arise when choice is introduced without its supporting conditions"
+    "show that abandoned providers always improve once the pressure of competition is removed",
+    "suggest that choice should be limited to wealthy families, who are best equipped to use it",
+    "introduce an entirely new argument against choice that the passage has not yet raised",
+    "point out a distributional cost of introducing choice without its supporting conditions"
    ],
    "answer": 3
   },
@@ -89,10 +89,10 @@
    "set": "m3-rc2",
    "type": "mcq",
    "options": [
-    "determine the season in which gametes mature",
+    "determine the season in which colonies mature their gametes",
     "narrow the spawning window to a few nights within the season",
-    "allow colonies to see one another",
-    "set the hour of release after sunset"
+    "allow colonies to see one another and release gametes together",
+    "set the precise hour of release after the onset of darkness"
    ],
    "answer": 1
   },
@@ -108,10 +108,10 @@
    "set": "m3-rc2",
    "type": "mcq",
    "options": [
-    "fertilisation success depends on the presence of gametes from other colonies at the same time",
-    "corals can self-fertilise if necessary",
-    "the eggs released on the wrong night are biologically defective",
-    "artificial light destroys coral gametes"
+    "fertilisation depends on gametes from other colonies being present at the same time",
+    "corals can self-fertilise if necessary, so a lone release still produces some larvae",
+    "the eggs released on the wrong night are biologically defective and cannot be fertilised",
+    "artificial light near coasts destroys coral gametes before they can be fertilised"
    ],
    "answer": 0
   },
@@ -127,10 +127,10 @@
    "set": "m3-rc2",
    "type": "mcq",
    "options": [
-    "corals will stop responding to darkness",
-    "all coral species spawn on the same night",
-    "the lunar cycle will itself change as oceans warm",
-    "maturation timing and the lunar cue may shift relative to each other because only one responds to temperature"
+    "corals will stop responding to the darkness cue as the water around them warms",
+    "all coral species on a reef spawn on the same night, so any shift affects the whole reef at once",
+    "the lunar cycle will itself change as oceans warm, moving the spawning window",
+    "maturation timing and the lunar cue may drift apart because only one responds to temperature"
    ],
    "answer": 3
   },
@@ -165,10 +165,10 @@
    "set": "m3-rc3",
    "type": "mcq",
    "options": [
-    "should be abolished in the digital age",
-    "exist mainly because evidence becomes unreliable over time",
-    "are unique to modern legal systems",
-    "serve a forward-looking purpose of allowing people to rely on settled matters and rebuild their lives"
+    "should be abolished in the digital age, since permanent records make them pointless",
+    "exist mainly because evidence becomes unreliable over time, as memories fade and witnesses die",
+    "are unique to modern legal systems, having arisen only with the bankruptcy laws",
+    "serve a forward-looking purpose, letting people rely on settled matters and rebuild their lives"
    ],
    "answer": 3
   },
@@ -184,10 +184,10 @@
    "set": "m3-rc3",
    "type": "mcq",
    "options": [
-    "prove that evidence decay is irrelevant to the law",
-    "argue that limitation periods should be lengthened",
+    "prove that the decay of evidence is entirely irrelevant to the law's rules",
+    "argue that limitation periods should be lengthened for document-based claims",
     "show that evidence decay cannot be the whole rationale for limitation periods",
-    "criticise legal systems for inconsistency"
+    "criticise legal systems for applying limitation rules inconsistently"
    ],
    "answer": 2
   },
@@ -222,10 +222,10 @@
    "set": "m3-rc3",
    "type": "mcq",
    "options": [
-    "A debtor is discharged from bankruptcy and starts a new business.",
-    "A company destroys its old financial records after ten years.",
-    "A man whose minor conviction was legally expunged keeps losing job offers because employers find old news reports about it online.",
-    "A court refuses to hear a claim filed after the limitation period expired."
+    "A debtor is discharged from bankruptcy and uses the fresh start to open a new business in the same town.",
+    "A company destroys its old financial records after ten years, as the law permits, to save storage costs.",
+    "A man's minor conviction is legally expunged, yet he loses job offers when employers find old news of it online.",
+    "A court refuses to hear a claim filed after the limitation period expired, though the documents survive."
    ],
    "answer": 2
   },
@@ -242,9 +242,9 @@
    "type": "mcq",
    "options": [
     "such services are planned by reference to mapped streets and registered addresses",
-    "authorities lack the funds to provide services anywhere",
-    "residents refuse to cooperate with authorities",
-    "informal settlements are always located on dangerous land"
+    "authorities lack the funds to extend water, drainage or schools to any new area",
+    "residents refuse to cooperate with the surveys that authorities try to carry out",
+    "informal settlements are always located on dangerous land that cannot be serviced"
    ],
    "answer": 0
   },
@@ -279,9 +279,9 @@
    "set": "m3-rc4",
    "type": "mcq",
    "options": [
-    "prove that authorities always intend to evict residents",
-    "argue that mapping projects should stop",
-    "show that maps are usually inaccurate",
+    "prove that authorities always intend to evict residents once a settlement is mapped",
+    "argue that mapping projects should stop because their risks outweigh any benefit",
+    "show that community maps are usually too inaccurate to guide any later clearance",
     "illustrate how the same information can be used against the people it describes"
    ],
    "answer": 3

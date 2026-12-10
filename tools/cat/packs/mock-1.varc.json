@@ -32,10 +32,10 @@
    "set": "m1-rc1",
    "type": "mcq",
    "options": [
-    "Because economists have shown that prices would be set too high",
-    "Because such goods cannot be produced in larger quantities",
-    "Because waiting charges everyone in a currency that is distributed roughly equally",
-    "Because people who need such goods most have the most free time"
+    "Because economists have shown that any price for them would be set far too high",
+    "Because such goods cannot be produced in larger quantities, whatever is charged",
+    "Because waiting charges everyone in a currency held in roughly equal amounts",
+    "Because those who need such goods most also tend to have the most free time"
    ],
    "answer": 2
   },
@@ -89,10 +89,10 @@
    "set": "m1-rc2",
    "type": "mcq",
    "options": [
-    "such seed is adapted to climatic conditions that will not persist over the tree's life",
-    "local populations grow more slowly than southern ones",
-    "local seed is often contaminated with fungi and insects",
-    "climate models are unreliable about local conditions"
+    "such seed is adapted to conditions that will not last over the tree's life",
+    "local populations grow more slowly than southern ones and so yield less timber",
+    "local seed is often contaminated with fungi and insects from neighbouring stands",
+    "climate models are unreliable about rainfall, frost and drought at local scale"
    ],
    "answer": 0
   },
@@ -108,10 +108,10 @@
    "set": "m1-rc2",
    "type": "mcq",
    "options": [
-    "diversity in plantings increases expected growth",
-    "the reply is unsound and should be rejected",
-    "the reply concedes that the precise best match of tree to site cannot be known in advance",
-    "mixed plantings are a form of deception by foresters"
+    "diversity in plantings raises expected growth as well as lowering the risk of loss",
+    "the reply is unsound and should be rejected in favour of planting local seed",
+    "the reply concedes that the best tree for each site cannot be known in advance",
+    "mixed plantings are a way for foresters to disguise their real aims from the public"
    ],
    "answer": 2
   },
@@ -127,10 +127,10 @@
    "set": "m1-rc2",
    "type": "mcq",
    "options": [
-    "A problem is stated, a solution proposed, objections raised, a reply assessed, and one objection judged more serious",
-    "Two historical periods are compared to predict a future trend",
-    "A theory is introduced and then refuted by experimental evidence",
-    "A policy is described and its benefits are listed in order of importance"
+    "A problem and a proposed solution, two objections, a reply assessed, one objection judged graver",
+    "Two historical periods of forest migration are compared in order to predict a future trend",
+    "A theory is introduced, tested against field evidence and finally refuted by the results",
+    "A policy is described and its benefits are then listed one by one in descending order of importance"
    ],
    "answer": 0
   },
@@ -165,10 +165,10 @@
    "set": "m1-rc3",
    "type": "mcq",
    "options": [
-    "restorers should never clean old paintings",
-    "patina should always be preserved because it is historically truthful",
-    "the instruments used in restoration are unreliable",
-    "restoration involves interpretive choices and should be presented as argument rather than revelation"
+    "restorers should never clean old paintings, since every cleaning destroys irreplaceable evidence",
+    "patina should always be preserved because it is the only historically truthful surface of a work",
+    "the instruments used in restoration are unreliable, so cleaning decisions rest on guesswork alone",
+    "restoration involves interpretive choices and should be presented as argument, not revelation"
    ],
    "answer": 3
   },
@@ -184,10 +184,10 @@
    "set": "m1-rc3",
    "type": "mcq",
    "options": [
-    "it proves the artist added glazes late",
-    "restorers usually ignore such layers",
+    "it proves that the artist added glazes late in the painting's completion",
+    "restorers usually ignore such layers because analysis cannot detect them",
     "technical analysis can identify what it is made of but not why it was applied",
-    "it is always a later varnish and can safely be removed"
+    "it is always a later varnish and can therefore be safely removed by restorers"
    ],
    "answer": 2
   },
@@ -203,10 +203,10 @@
    "set": "m1-rc3",
    "type": "mcq",
    "options": [
-    "patina may itself distort the work, so preserving it is also a choice with consequences",
-    "patina makes ceilings too dark for modern visitors",
-    "patina is impossible to measure",
-    "patina has no historical value"
+    "patina may itself distort the work, so keeping it is also a consequential choice",
+    "patina makes old ceilings too dark for modern visitors to appreciate the figures",
+    "patina is impossible to measure, so no restorer can say how much of it exists",
+    "patina has no historical value, since it records only soot and candle smoke"
    ],
    "answer": 0
   },
@@ -298,10 +298,10 @@
    "set": "m1-rc4",
    "type": "mcq",
    "options": [
-    "reassessing the past because one's questions or commitments have changed is a normal feature of reasoned judgement",
-    "personal histories should be written by professional historians",
-    "historians are as unreliable as individuals in judging the past",
-    "the facts of the past are constantly changing"
+    "reassessing the past when one's commitments change is a normal part of reasoned judgement",
+    "personal histories are best written by professional historians, who judge the past more carefully",
+    "historians are as unreliable as individuals when judging the past, since both follow their moods",
+    "the facts of the past themselves keep changing as later generations come to care about new questions"
    ],
    "answer": 0
   },

@@ -13,10 +13,10 @@
    "set": "m5-rc1",
    "type": "mcq",
    "options": [
-    "showing how a famous example of lock-in rested on weak evidence and spread because it suited a theory",
-    "proving that markets never lock in inferior technologies",
-    "explaining the mechanical history of the typewriter",
-    "arguing that the rival keyboard layout was superior"
+    "showing how a famous lock-in example rested on weak evidence and spread because it suited a theory",
+    "proving that markets never lock in inferior technologies, however high the costs of switching may be",
+    "explaining the mechanical history of the typewriter and why its keys were arranged as they are",
+    "arguing that the rival keyboard layout was superior but lost through historical accident"
    ],
    "answer": 0
   },
@@ -32,10 +32,10 @@
    "set": "m5-rc1",
    "type": "mcq",
    "options": [
-    "training had no effect on speed",
-    "the standard layout was much faster",
+    "training had no effect on how fast typists worked",
+    "the standard layout was much faster for most typists",
     "there was little difference in speed between them",
-    "the rival layout was much faster"
+    "the rival layout was much faster, as its inventor said"
    ],
    "answer": 2
   },
@@ -51,10 +51,10 @@
    "set": "m5-rc1",
    "type": "mcq",
    "options": [
-    "it gave a teachable concrete case for a theoretical possibility economists wanted to discuss",
-    "the inventor of the rival layout promoted it in textbooks",
-    "employers insisted that it be taught",
-    "its evidence was unusually strong"
+    "it gave a teachable concrete case of a possibility economists wanted to discuss",
+    "the inventor of the rival layout promoted it in textbooks and in his own studies",
+    "employers insisted that it be taught to typists trained on the standard layout",
+    "its evidence was unusually strong, resting on several large comparative studies"
    ],
    "answer": 0
   },
@@ -70,10 +70,10 @@
    "set": "m5-rc1",
    "type": "mcq",
    "options": [
-    "A company changes its software standard at great cost.",
-    "A theory is abandoned after a single experiment contradicts it.",
-    "A new keyboard layout is adopted by a large employer.",
-    "A widely cited study of a medical treatment is later found to rest on a small, flawed sample, but it had been repeated in textbooks because it neatly illustrated a popular hypothesis."
+    "A company abandons its long-standing software standard at great cost, even though its staff were all trained on the old one.",
+    "A popular theory is abandoned after a single carefully designed experiment contradicts its central prediction.",
+    "A new keyboard layout is adopted by a large employer, which then retrains all its typists to use it at its own expense.",
+    "A much-cited medical study proves to rest on a small, flawed sample; textbooks had repeated it because it neatly fit a popular hypothesis."
    ],
    "answer": 3
   },
@@ -89,10 +89,10 @@
    "set": "m5-rc2",
    "type": "mcq",
    "options": [
-    "aviation's success depends on features other fields often lack, so they should borrow its principle rather than its procedures",
-    "aviation's approach to failure is overrated",
-    "hospitals should adopt aviation's reporting systems unchanged",
-    "pilots are more careful than doctors"
+    "aviation's success rests on features other fields lack, so they should borrow its principle, not its procedures",
+    "aviation's approach to failure is overrated, since its record owes more to luck than to learning",
+    "hospitals should adopt aviation's reporting systems unchanged, as anaesthesia did with such marked success",
+    "pilots are more careful than doctors because they personally share the risks of every error"
    ],
    "answer": 0
   },
@@ -127,10 +127,10 @@
    "set": "m5-rc2",
    "type": "mcq",
    "options": [
-    "make professionals bear more risk",
-    "be more effective than aviation's system",
+    "make professionals bear more personal risk when their reported errors come to light",
+    "be more effective than aviation's system, since each case teaches something new",
     "struggle to turn individual lessons into improvements that apply broadly",
-    "produce no reports at all"
+    "produce no reports at all, because professionals fear that they will be blamed"
    ],
    "answer": 2
   },
@@ -146,10 +146,10 @@
    "set": "m5-rc2",
    "type": "mcq",
    "options": [
-    "dishonest",
+    "dishonest, deliberately hiding facts that would weaken their case",
     "inclined to overlook the conditions that make aviation's approach work",
-    "uninterested in safety",
-    "experts in aviation history"
+    "uninterested in safety and more concerned with cutting costs",
+    "experts in aviation history who assume others know its details"
    ],
    "answer": 1
   },
@@ -184,10 +184,10 @@
    "set": "m5-rc3",
    "type": "mcq",
    "options": [
-    "the change in song is always genetic",
-    "at least some of the change reflects flexible behaviour rather than inherited traits",
-    "females cannot hear low songs in cities",
-    "traffic noise damages birds' hearing"
+    "the change in song is always genetic, passed from parents to young over many generations",
+    "at least some of the change is flexible behaviour rather than an inherited trait",
+    "females in cities cannot hear low songs over the rumble of traffic at all",
+    "traffic noise damages birds' hearing, so they must sing at a higher pitch"
    ],
    "answer": 1
   },
@@ -222,10 +222,10 @@
    "set": "m5-rc3",
    "type": "mcq",
    "options": [
-    "Rural birds sing better than urban birds.",
-    "Urban birds have successfully adapted to noise with no cost.",
-    "Changes in urban birdsong reflect a compromise among competing pressures, which a single explanation can obscure.",
-    "The masking explanation is completely wrong."
+    "Rural birds sing better than urban birds, whose songs have been degraded by traffic noise.",
+    "Urban birds have successfully adapted to noise, shifting pitch and timing at no real cost.",
+    "Urban song reflects a compromise among competing pressures, which a single explanation can obscure.",
+    "The masking explanation is completely wrong, since higher notes do not carry as far as low ones."
    ],
    "answer": 2
   },
@@ -241,9 +241,9 @@
    "set": "m5-rc4",
    "type": "mcq",
    "options": [
-    "the history of forgery",
-    "why handwritten signatures are legally superior",
-    "the design of online advertisements",
+    "the history of forgery and the techniques used to copy handwritten names",
+    "why handwritten signatures are legally superior to clicks, typed names and ticked boxes",
+    "the design of online advertisements and the clicks that dismiss them",
     "the cautionary function of signing and whether digital agreements can recover it"
    ],
    "answer": 3
@@ -260,10 +260,10 @@
    "set": "m5-rc4",
    "type": "mcq",
    "options": [
-    "requirements that slow people down so that they notice they are committing to something",
-    "the practice of reading documents aloud",
-    "the storage of signed documents",
-    "the legal penalty for forging a signature"
+    "requirements that slow people down so they notice they are committing to something",
+    "the practice of reading documents aloud before witnesses so that all parties agree",
+    "the safe storage of signed documents so that they can be produced in later disputes",
+    "the legal penalty for forging a signature, which deters people from signing rashly"
    ],
    "answer": 0
   },
@@ -298,10 +298,10 @@
    "set": "m5-rc4",
    "type": "mcq",
    "options": [
-    "argue that advertisements should be banned",
-    "show that users never read terms of service",
-    "prove that digital agreements are legally invalid",
-    "illustrate how digital consent lacks any marker distinguishing a consequential act from a trivial one"
+    "argue that advertisements should be banned from screens where users accept terms",
+    "show that users never read the terms of service they accept dozens of times a week",
+    "prove that digital agreements are legally invalid, because a click is not a signature in law",
+    "illustrate how digital consent has no marker separating a consequential act from a trivial one"
    ],
    "answer": 3
   },

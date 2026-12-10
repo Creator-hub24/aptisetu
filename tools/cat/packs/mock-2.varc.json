@@ -32,10 +32,10 @@
    "set": "m2-rc1",
    "type": "mcq",
    "options": [
-    "the museum would lose insurance coverage on its collection",
-    "the object legally belongs to the state and its removal requires legislative action",
-    "more than one community claims the object",
-    "the object's ownership records are incomplete"
+    "the museum would lose insurance coverage on its collection if the object were removed",
+    "the object belongs to the state and only the legislature can authorise its removal",
+    "more than one community claims the object, and the curator cannot choose between them",
+    "the object's ownership records are incomplete, so the curator cannot prove its origin"
    ],
    "answer": 1
   },
@@ -51,10 +51,10 @@
    "set": "m2-rc1",
    "type": "mcq",
    "options": [
-    "Many claims are made by more than one community.",
-    "Research into an object's provenance often takes several years.",
-    "Most national museums keep acquisition records only for insurance purposes.",
-    "In several countries, museum directors can deaccession objects on their own authority but routinely decline to."
+    "Many claims are made by more than one community, each with a plausible connection to the object.",
+    "Research into an object's provenance often takes several years and frequently ends without a firm answer.",
+    "Most national museums kept acquisition records only for insurance and display, not for provenance.",
+    "In several countries, directors can deaccession objects on their own authority but routinely decline to."
    ],
    "answer": 3
   },
@@ -70,9 +70,9 @@
    "set": "m2-rc1",
    "type": "mcq",
    "options": [
-    "wholly supportive of their methods",
-    "indifferent to the outcome of the debate",
-    "dismissive, regarding their demands as unjustified",
+    "wholly supportive of their methods and of the pressure they put on curators",
+    "indifferent to the outcome, interested only in describing the legal position",
+    "dismissive, regarding their demands for the return of objects as unjustified",
     "sympathetic to their goal but critical of how they frame and target the issue"
    ],
    "answer": 3
@@ -89,9 +89,9 @@
    "set": "m2-rc2",
    "type": "mcq",
    "options": [
-    "recharge schemes replace the water being withdrawn",
-    "officials restrict pumping during the first years",
-    "rainfall typically increases when pumping begins",
+    "recharge schemes replace the water being withdrawn in the early years",
+    "officials restrict pumping during the first years until levels are known",
+    "rainfall typically increases in the years just after pumping begins",
     "the aquifer is initially drawing on water stored over a long period"
    ],
    "answer": 3
@@ -108,10 +108,10 @@
    "set": "m2-rc2",
    "type": "mcq",
    "options": [
-    "guarantees that aquifers will not be depleted",
-    "gives individual users a reason to conserve that serves their own long-term interest",
-    "removes the need for hydrologists' estimates",
-    "allows elected officials to avoid unpopular decisions"
+    "guarantees that aquifers will not be depleted, whatever the level of use",
+    "gives users a reason to conserve that serves their own long-term interest",
+    "removes the need for hydrologists' uncertain estimates of how long the aquifer will last",
+    "allows elected officials to avoid taking unpopular decisions on pumping"
    ],
    "answer": 1
   },
@@ -127,10 +127,10 @@
    "set": "m2-rc2",
    "type": "mcq",
    "options": [
-    "recommend that elected officials be replaced by hydrologists",
-    "show that the time lag also undermines efforts at recovery, not only the detection of overuse",
-    "argue that recharge schemes are ineffective",
-    "introduce a new cause of well failure"
+    "recommend that elected officials hand control of aquifers to hydrologists, who can wait for results",
+    "show that the time lag undermines recovery efforts too, not only the detection of overuse",
+    "argue that recharge schemes are ineffective because they never raise the water table",
+    "introduce a new cause of well failure, namely irregular rainfall over the hillsides"
    ],
    "answer": 1
   },
@@ -146,10 +146,10 @@
    "set": "m2-rc2",
    "type": "mcq",
    "options": [
-    "It is the main reason aquifers are overused, and better data would solve the problem.",
-    "In practice it is used to justify continued extraction, so the deeper deficit is institutional rather than informational.",
-    "It is unavoidable and therefore no policy response is possible.",
-    "It makes projections worthless and they should be abandoned."
+    "It is the main reason aquifers are overused, and better data would largely solve the problem of depletion.",
+    "In practice it justifies continued extraction; the deeper deficit is institutional, not informational.",
+    "It is unavoidable, and therefore no policy response to the risk of depletion is really possible.",
+    "It makes hydrological projections worthless, so they should be abandoned in favour of simple rules."
    ],
    "answer": 1
   },
@@ -165,10 +165,10 @@
    "set": "m2-rc3",
    "type": "mcq",
    "options": [
-    "the real challenge of translation lies in conveying associations and texture, not in finding equivalents for supposedly untranslatable concepts",
-    "translators should avoid words with strong associations",
-    "lists of untranslatable words are deliberately misleading",
-    "untranslatable words prove that speakers of different languages think differently"
+    "the real difficulty lies in carrying over associations and texture, not in rendering 'untranslatable' concepts",
+    "translators should avoid words with strong associations, choosing plain equivalents so that sense is kept",
+    "lists of untranslatable words are deliberately misleading, designed to exaggerate differences between cultures",
+    "untranslatable words prove that speakers of different languages think differently about the world"
    ],
    "answer": 0
   },
@@ -203,10 +203,10 @@
    "set": "m2-rc3",
    "type": "mcq",
    "options": [
-    "bureaucratic language is harder to translate than poetry",
+    "bureaucratic language is harder to translate than poetry, which travels well",
     "problems of tone and association affect even common words, not only exotic ones",
-    "some languages have no word for home",
-    "tender words cannot be translated accurately"
+    "some languages have no word for home and must borrow one from their neighbours",
+    "tender words cannot be translated accurately into languages that lack them"
    ],
    "answer": 1
   },
@@ -222,10 +222,10 @@
    "set": "m2-rc3",
    "type": "mcq",
    "options": [
-    "Two dictionaries give different definitions for the same word.",
-    "A reader cannot understand a foreign term until it is explained in a footnote.",
-    "A language invents a new word for a newly discovered substance.",
-    "A novel's translation conveys every event and statement correctly, yet readers of the original find its humour and formality strangely altered."
+    "Two dictionaries give different definitions for the same word, so translators cannot agree on its meaning.",
+    "A reader cannot understand a foreign term in a translated novel until it is explained in a footnote at the back.",
+    "A language invents a new word for a newly discovered substance, which other languages then borrow.",
+    "A translated novel gets every event and statement right, yet readers of the original find its humour and formality altered."
    ],
    "answer": 3
   },
@@ -241,10 +241,10 @@
    "set": "m2-rc4",
    "type": "mcq",
    "options": [
-    "Researchers deliberately exploit flaws in public test sets.",
-    "Benchmarks should be abolished because they encourage cheating.",
-    "Fields without benchmarks make faster progress.",
-    "Benchmarks are useful but tend to become targets in themselves, so gains on them need independent corroboration."
+    "Researchers deliberately exploit flaws in public test sets in order to publish higher scores than rivals.",
+    "Benchmarks should be abolished because they encourage cheating and narrow what the whole field pays attention to.",
+    "Fields without benchmarks make faster progress, because each group can evaluate methods on its own data.",
+    "Benchmarks are useful but tend to become goals in themselves, so gains on them need corroboration elsewhere."
    ],
    "answer": 3
   },
@@ -260,10 +260,10 @@
    "set": "m2-rc4",
    "type": "mcq",
    "options": [
-    "the collective search adapts methods to regularities specific to the fixed test",
-    "benchmarks are replaced too often to be reliable",
-    "researchers falsify their results",
-    "newer benchmarks are always easier than older ones"
+    "the collective search tunes methods to quirks specific to the fixed test",
+    "benchmarks are replaced too often for scores on them to be compared reliably",
+    "researchers falsify their results to win publication in competitive venues",
+    "newer benchmarks are always easier than the older ones they replace"
    ],
    "answer": 0
   },
@@ -279,10 +279,10 @@
    "set": "m2-rc4",
    "type": "mcq",
    "options": [
-    "new benchmarks are always biased in favour of older methods",
-    "the people who build benchmarks are poorly qualified",
-    "replacing benchmarks does not fully escape the influence of the benchmarks replaced",
-    "benchmarks should be designed by outsiders to the field"
+    "new benchmarks are always biased in favour of the older methods they test",
+    "the people who build benchmarks are poorly qualified to judge what is difficult",
+    "replacing benchmarks does not fully escape the influence of the ones replaced",
+    "benchmarks should be designed by outsiders to the field, free of its habits"
    ],
    "answer": 2
   },
@@ -298,10 +298,10 @@
    "set": "m2-rc4",
    "type": "mcq",
    "options": [
-    "data gathered later and by other people is free of all quirks",
-    "benchmarks always overstate progress",
-    "publication incentives will soon change",
-    "the quirks of different evaluation settings are unlikely to coincide with those of the original benchmark"
+    "data gathered later and by other people is free of all quirks and so measures true ability",
+    "benchmarks always overstate progress, so any reported gain should be presumed false until shown otherwise",
+    "publication incentives will soon change to reward slower, corroborated results",
+    "the quirks of other evaluation settings are unlikely to coincide with the original benchmark's"
    ],
    "answer": 3
   },
