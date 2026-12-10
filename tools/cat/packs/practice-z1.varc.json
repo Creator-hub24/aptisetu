@@ -57,9 +57,9 @@
    "set": "z1-rc1",
    "type": "mcq",
    "options": [
-    "Saving money",
-    "Saving storage space",
-    "Reducing waste",
+    "Saving money on rarely used items",
+    "Saving storage space in small flats",
+    "Reducing the waste of unused goods",
     "Creating jobs for volunteers"
    ],
    "answer": 3
@@ -75,10 +75,10 @@
    "set": "z1-rc1",
    "type": "mcq",
    "options": [
-    "They could not find enough donated tools.",
+    "They could not find enough donated tools to stock their shelves.",
     "Borrowers returned items late or damaged, and members drifted away.",
-    "Members preferred to buy their own tools.",
-    "The yearly fee was too high for most families."
+    "Members preferred to buy their own tools rather than borrow them.",
+    "The yearly fee was too high for most of the families in the town."
    ],
    "answer": 1
   },
@@ -93,10 +93,10 @@
    "set": "z1-rc1",
    "type": "mcq",
    "options": [
-    "libraries of things should be built in town squares.",
+    "libraries of things should be built in town squares where everyone can see them.",
     "the libraries give neighbours a reason to meet and get to know each other.",
-    "town squares are no longer useful in modern cities.",
-    "tools were once sold in town squares."
+    "town squares are no longer useful in modern cities and should be replaced.",
+    "tools were once sold in town squares by travelling traders on market days."
    ],
    "answer": 1
   },
@@ -198,10 +198,10 @@
    "set": "z1-rc2",
    "type": "mcq",
    "options": [
-    "By flying in circles inside the hive.",
+    "By flying in quick circles inside the hive to warm the air.",
     "By tensing their flight muscles rapidly without moving their wings.",
-    "By eating more honey than usual.",
-    "By sealing the hive entrance with wax."
+    "By eating more honey than usual so that their bodies burn it.",
+    "By sealing the hive entrance with wax to keep out cold air."
    ],
    "answer": 1
   },
@@ -216,10 +216,10 @@
    "set": "z1-rc2",
    "type": "mcq",
    "options": [
-    "To show that bees build hives from clay.",
-    "To explain that evaporation of water carries heat away, which cools the hive.",
-    "To suggest that beekeepers should wrap hives in cloth.",
-    "To show that bees need water to make honey."
+    "To show that bees build parts of their hives from clay and mud.",
+    "To explain that evaporating water carries heat away and so cools the hive.",
+    "To suggest that beekeepers should wrap hives in damp cloth in summer.",
+    "To show that bees need large amounts of water to make their honey."
    ],
    "answer": 1
   },
@@ -234,10 +234,10 @@
    "set": "z1-rc2",
    "type": "mcq",
    "options": [
-    "One senior bee decides when the colony should heat or cool.",
-    "Individual bees start to fan or shiver at slightly different temperatures, so they join in gradually.",
-    "Bees only respond to temperature at night.",
-    "The hive's wax walls keep the temperature fixed."
+    "One senior bee senses the temperature and decides when the whole colony should heat or cool.",
+    "Bees start to fan or shiver at slightly different temperatures, so they join in gradually.",
+    "Bees only respond to temperature at night, when the hive is quiet and all the workers are home.",
+    "The hive's wax walls keep the temperature fixed, so the bees rarely need to respond at all."
    ],
    "answer": 1
   },
@@ -252,10 +252,10 @@
    "set": "z1-rc2",
    "type": "mcq",
    "options": [
-    "Beekeepers should control hive temperature with heaters and fans.",
+    "Beekeepers should control hive temperature themselves with small heaters and fans.",
     "Good beekeeping supports the colony's own temperature control rather than replacing it.",
-    "Hives should always be opened in the morning.",
-    "Bees cannot survive without beekeepers."
+    "Hives should always be opened in the morning, before the bees begin their work.",
+    "Bees cannot survive hot or cold weather without help from a skilled beekeeper."
    ],
    "answer": 1
   },
@@ -411,10 +411,10 @@
    "set": "z1-rc3",
    "type": "mcq",
    "options": [
-    "how fast students can type.",
+    "how fast students can type compared with how fast teachers speak.",
     "the risk that laptops distract both their users and the students nearby.",
-    "why typed notes are easier to share.",
-    "how teachers should give lectures."
+    "why typed notes are easier to search, share and reorganise later.",
+    "how teachers should give lectures so that students stay attentive."
    ],
    "answer": 1
   },
@@ -516,10 +516,10 @@
    "set": "z1-rc4",
    "type": "mcq",
    "options": [
-    "They allowed shops to raise prices without losing customers.",
-    "They shifted the risk of a poor fit from the buyer to the seller, removing customers' hesitation.",
-    "They reduced the cost of transporting parcels.",
-    "They encouraged shoppers to visit physical stores."
+    "They allowed shops to raise their prices without losing many of their regular customers.",
+    "They shifted the risk of a poor fit from buyer to seller, removing customers' hesitation.",
+    "They reduced the cost of transporting parcels between warehouses and customers' homes.",
+    "They encouraged shoppers to visit physical stores to try on clothes before ordering online."
    ],
    "answer": 1
   },
@@ -552,10 +552,10 @@
    "set": "z1-rc4",
    "type": "mcq",
    "options": [
-    "shops have begun renting rooms in customers' homes.",
-    "customers now use home deliveries to try on clothes they never intended to keep, at the shop's expense.",
-    "customers prefer shopping from bed.",
-    "fitting rooms in stores have become too expensive to run."
+    "shops have begun renting rooms in customers' homes where returned clothes can be stored and sorted.",
+    "customers use home deliveries to try on clothes they never meant to keep, at the shop's expense.",
+    "customers prefer shopping from bed to visiting a store with proper fitting rooms.",
+    "fitting rooms in stores have become too expensive for many retailers to run."
    ],
    "answer": 1
   },
@@ -570,10 +570,10 @@
    "set": "z1-rc4",
    "type": "mcq",
    "options": [
-    "Free returns should be abolished immediately.",
-    "Free returns achieved their purpose, but once customers came to expect them, they became hard to withdraw.",
-    "Customers no longer trust online shopping.",
-    "Retailers made a serious mistake in offering free returns."
+    "Free returns should be abolished immediately because of the lorries and the landfill they cause.",
+    "Free returns achieved their purpose, but once customers expected them, they became hard to withdraw.",
+    "Customers no longer trust online shopping now that many retailers charge a fee for returns.",
+    "Retailers made a serious mistake in offering free returns, which ate the profit from extra sales."
    ],
    "answer": 1
   },
@@ -675,10 +675,10 @@
    "set": "z1-rc5",
    "type": "mcq",
    "options": [
-    "the services of trees are too difficult to measure.",
+    "the services of trees are too difficult to measure with any real precision.",
     "it invites replacing trees with cheaper alternatives that provide the same service.",
-    "it makes tree budgets too large.",
-    "it ignores the cost of planting trees."
+    "it makes tree budgets too large for councils to afford when money is short.",
+    "it ignores the cost of planting trees and of maintaining them for decades."
    ],
    "answer": 1
   },
@@ -693,10 +693,10 @@
    "set": "z1-rc5",
    "type": "mcq",
    "options": [
-    "They are planted in unsuitable soil.",
-    "Maintenance for saplings is cut because their value lies in a future the yearly budget does not see.",
-    "Residents remove them because they block light.",
-    "Storm water damages their roots."
+    "They are planted in unsuitable soil, packed too hard beneath the pavement for their roots to grow.",
+    "Sapling maintenance is cut because their value lies in a future the yearly budget does not see.",
+    "Residents remove them because they block light from the windows of nearby homes.",
+    "Storm water damages their young roots before they can become properly established."
    ],
    "answer": 1
   },
@@ -711,10 +711,10 @@
    "set": "z1-rc5",
    "type": "mcq",
    "options": [
-    "Underground tanks are expensive to maintain.",
-    "In practice, cities that publish money values for trees have planted more trees, not fewer, and have not replaced trees with engineered alternatives.",
-    "Shade sails are popular in hot countries.",
-    "Birds prefer old trees to young ones."
+    "Underground storm-water tanks are expensive to maintain and often fail after a few decades of heavy use in cities.",
+    "Cities that put money values on trees have in practice planted more, and have not swapped them for engineered substitutes.",
+    "Shade sails are popular in hot countries, where they are often installed along busy shopping streets.",
+    "Birds prefer old trees to young ones, so newly planted saplings do little for city wildlife."
    ],
    "answer": 1
   },
@@ -729,10 +729,10 @@
    "set": "z1-rc5",
    "type": "mcq",
    "options": [
-    "Trees should be valued only by their measurable services.",
+    "Trees should be valued only by their measurable services, such as shade and drainage.",
     "Measured services should set the minimum case for a tree, with unmeasurable values added on top.",
-    "Councils should spend as little as possible on trees.",
-    "Tree budgets should never be cut below a fixed level."
+    "Councils should spend as little as possible on trees once the minimum services are met.",
+    "Tree budgets should never be cut below a fixed level, whatever else the council must cut."
    ],
    "answer": 1
   },
