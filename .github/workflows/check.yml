@@ -46,7 +46,8 @@ jobs:
 
   browser:
     # Playwright tests against the committed site (what GitHub Pages serves), on http://localhost:8765/.
-    runs-on: ubuntu-latest
+    # Pinned to 24.04: Playwright 1.57 can't install Chromium on ubuntu-latest (26.04) yet.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
