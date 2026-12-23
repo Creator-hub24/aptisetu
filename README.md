@@ -20,7 +20,7 @@ not affiliated with NTA, the IIMs, IBPS, SBI, SSC or any exam body.
 - **Revision:** formula sheets (printable), formula flashcards, guides, a searchable question bank with one page per
   question, and *Today's 10* (the same daily ten for everyone).
 - **Guidance:** *After 12* and *After Graduation* pages comparing courses, entrance exams and outcomes, each row
-  checked against official sources.
+  reviewed against official sources, with the date of the last review on the page.
 - **Optional login** (email magic link) to save scores, unlock practice-set levels and keep history across
   devices. Without login, progress stays in the browser.
 
