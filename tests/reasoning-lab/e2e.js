@@ -14,7 +14,7 @@ const res = { checks: 0, fails: [], axeViolations: 0, csp: 0, consoleErrors: 0, 
 const fail = (k, m) => res.fails.push(k + ': ' + m);
 const sr = (page, js) => page.evaluate(js);
 (async () => {
-  const br = await chromium.launch(); const t0 = Date.now();
+  const br = await chromium.launch({executablePath:process.env.CHROME||undefined}); const t0 = Date.now();
   for (const W of [1280, 390]) for (const scheme of ['light', 'dark']) {
     const ctx = await br.newContext({ viewport: { width: W, height: W > 500 ? 900 : 844 }, colorScheme: scheme });
     // Nothing should leave the site from the lab. The site template's optional analytics is answered locally so tests stay offline.
