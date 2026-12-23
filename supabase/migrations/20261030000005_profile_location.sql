@@ -1,4 +1,5 @@
 -- AptiSetu: optional profile fields (city, state, target exam) + an admin-only summary view.
+-- rollback: drop view if exists aptisetu_admin.user_summary; drop schema if exists aptisetu_admin; alter table public.aptisetu_profiles drop column if exists city, drop column if exists state, drop column if exists target_exam;  (keep updated_at)
 -- The student fills these in themselves on My account; all are optional. They are never shown on the leaderboard.
 
 alter table public.aptisetu_profiles add column if not exists city        text;
