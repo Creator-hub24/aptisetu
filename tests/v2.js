@@ -11,7 +11,7 @@ let fails=0,n=0;const ok=(c,m,x)=>{n++;console.log((c?'PASS ':'FAIL ')+m+(c||x==
  ok((await p.textContent('[data-chip=m] b')).trim()==='0','mistakes chip starts at 0');
  ok((await p.textContent('[data-chip=s] b')).trim()==='0','streak chip starts at 0');
  ok(/Login \/ Sync/.test(await p.textContent('[data-chip=a]'))&&(await p.getAttribute('[data-chip=a]','href'))==='login.html','sign-in chip links to login');
- ok(/Free CAT, CUET, Bank &? ?(&amp;)?\s*SSC prep/i.test(await p.textContent('.hero-v2 h1')),'v3 hero headline');
+ ok(/^\s*CAT, CUET, Bank & SSC prep/.test(await p.textContent('.hero-v2 h1'))&&!/\bfree\b/i.test(await p.textContent('.hero-v2 h1')),'v3 hero headline (no "free", Vaibhav 10 Dec)');
  ok((await p.$$('#tracks .htrk')).length===4,'four track cards');
  ok((await p.getAttribute('.hero-v2 .hero-cta a.btn:not(.btn-ghost)','href'))==='practice.html'&&['open-mock.html','mock-tests.html'].includes(await p.getAttribute('.hero-v2 .hero-cta a.btn-ghost','href')),'hero: start practice + Open Mock buttons');
  ok(!(await p.$('#om-strip')),'home has no Open Mock strip (removed 2 Nov 2026)');

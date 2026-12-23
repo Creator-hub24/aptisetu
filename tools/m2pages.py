@@ -39,7 +39,7 @@ def _xcta(exam):
 
 rows="".join(f'<tr><th scope="row"><a href="{k}.html">{n}</a></th><td>{FACTS[k]["rows"][1][1]}</td><td>{FACTS[k]["rows"][-1][1]}</td><td>{srcl(FACTS[k]["src"][0])}</td></tr>' for k,n,*_ in EXAMS)
 cards="".join(f'<a class="card card-link" href="{k}.html"><h3>{n}</h3><p class="muted">{FACTS[k]["rows"][0][1]}</p></a>' for k,n,*_ in EXAMS)
-page("bank-ssc.html","Bank &amp; SSC Exams: IBPS, SBI, SSC Patterns",ehead([(None,"Bank &amp; SSC")],"Bank &amp; SSC exams","Official patterns for IBPS PO, IBPS Clerk, SBI PO, SSC CGL and SSC CHSL, with free Quant, Reasoning and DI practice.",'<div class="cta-row"><a class="btn" href="practice.html?exam=general">Start a timed quiz →</a>'+_xcta("bank")+_xcta("ssc")+'</div>')+f"""
+page("bank-ssc.html","Bank &amp; SSC Exams: IBPS, SBI, SSC Patterns",ehead([(None,"Bank &amp; SSC")],"Bank &amp; SSC exams","Official patterns for IBPS PO, IBPS Clerk, SBI PO, SSC CGL and SSC CHSL, with Quant, Reasoning and DI practice.",'<div class="cta-row"><a class="btn" href="practice.html?exam=general">Start a timed quiz →</a>'+_xcta("bank")+_xcta("ssc")+'</div>')+f"""
 <section style="padding-top:16px"><div class="container"><aside class="facts" aria-label="Bank and SSC key facts"><h2 class="facts-h">Key facts: first stage of each exam</h2>
 <div class="table-wrap"><table class="data"><thead><tr><th>Exam</th><th>First stage (prelims / Tier I)</th><th>Negative marking</th><th>Official source</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="facts-src">From the official notices, checked {CHECKED}. Exam dates are not shown because the notices give only tentative months or say “to be notified”. Always confirm on <a href="https://www.ibps.in/" rel="noopener" target="_blank">ibps.in</a>, <a href="https://sbi.bank.in/web/careers/current-openings" rel="noopener" target="_blank">sbi.bank.in</a> or <a href="https://ssc.gov.in/" rel="noopener" target="_blank">ssc.gov.in</a>.</p></aside></div></section>
@@ -50,7 +50,7 @@ page("bank-ssc.html","Bank &amp; SSC Exams: IBPS, SBI, SSC Patterns",ehead([(Non
 <a class="card card-link" href="formula-bank-ssc-quant.html"><h3>Quant formula sheet</h3><p class="muted">One printable page, with a PDF.</p></a>
 <a class="card card-link" href="formula-reasoning.html"><h3>Reasoning shortcuts</h3><p class="muted">Clocks, calendars, ranking, syllogisms.</p></a>
 <a class="card card-link" href="guides.html"><h3>Guides</h3><p class="muted">Strategy and topic guides with worked examples.</p></a></div></div></section>
-""",desc="IBPS PO, IBPS Clerk, SBI PO, SSC CGL and SSC CHSL exam patterns from the official notices, with free timed practice for Quant, Reasoning and DI.")
+""",desc="IBPS PO, IBPS Clerk, SBI PO, SSC CGL and SSC CHSL exam patterns from the official notices, with timed practice for Quant, Reasoning and DI.")
 
 for k,n,title,desc,secs in EXAMS:
     syl=""
@@ -58,7 +58,7 @@ for k,n,title,desc,secs in EXAMS:
         body=("Practise: "+qlinks(topics)+".") if topics else "Not covered on this site yet. Use the official notice and standard resources for this section."
         syl+=f'<div class="card"><h3>{sname}</h3><p>{body}</p></div>'
     others=" · ".join(f'<a href="{kk}.html">{nn}</a>' for kk,nn,*_ in EXAMS if kk!=k)
-    page(f"{k}.html",title,ehead([("bank-ssc.html","Bank &amp; SSC"),(None,n)],f"{n}: exam pattern and practice",f"The pattern below is taken from the official notice. The practice links go to free, original questions with worked solutions.",'<div class="cta-row"><a class="btn" href="practice.html?exam=general">Start a timed quiz →</a>'+_xcta("ssc" if k.startswith("ssc") else "bank")+'</div>')+f"""
+    page(f"{k}.html",title,ehead([("bank-ssc.html","Bank &amp; SSC"),(None,n)],f"{n}: exam pattern and practice",f"The pattern below is taken from the official notice. The practice links go to original questions with worked solutions.",'<div class="cta-row"><a class="btn" href="practice.html?exam=general">Start a timed quiz →</a>'+_xcta("ssc" if k.startswith("ssc") else "bank")+'</div>')+f"""
 <section style="padding-top:16px"><div class="container">{facts_box(k)}</div></section>
 <section><div class="container"><h2>Syllabus summary and practice</h2><p class="muted" style="margin-top:-.4em">Sections as named in the official notice. The topic lists are what we cover on this site, not an official syllabus.</p><div class="grid g2">{syl}</div></div></section>
 <section class="alt"><div class="container"><h2>Read next</h2><ul class="clean">{"".join(f"<li>{glink(s)}</li>" for s in GUIDE_FOR[k])}<li><a href="formula-bank-ssc-quant.html">Bank &amp; SSC Quant formula sheet</a> and <a href="formula-reasoning.html">reasoning shortcuts</a></li></ul>
@@ -89,16 +89,16 @@ gcards=lambda tag:"".join(f'<a class="card card-link" href="guide-{g["slug"]}.ht
 page("guides.html","Exam Guides: CAT, CUET, Bank &amp; SSC",ehead([(None,"Guides")],"Guides","Strategy and topic guides with tables, worked examples and FAQs. Exam facts come from official notices; every calculation is re-checked by script.")+f"""
 <section style="padding-top:12px"><div class="container"><h2>CAT</h2><div class="grid g3">{gcards("cat")}</div>
 <h2>CUET (UG)</h2><div class="grid g3">{gcards("cuet")}</div>
-<h2>Bank &amp; SSC</h2><div class="grid g3">{gcards("bank")}</div></div></section>""",desc="Free guides for CAT, CUET (UG), Bank and SSC exams: exam patterns from official notices, negative-marking maths, percentages, speed, interest, mixtures, DILR and RC.")
+<h2>Bank &amp; SSC</h2><div class="grid g3">{gcards("bank")}</div></div></section>""",desc="Guides for CAT, CUET (UG), Bank and SSC exams: exam patterns from official notices, negative-marking maths, percentages, speed, interest, mixtures, DILR and RC.")
 
 # ---- Formula sheets ----
 for s in SHEETS:
     grp="".join(f'<div class="fs-group"><h2>{n}</h2><ul>{"".join(f"<li><span class=fs-f>{f}</span>"+(f" <span class=fs-n>{nt}</span>" if nt else "")+"</li>" for f,nt in items)}</ul></div>' for n,items in s["groups"])
     page(f"formula-{s['slug']}.html",s["title"],f"""<div class="container sheet">
 <div class="breadcrumb no-print"><a href="index.html">Home</a> / <a href="formula-sheets.html">Formula sheets</a> / {s['h1']}</div>
-<div class="sheet-head"><h1>{s['h1']}</h1><p class="muted">aptisetu.com · free to print and share · every formula checked by script · {CHECKED}</p>
+<div class="sheet-head"><h1>{s['h1']}</h1><p class="muted">aptisetu.com · print and share · every formula checked by script · {CHECKED}</p>
 <div class="cta-row no-print"><a class="btn" href="assets/pdf/formula-{s['slug']}.pdf" download>Download PDF</a><a class="btn btn-ghost" href="flashcards.html#{s['slug']}">Practise as flashcards</a></div></div>
 <div class="fs-grid">{grp}</div>
 <p class="muted sheet-foot">Practise these at aptisetu.com · <span class="no-print">Found an error? <a href="contact.html">Tell us</a>.</span></p></div>""",desc=s["desc"])
 page("formula-sheets.html","Printable Formula Sheets: Quant &amp; Reasoning",ehead([(None,"Formula sheets")],"Printable formula sheets","One page each, as a web page or a PDF. Every formula on these sheets is checked numerically when the site is built.")+f"""
-<section style="padding-top:12px"><div class="container"><div class="grid g3">{"".join(f'<div class="card"><h3><a href="formula-{s["slug"]}.html">{s["h1"]}</a></h3><p class="muted">{len(sum((i for _,i in s["groups"]),[]))} formulas in {len(s["groups"])} groups.</p><p><a href="assets/pdf/formula-{s["slug"]}.pdf" download>PDF</a> · <a href="flashcards.html#{s["slug"]}">Flashcards</a></p></div>' for s in SHEETS)}</div></div></section>""",desc="Free printable formula sheets (HTML and PDF): CAT Quant, Bank and SSC Quant, and reasoning shortcuts, each formula checked by script.")
+<section style="padding-top:12px"><div class="container"><div class="grid g3">{"".join(f'<div class="card"><h3><a href="formula-{s["slug"]}.html">{s["h1"]}</a></h3><p class="muted">{len(sum((i for _,i in s["groups"]),[]))} formulas in {len(s["groups"])} groups.</p><p><a href="assets/pdf/formula-{s["slug"]}.pdf" download>PDF</a> · <a href="flashcards.html#{s["slug"]}">Flashcards</a></p></div>' for s in SHEETS)}</div></div></section>""",desc="Printable formula sheets (HTML and PDF): CAT Quant, Bank and SSC Quant, and reasoning shortcuts, each formula checked by script.")

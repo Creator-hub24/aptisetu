@@ -102,7 +102,7 @@ for trk, tlabel, ddir, secs, purl in QTRACKS:
 <h1 style="font-size:clamp(1.5rem,3.6vw,2.2rem)">{tlabel} {sname}: {topic}</h1><p class="muted">Practice questions, each with the answer and a worked solution.</p>
 <div class="cta-row" style="margin:12px 0 0"><a class="btn" href="{purl(s, topic)}">Start practice →</a></div></div></div>
 <section style="padding-top:12px"><div class="container">{_qf_diff(tq)}<ol class="qp-list" data-qf-list>{items}</ol></div></section>""", extra='<script src="assets/js/qfilter.js"></script>',
-                 desc=f"{len(tq)} free {tlabel} {_plain(sname)} questions on {_plain(topic)}, each with the answer and a worked solution.", base=True)
+                 desc=f"{tlabel} {_plain(sname)} questions on {_plain(topic)}, each with the answer and a worked solution.", base=True)
             QSTATS["hubs"] += 1
 _groups = {}
 for trk, tlabel, sname, topic, hub, n in _hubs: _groups.setdefault((tlabel, sname), []).append((topic, hub, n))

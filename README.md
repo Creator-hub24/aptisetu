@@ -66,6 +66,10 @@ The [CAT/CLAT Adaptive Engine](https://cat-clat-adaptive-engine-gzkqrxpowaogew7p
 ([code](https://github.com/Creator-hub24/cat-clat-adaptive-engine)) is a separate adaptive practice app:
 rating-based levels per topic, trap explanations for every wrong option, error-log review and a weakness heatmap.
 
+## Site rules
+
+- **No question counts** anywhere on the site (site owner's rule). The number of gifted mocks may be shown (e.g. "5 free full-length mocks").
+
 ## Licence
 
 The source code is under the [MIT licence](LICENSE). The question content (questions, options, answers, solutions

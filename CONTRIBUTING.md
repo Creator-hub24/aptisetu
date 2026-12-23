@@ -21,7 +21,7 @@ within minutes. Every change therefore goes through the same review path.
 
 ## Site rules every change must keep
 
-- No question counts anywhere on the site.
+- No question counts anywhere on the site. The number of gifted mocks may be shown (e.g. "5 free full-length mocks").
 - Every claim must be true and checkable. Exam facts and cutoffs need an official source link and year.
 - Questions are original and team-written, never past-year papers. Don't change existing questions, marking or
   timers without a separate, approved PR.
