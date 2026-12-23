@@ -11,7 +11,7 @@ const PAGES = ['quant-lab.html', 'quant-lab-explainers.html', 'quant-lab-generat
 const res = { checks: 0, fails: [], axe: [], csp: 0, consoleErrors: 0 };
 const fail = (k, m) => res.fails.push(k + ': ' + m);
 (async () => {
-  const br = await chromium.launch(); const t0 = Date.now();
+  const br = await chromium.launch({executablePath:process.env.CHROME||undefined}); const t0 = Date.now();
   for (const W of [1280, 390]) for (const scheme of ['light', 'dark']) {
     const ctx = await br.newContext({ viewport: { width: W, height: W > 500 ? 900 : 844 }, colorScheme: scheme });
     await ctx.addInitScript(() => { window.__csp = []; document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI)); });

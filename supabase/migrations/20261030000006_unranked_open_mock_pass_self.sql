@@ -1,4 +1,5 @@
 -- AptiSetu, 30 October 2026: Open Mock is UNRANKED practice (1 Nov 2026 uses the public CAT Mock 5),
+-- rollback: none recommended. Going back would re-open the uid versions of has_pass/pass_ok (a privacy bug). To re-open the leaderboard only: grant execute on function public.open_mock_leaderboard(text, integer) to anon, authenticated;
 -- has_pass/pass_ok only ever look at the signed-in caller, and a repeat Open Mock submission returns the stored first score.
 -- New file on purpose: earlier migrations are already applied to the live project and are not edited.
 
