@@ -8,7 +8,7 @@
   const nav = [
     ["index.html", "Home"],
     ["labs", "Labs", [["quant-lab.html", "Quant Lab"], ["reasoning-lab.html", "Reasoning Lab"]]],
-    ["tracks", "Tracks &amp; Practice", [["tracks.html", "All tracks"], ["cat.html", "CAT"], ["cuet.html", "CUET (UG)"], ["bank-ssc.html", "Bank &amp; SSC"], ["placements.html", "Placements"], ["practice.html", "Practice quizzes"], ["mock-tests.html", "CAT mock tests"], ["open-mock.html", "Open Mock"], ["mistakes.html", "Mistakes notebook"]]],
+    ["tracks", "Tracks &amp; Practice", [["tracks.html", "All tracks"], ["cat.html", "CAT"], ["cuet.html", "CUET (UG)"], ["bank-ssc.html", "Bank &amp; SSC"], ["placements.html", "Placements"], ["practice.html", "Practice quizzes"], ["mock-tests.html", "CAT mock tests"], ["mistakes.html", "Mistakes notebook"]]],
     ["q/index.html", "Question Bank"],
     ["study", "Flashcards &amp; Guides", [["flashcards.html", "Formula flashcards"], ["formula-sheets.html", "Formula sheets"], ["guides.html", "Guides"], ["quant.html", "Quant notes"], ["reasoning.html", "Reasoning notes"], ["dilr.html", "DILR notes"]]],
     ["careers", "Careers", [["after12.html", "After 12th"], ["after-graduation.html", "After graduation"]]],
@@ -56,7 +56,7 @@
     if (tg) btns.push(`<a class="btn btn-ghost btn-join btn-telegram" href="${esc(tg)}" target="_blank" rel="noopener">Join Telegram</a>`);
     if (wa) btns.push(`<a class="btn btn-ghost btn-join btn-whatsapp" href="${esc(wa)}" target="_blank" rel="noopener">Join WhatsApp Channel</a>`);
     if (!btns.length) return "";
-    return `<p class="join-note muted">Get the daily quiz and Open Mock reminders.</p><div class="cta-row join-row">${btns.join("")}</div>`;
+    return `<p class="join-note muted">Get the daily quiz reminders.</p><div class="cta-row join-row">${btns.join("")}</div>`;
   };
 
   // Analytics events: no-op unless GoatCounter loaded (GOATCOUNTER in config.js). No personal data is sent.

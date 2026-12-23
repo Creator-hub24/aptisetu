@@ -5,18 +5,22 @@ const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)f++};
 const om=JSON.parse(require('fs').readFileSync('data/open-mock.json','utf8')).mocks.slice(-1)[0];
 ok(om.ranked===false&&/^Unranked practice, (Mock \d|new) questions$/.test(om.label),'open-mock.json: ranked false + label');
 await p.goto(B+'open-mock.html');const txt=await p.locator('main, body').first().innerText();
-ok(txt.includes(om.label),'open-mock.html shows the current edition label');
+// Weekly Open Mock ended (10 Dec 2026): open-mock.html shows an "ended" notice instead of the edition card.
+ok(txt.includes('The weekly Open Mock has ended. Practise with our full CAT mocks instead.'),'open-mock.html shows the "weekly Open Mock has ended" notice');
+ok(await p.locator('.om-ed, .om-start a[href*="open="]').count()===0,'open-mock.html has no edition card or section start links');
+ok(await p.locator('.om-ended a[href="mock-tests.html"]').count()===1,'ended notice links to mock-tests.html');
+const fsm=require('fs');ok(/<meta name="robots" content="noindex">/.test(await p.content())&&!fsm.readFileSync('sitemap.xml','utf8').includes('aptisetu.com/open-mock.html<'),'open-mock.html is noindex and not in sitemap.xml');
 ok(await p.locator('#om-board, #om-name, #om-me').count()===0,'no leaderboard, display-name form or rank box');
 ok(!/your rank|counts for rank|all-India leaderboard|Rank<\/th>/i.test(await p.content()),'no rank copy on open-mock.html');
 for(const u of['index.html','mock-tests.html','pass.html','privacy.html','terms.html','login.html']){const h=(await (await p.request.get(B+u)).text()).replace(/<script[\s\S]*?<\/script>/g,'');
  const bad=h.match(/[^.>]{0,40}(leaderboard|open mock rank|to be ranked)[^.<]{0,40}/gi)?.filter(s=>!/no (public )?leaderboard|unranked/i.test(s));ok(!bad||!bad.length,u+': no leaderboard/rank promise'+(bad&&bad.length?' -> '+bad[0]:''));}
 await p.goto(B+'open-mock.html?mock=1');await p.evaluate(()=>sessionStorage.setItem('aptisetu.mock.user',JSON.stringify({id:'mock-1',email:'edumaths360@gmail.com'})));
-await p.goto(B+'open-mock.html');await p.waitForFunction(()=>window.Account&&document.querySelector('.om-mine'));
+await p.goto(B+'open-mock.html');await p.waitForFunction(()=>window.Account);   // the edition card with .om-mine was removed when the weekly Open Mock ended
 const r1=await p.evaluate(id=>Account.submitOpenMock(id,'qa',{__score:42}),om.id);const r2=await p.evaluate(id=>Account.submitOpenMock(id,'qa',{__score:3}),om.id);
 ok(r1.first_attempt===true&&r1.score===42,'first attempt saved');ok(r2.first_attempt===false&&r2.score===42,'repeat attempt returns the stored first score');
 ok(typeof (await p.evaluate(()=>Account.leaderboard))==='undefined','Account.leaderboard removed');
-await p.reload();await p.waitForFunction(id=>/42/.test(document.querySelector(`.om-ed[data-mock="${id}"] .om-mine`).innerText),om.id,{timeout:8000}).catch(()=>{});
-const mine=await p.locator(`.om-ed[data-mock="${om.id}"] .om-mine`).innerText();ok(/QA\s+42/.test(mine)&&/not taken yet/.test(mine),'own saved scores shown');
+// "own saved scores shown" checked the card's .om-mine box, which was removed with the card; the stored-score rule is still checked above via Account.submitOpenMock.
+const mine=await p.evaluate(id=>Account.myOpenMock(id),om.id);ok(mine.length===1&&mine[0].section==='qa'&&+mine[0].score===42,'own saved scores: only the first attempt (42) is stored');
 // sealed editions: nothing with an answer or a solution is served, the pack is in no listing, and no question counts are shown
 const fs=require('fs');const all=JSON.parse(fs.readFileSync('data/open-mock.json','utf8')).mocks;
 for(const m of all.filter(x=>x.sealed)){for(const s of['varc','dilr','qa']){const raw=fs.readFileSync(`data/open/${m.pack}.${s}.json`,'utf8'),d=JSON.parse(raw);
