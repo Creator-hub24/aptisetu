@@ -1,7 +1,7 @@
 // v2 design checks: chips row, mistakes notebook, Daily-10 parts, tracks page, QB question search, share links, home lab preview, grouped nav, no fabricated claims.
 const {chromium}=require('playwright');const B=process.env.BASE||'http://localhost:8765/';const OUT=process.argv[2]||require('os').tmpdir();
 let fails=0,n=0;const ok=(c,m,x)=>{n++;console.log((c?'PASS ':'FAIL ')+m+(c||x===undefined?'':' :: '+x));if(!c)fails++;};
-(async()=>{const br=await chromium.launch();
+(async()=>{const br=await chromium.launch({executablePath:process.env.CHROME||undefined});
  const ctx=await br.newContext({viewport:{width:390,height:844}});await ctx.grantPermissions(['clipboard-read','clipboard-write'],{origin:B.replace(/\/$/,'')});
  await ctx.route(/fonts\.(googleapis|gstatic)\.com|gc\.zgo\.at|supabase/,r=>r.abort());
  const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));

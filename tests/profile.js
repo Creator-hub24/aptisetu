@@ -1,9 +1,9 @@
 // Optional profile (city, state, exam) on account.html, nav email, privacy section. Run: node tests/profile.js (site served on :8765)
 const { chromium } = require('playwright');
-const B = 'http://localhost:8765/', OUT = process.env.OUT || '/tmp';
+const B = process.env.BASE || 'http://localhost:8765/', OUT = process.env.OUT || '/tmp';
 let fail = 0; const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fail++; };
 (async () => {
-  const b = await chromium.launch();
+  const b = await chromium.launch({executablePath:process.env.CHROME||undefined});
   for (const [name, vp, scheme] of [['desk', { width: 1280, height: 900 }, 'light'], ['mob', { width: 390, height: 900 }, 'dark']]) {
     const p = await (await b.newContext({ viewport: vp, colorScheme: scheme })).newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
