@@ -24,10 +24,10 @@
    "set": "b2-rc1",
    "type": "mcq",
    "options": [
-    "show that de-extinction is technically impossible and should be abandoned",
-    "argue that private investors should fund conservation rather than de-extinction",
-    "explain what de-extinction can realistically produce, set out the arguments about it, and draw out what the debate reveals about the aims of conservation",
-    "prove that edited elephants would restore the grasslands of the far north"
+    "show that de-extinction is technically impossible, since no complete genome can be recovered from old remains, and should be abandoned",
+    "argue that private investors should fund conservation of species declining now rather than spectacular revival projects",
+    "explain what de-extinction can really produce, set out the arguments, and show what they reveal about conservation's aims",
+    "prove that edited elephants would restore the grasslands of the far north and keep the ground beneath them colder"
    ],
    "answer": 2
   },
@@ -60,10 +60,10 @@
    "set": "b2-rc1",
    "type": "mcq",
    "options": [
-    "The cost of editing elephant embryos is expected to fall sharply over the next decade.",
-    "Bison released onto Siberian grassland have survived several winters.",
-    "Some museum specimens yield longer DNA fragments than permafrost remains.",
-    "Surveys find that people told about revival projects become more willing, not less, to support protection of currently endangered species."
+    "The cost of editing elephant embryos is expected to fall sharply over the next decade as the technique matures.",
+    "Bison and horses released onto Siberian grassland have survived several winters and begun to change the vegetation.",
+    "Some museum specimens yield longer DNA fragments than permafrost remains, leaving fewer gaps to fill from relatives.",
+    "Surveys find that people told about revival projects become more, not less, willing to protect currently endangered species."
    ],
    "answer": 3
   },
@@ -114,10 +114,10 @@
    "set": "b2-rc2",
    "type": "mcq",
    "options": [
-    "proverbs, like tools, wear out with use",
-    "proverbs are mainly useful for practical trades",
-    "contradictory proverbs are no more inconsistent than a set of tools meant for different jobs",
-    "a person should own only the proverbs they actually need"
+    "proverbs, like tools, wear out with use and must be replaced by newer sayings",
+    "proverbs are mainly useful for practical trades such as carpentry and building",
+    "contradictory proverbs are no more inconsistent than tools suited to different jobs",
+    "a person should own only the proverbs they actually need, just as a carpenter owns only useful tools"
    ],
    "answer": 2
   },
