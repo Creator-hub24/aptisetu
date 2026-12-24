@@ -27,7 +27,8 @@ module.exports = {
   'rank-e2': p => { const m = p.question.match(/row of (\d+) \w+, \w+ is (\d+)\w\w from the left/); return ord(+m[1] - +m[2] + 1); },
   'rank-m1': p => { const m = p.question.match(/row of (\d+) \w+, \w+ is (\d+)\w\w from the left and \w+ is (\d+)\w\w from the right/); const N = +m[1], a = +m[2], b = N - +m[3] + 1;
     if (a === b) throw new Error('same'); return String(Math.abs(a - b) - 1); },
-  'rank-m2': p => { const m = p.question.match(/(\w+) is (\d+)\w\w from the left and (\w+) is (\d+)\w\w from the right\. When they swap places, \1 becomes (\d+)\w\w from the left/);
+  'rank-m2': p => { const m = p.question.match(/(\w+) stands (\d+)\w\w from the left end of a row, while (\w+) stands (\d+)\w\w from the right end\. After \1 and \3 exchange their seats, \1 is (\d+)\w\w from the left end/);
+    if (!m) throw new Error('parse');
     // brute N: B's position from left = N - bR + 1 must equal the new position of A
     const sols = []; for (let N = 2; N < 300; N++) { const bL = N - +m[4] + 1; if (bL === +m[5] && +m[2] <= N && bL >= 1 && bL !== +m[2]) sols.push(N); } if (sols.length !== 1) throw new Error('N'); return String(sols[0]); },
   'rank-h1': p => { const m = p.question.match(/(\w+) is (\d+)\w\w from the front and (\w+) is (\d+)\w\w from the back\. Exactly (\d+) people/); const f = +m[2], b = +m[4], k = +m[5];
