@@ -74,12 +74,13 @@ jobs:
           else
             body="@${OWNER} ❌ **Backup FAILED** (${RESULT}) on ${now}. Open the run to see why: ${RUN_URL} . Steps to fix: docs/backup.md, section 'If a backup fails'."
           fi
-          num="$(gh issue list --state all --search "\"${title}\" in:title" --json number,title --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)"
+          num="$(gh issue list --state all --limit 1000 --json number,title --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)"
           if [ -z "$num" ]; then
             intro="This issue is the weekly backup log. The backup workflow adds one comment after every run (success or failure). Keep this issue open and subscribed. See docs/backup.md."
-            gh issue create --title "$title" --body "$intro" --assignee "$OWNER" >/dev/null
-            num="$(gh issue list --state all --search "\"${title}\" in:title" --json number,title --jq ".[] | select(.title==\"${title}\") | .number" | head -n1)"
+            url="$(gh issue create --title "$title" --body "$intro" --assignee "$OWNER")"
+            num="${url##*/}"
           else
             gh issue reopen "$num" >/dev/null 2>&1 || true
           fi
+          [ -n "$num" ] || { echo "no issue number"; exit 1; }
           gh issue comment "$num" --body "$body"
