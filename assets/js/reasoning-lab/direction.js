@@ -42,7 +42,7 @@
   RL.reg('direction', 'medium', 'dir-m1', 'Relative turns: distance and direction', ['ssc', 'bank', 'cuet', 'govt'], () => {
     const st = ri(0, 3), W = relWalk(ri(4, 5), st); if (!W) return null; const nm = dname(W.x, W.y); const ans = `${W.D} m, ${nm}`;
     const ds = [`${W.D} m, ${dname(-W.x, -W.y)}`, `${W.D} m, ${dname(-W.x, W.y)}`, `${W.D} m, ${dname(W.x, -W.y)}`, `${Math.abs(W.x) + Math.abs(W.y)} m, ${nm}`, `${W.D + 2} m, ${nm}`];
-    return { question: `A cyclist ${relTxt(st, W.ops)}. How far and in which direction is the cyclist from the starting point?`, ...RL.mcq(ans, ds), viz: pathViz([[0, 0]]),
+    return { question: `A cyclist sets off facing ${D4[st]}. The cyclist covers ${W.ops[0][1]} m${W.ops.slice(1).map(([t, l]) => `, then takes a ${t} turn and covers ${l} m`).join('')}. Find the straight-line distance and the direction of the cyclist from the starting point.`, ...RL.mcq(ans, ds), viz: pathViz([[0, 0]]),
       steps: W.ops.map((o, i) => { let f = st; W.ops.slice(0, i + 1).forEach(q => { if (q[0]) f = (f + TURNS[q[0]] + 4) % 4; }); return { text: `${o[0] ? 'Turn ' + o[0] + ' → face ' + D4[f] + ', ' : 'Facing ' + D4[st] + ', '}walk ${o[1]} m.`, viz: pathViz(W.pts.slice(0, i + 2), { face: f }) }; })
         .concat([{ text: `Net: ${Math.abs(W.x)} m ${W.x >= 0 ? "east" : "west"}, ${Math.abs(W.y)} m ${W.y >= 0 ? "north" : "south"} → ${W.D} m, ${nm}.`, viz: pathViz(W.pts, { final: true }) }]),
       traps: ['Left and right depend on the direction you are facing at that moment.', 'Drawing the path is quicker than tracking it in your head.', 'Check the sign: a negative x means west.'], params: { st, ops: W.ops } };

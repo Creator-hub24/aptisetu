@@ -85,7 +85,8 @@
   function factsType(id, level, name, nmin, nmax, far, cbd) {
     RL.reg('blood', level, id, name, ['ssc', 'bank', 'cuet', 'govt'], () => { const P = factsProblem(nmin, nmax, far, cbd); if (!P) return null;
       const ds = termDistract(P.real).filter(t => t !== P.term); if (cbd) ds.unshift(P.cbd ? P.real : 'Cannot be determined');
-      return { question: `Read the facts. How is ${P.x} related to ${P.y}?`, clues: P.facts.map(factTxt), ...RL.mcq(P.term, ds), viz: treeViz([], []), steps: factSteps(P), traps: TRAPS, params: { facts: P.facts, x: P.x, y: P.y } }; });
+      const e2 = id === 'blood-e2';
+      return { question: e2 ? `Use the statements below. What is the relation of ${P.x} to ${P.y}?` : `Read the facts. How is ${P.x} related to ${P.y}?`, clues: P.facts.map(e2 ? (f => `${f.a} is ${f.b}'s ${f.rel}.`) : factTxt), ...RL.mcq(P.term, ds), viz: treeViz([], []), steps: factSteps(P), traps: TRAPS, params: { facts: P.facts, x: P.x, y: P.y } }; });
   }
   factsType('blood-e2', 'easy', 'Fact list: direct relation', 2, 4, false, false);
   factsType('blood-m1', 'medium', 'Fact list: uncles, cousins, in-laws', 3, 7, true, false);

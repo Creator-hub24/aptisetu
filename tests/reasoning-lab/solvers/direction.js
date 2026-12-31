@@ -14,7 +14,8 @@ module.exports = {
   'dir-e3': p => { const [x, y] = absWalk(p.question); return dirOf(x, y); },
   'dir-e2': p => { const m = p.question.match(/faces (\w+)\. She turns (.+)\. Which/); let a = { north: 90, east: 0, south: 270, west: 180 }[m[1]];
     m[2].split(', then ').forEach(t => { a += t === 'right' ? -90 : t === 'left' ? 90 : 180; }); const [x, y] = [Math.round(Math.cos(a * Math.PI / 180)), Math.round(Math.sin(a * Math.PI / 180))]; return dirOf(x, y); },
-  'dir-m1': p => { const [x, y] = relWalk(p.question); return fmt(x, y); },
+  'dir-m1': p => { const m = p.question.match(/sets off facing (\w+)\. The cyclist covers (\d+) m(.*?)\. Find/); let h = UNIT[m[1]].slice(); let x = h[0] * +m[2], y = h[1] * +m[2];
+    for (const t of m[3].matchAll(/takes a (left|right) turn and covers (\d+) m/g)) { h = t[1] === 'left' ? [-h[1], h[0]] : [h[1], -h[0]]; x += h[0] * +t[2]; y += h[1] * +t[2]; } return fmt(x, y); },
   'dir-h3': p => { const [x, y] = relWalk(p.question); return fmt(-x, -y); },
   'dir-m2': p => { const m = p.question.match(/One (morning|evening), (\w+) noticed that \w+ shadow pointed straight out to \w+ (left|right|front|back)\./);
     const sun = m[1] === 'morning' ? [1, 0] : [-1, 0]; const shadow = [-sun[0], -sun[1]];

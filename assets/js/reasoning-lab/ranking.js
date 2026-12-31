@@ -28,7 +28,7 @@
   });
   RL.reg('ranking', 'medium', 'rank-m2', 'Interchange of positions', ['ssc', 'bank', 'govt', 'cuet'], () => {
     const N = ri(20, 50), pa = ri(2, N - 1), pb = ri(2, N - 1); if (Math.abs(pa - pb) < 2) return null; const [a, b] = sample(NM, 2), bR = N - pb + 1;
-    return { question: `In a row, ${a} is ${ord(pa)} from the left and ${b} is ${ord(bR)} from the right. When they swap places, ${a} becomes ${ord(pb)} from the left. How many people are in the row?`,
+    return { question: `${a} stands ${ord(pa)} from the left end of a row, while ${b} stands ${ord(bR)} from the right end. After ${a} and ${b} exchange their seats, ${a} is ${ord(pb)} from the left end. Find the total number of people standing in that row.`,
       ...RL.mcq(String(N), [N + 1, N - 1, pa + bR - 1, pb + bR, N + 2].filter(x => x !== N).map(String)), viz: qv(N, [{ pos: pa, label: a }, { pos: pb, label: b }]),
       steps: [{ text: `After the swap, ${a} sits in ${b}'s old seat, so ${b}'s old seat is ${ord(pb)} from the left.`, viz: qv(N, [{ pos: pb, label: a + '→' }]) }, { text: `That same seat is ${ord(bR)} from the right, so total = ${pb} + ${bR} − 1 = ${N}.`, viz: qv(N, [{ pos: pb, label: b + '/' + a }]) }],
       traps: ['Use the new position together with the OTHER person\'s rank from the other end.', 'A\'s old position is a distractor here.'], params: { pa, bR, pb } };

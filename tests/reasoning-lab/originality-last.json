@@ -1,6 +1,6 @@
 {
  "samples": 27000,
- "corpusStrings": 8624,
+ "corpusStrings": 10785,
  "files": [
   "data/general/reasoning.json",
   "data/general/dilr.json",
@@ -13,35 +13,13 @@
   "data/open-mock.json"
  ],
  "exactMatches": 0,
- "maxOverlap": 0.2222222222222222,
+ "maxOverlap": 0.17647058823529413,
  "over25": 0,
  "top8": [
   {
-   "r": 0.2222222222222222,
-   "id": "rank-m2",
-   "text": "in a row pooja is 23rd from the left and karan is 7th from the right when they swap places pooja becomes 18th from the left how many people are in the row ?",
-   "hits": [
-    "becomes 18th from the left how many people",
-    "18th from the left how many people are",
-    "from the left how many people are in"
-   ],
-   "src": "data/general/reasoning.json: in a row a is 10th from the left and b is 15th from the right when they swap places a becomes 18th from the left how many people are in the row ?"
-  },
-  {
-   "r": 0.20588235294117646,
-   "id": "dir-m1",
-   "text": "a cyclist starts facing north and walks 10 m turns left and walks 2 m turns right and walks 6 m turns left and walks 10 m how far and in which direction is the ",
-   "hits": [
-    "and walks 6 m turns left and walks",
-    "walks 6 m turns left and walks 10",
-    "6 m turns left and walks 10 m"
-   ],
-   "src": "data/general/reasoning.json: a man walks 10 m west turns left and walks 6 m turns left and walks 10 m then turns right and walks 4 m how far and in which direction is he from the starting p"
-  },
-  {
    "r": 0.17647058823529413,
    "id": "dir-e3",
-   "text": "a man walks 12 m east then 8 m north then 11 m west in which direction is he from the starting point ?",
+   "text": "a man walks 4 m south then 6 m east then 4 m north in which direction is he from the starting point ?",
    "hits": [
     "in which direction is he from the starting",
     "which direction is he from the starting point",
@@ -50,9 +28,31 @@
    "src": "data/general/reasoning.json: a man walks 10 m west turns left and walks 6 m turns left and walks 10 m then turns right and walks 4 m how far and in which direction is he from the starting p"
   },
   {
+   "r": 0.16981132075471697,
+   "id": "seat-e2",
+   "text": "6 people p q r s t u sit around a circular table all facing the centre who sits directly opposite t ? t is an immediate neighbour of r p sits second to the righ",
+   "hits": [
+    "t sits immediately to the right of s",
+    "sits immediately to the right of s q",
+    "immediately to the right of s q sits"
+   ],
+   "src": "data/general/reasoning.json: eight persons p q r s t u v and w sit around a circular table facing the centre s sits opposite p u sits second to the right of p t sits immediately to the righ"
+  },
+  {
+   "r": 0.14814814814814814,
+   "id": "blood-m2",
+   "text": "read the facts who is the granddaughter of d ? e is the son of c d is the father of c b is the daughter of a e is the son of a",
+   "hits": [
+    "is the son of c d is the",
+    "the son of c d is the father",
+    "son of c d is the father of"
+   ],
+   "src": "data/general/reasoning.json: a is the brother of b b is the son of c d is the father of c e is the daughter of d how is a related to e ?"
+  },
+  {
    "r": 0.125,
    "id": "cube-m1",
-   "text": "a 7 cm × 4 cm × 5 cm cuboid has all six faces painted and is then sliced into 1 cm cubes how many cubes have no painted faces ?",
+   "text": "a 5 cm × 4 cm × 4 cm cuboid has all six faces painted and is then sliced into 1 cm cubes how many cubes have no painted faces ?",
    "hits": [
     "into 1 cm cubes how many cubes have",
     "1 cm cubes how many cubes have no",
@@ -61,48 +61,48 @@
    "src": "data/cat.json: a 12 × 8 × 6 cm cuboid is painted on all faces and cut into 1 cm cubes how many cubes have no painted face ?"
   },
   {
-   "r": 0.11764705882352941,
-   "id": "rank-h2",
-   "text": "amit is 9th from the top and 16th from the bottom in a class 13 students ranked below amit leave the class and 3 new students join all ranked below amit what is",
+   "r": 0.1111111111111111,
+   "id": "dir-h3",
+   "text": "a delivery rider starts facing north and walks 6 m turns left and walks 6 m turns left and walks 5 m turns right and walks 6 m turns left and walks 13 m turns l",
    "hits": [
-    "is 9th from the top and 16th from",
-    "9th from the top and 16th from the",
-    "from the top and 16th from the bottom"
+    "and walks 6 m turns left and walks",
+    "turns left and walks 6 m turns left",
+    "left and walks 6 m turns left and"
    ],
-   "src": "data/general/reasoning.json: priya is 9th from the top and 16th from the bottom in her class ranking how many students are in the class ?"
-  },
-  {
-   "r": 0.11538461538461539,
-   "id": "puz-e1",
-   "text": "five people a b c d e live on the five floors of a building floor 1 is the bottom one per floor who is on floor 4 ? e lives on floor 4 a lives on floor 1 b live",
-   "hits": [
-    "a lives on floor 1 b lives on",
-    "lives on floor 1 b lives on an",
-    "on floor 1 b lives on an even"
-   ],
-   "src": "data/general/reasoning.json: six persons a to f live on six different floors of a building 1 is the lowest 6 the highest a lives on floor 1 b lives on an even - numbered floor above c d liv"
-  },
-  {
-   "r": 0.11392405063291139,
-   "id": "seat-h1",
-   "text": "8 people p q r s t u v w sit around a circular table all facing the centre who sits directly opposite t ? q sits immediately to the right of r s sits third to t",
-   "hits": [
-    "to the right of r s sits third",
-    "the right of r s sits third to",
-    "right of r s sits third to the"
-   ],
-   "src": "data/general/dilr.json: six people p q r s t and u sit in a row all facing north r sits at the extreme left end p sits second to the right of r s sits third to the right of u t does no"
+   "src": "data/general/reasoning.json: a man walks 10 m west turns left and walks 6 m turns left and walks 10 m then turns right and walks 4 m how far and in which direction is he from the starting p"
   },
   {
    "r": 0.1111111111111111,
-   "id": "blood-m1",
-   "text": "read the facts how is w related to s ? s is the daughter of p u is the wife of w p is the husband of y y is the daughter of w",
+   "id": "seat-h1",
+   "text": "8 people a b c d e f g h sit around a circular table all facing the centre who sits second to the right of e ? g sits third to the left of the person who sits o",
    "hits": [
-    "is the husband of y y is the",
-    "the husband of y y is the daughter",
-    "husband of y y is the daughter of"
+    "who sits second to the right of e",
+    "sits second to the right of e ?",
+    "sits immediately to the right of the person"
    ],
-   "src": "data/cuet/gat.json: x is the husband of y y is the daughter of z w is z s only son how is w related to x ?"
+   "src": "data/general/reasoning.json: seven friends a b c d e f and g sit in a row facing north d sits third from the left end exactly two persons sit between d and g a sits immediately to the right"
+  },
+  {
+   "r": 0.10588235294117647,
+   "id": "seat-h3",
+   "text": "8 people p q r s t u v w are seated in a single row all facing north who sits third to the left of s ? q is not an immediate neighbour of w t sits second to the",
+   "hits": [
+    "who sits third to the left of s",
+    "sits third to the left of s ?",
+    "an immediate neighbour of p who sits third"
+   ],
+   "src": "data/general/reasoning.json: eight persons p q r s t u v and w sit around a circular table facing the centre s sits opposite p u sits second to the right of p t sits immediately to the righ"
+  },
+  {
+   "r": 0.10344827586206896,
+   "id": "rank-h1",
+   "text": "in a queue amit is 5th from the front and meera is 18th from the back exactly 2 people stand between amit and meera what is the minimum possible number of peopl",
+   "hits": [
+    "in a queue amit is 5th from the",
+    "a queue amit is 5th from the front",
+    "queue amit is 5th from the front and"
+   ],
+   "src": "data/general/reasoning.json: in a queue amit is 5th from the front and bina is 8th from the back exactly 3 persons stand between amit and bina what is the minimum possible number of persons"
   }
  ],
  "over25ids": [],
